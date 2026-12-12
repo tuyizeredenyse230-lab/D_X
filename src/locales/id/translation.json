@@ -1,0 +1,746 @@
+{
+    "nav":  {
+                "home":  "Rumah",
+                "allTools":  "Semua Alat PDF",
+                "pdfConverter":  "Konverter PDF",
+                "about":  "Tentang",
+                "privacy":  "Privasi",
+                "moreTools":  "Alat PDF lainnya",
+                "searchTools":  "Cari alat PDF",
+                "toggleMenu":  "Alihkan menu",
+                "annotate":  "Beri anotasi pada PDF",
+                "fillForm":  "Isi Formulir PDF",
+                "sign":  "Tanda tangani PDF",
+                "protect":  "Lindungi PDF",
+                "unlock":  "Buka kunci PDF",
+                "language":  "Pilih bahasa",
+                "primary":  "Navigasi utama",
+                "ai":  "Kecerdasan buatan",
+                "pdfSoftware":  "PDF",
+                "pdfOnlineTools":  "PDF",
+                "utilities":  "Utilitas",
+                "resources":  "Sumberdaya"
+            },
+    "megaMenu": {
+        "aiIntro": "Alat cerdas untuk membantu Anda bekerja dengan dokumen PDF.",
+        "softwareTitle": "Program",
+        "featuresTitle": "Fitur",
+        "categories": {
+            "convert": "Konversi PDF",
+            "organize": "Atur PDF",
+            "edit": "Sunting PDF",
+            "compress": "Kompres dan Optimalkan",
+            "security": "PDF",
+            "forms": "PDF Formulir",
+            "translate": "Terjemahkan PDF"
+        },
+        "platforms": {
+            "windows": {
+                "title": "DocuFlow untuk Windows",
+                "description": "Alat PDF yang kuat untuk Windows untuk mengedit, mengonversi, dan mengelola dokumen."
+            },
+            "macos": {
+                "title": "DocuFlow untuk macOS",
+                "description": "Alur kerja PDF profesional untuk pengguna Mac."
+            },
+            "ios": {
+                "title": "DocuFlow untuk iOS",
+                "description": "Kelola dan edit dokumen PDF di iPhone dan iPad."
+            },
+            "android": {
+                "title": "DocuFlow untuk Android",
+                "description": "Akses alat pengeditan dan konversi PDF di Android."
+            }
+        },
+        "ai": {
+            "chatPdf": {
+                "title": "Obrolan dengan PDF",
+                "description": "Chat dengan dokumen PDF Anda menggunakan AI. Ajukan pertanyaan dan dapatkan jawaban instan."
+            },
+            "pdfEditor": {
+                "title": "AI",
+                "description": "Edit dan tingkatkan dokumen PDF menggunakan alat pengeditan yang didukung AI."
+            },
+            "pdfCopilot": {
+                "title": "PDF Kopilot",
+                "description": "Asisten PDF cerdas Anda untuk berinteraksi dengan dokumen."
+            },
+            "pdfSummarizer": {
+                "title": "AI",
+                "description": "Rangkum dokumen PDF yang panjang menjadi informasi yang jelas dan ringkas."
+            },
+            "pdfTranslator": {
+                "title": "AI",
+                "description": "Terjemahkan dokumen PDF ke berbagai bahasa."
+            }
+        },
+        "features": {
+            "editPdf": "Sunting PDF",
+            "convertPdf": "Konversi PDF",
+            "organizePdf": "Atur PDF",
+            "ocrPdf": "OCR pada PDF",
+            "readPdf": "Baca PDF"
+        },
+        "online": {
+            "pdfToJpg": "PDF ke JPG",
+            "pdfToExcel": "PDF ke Excel",
+            "excelToPdf": "Unggul ke PDF",
+            "pdfToPowerpoint": "PDF ke PowerPoint",
+            "powerpointToPdf": "PowerPoint ke PDF",
+            "pdfToPng": "PDF ke PNG",
+            "pngToPdf": "PNG ke PDF",
+            "pdfToText": "PDF ke Teks",
+            "textToPdf": "Teks ke PDF",
+            "pdfToHtml": "PDF ke HTML",
+            "htmlToPdf": "HTML ke PDF",
+            "organizePages": "Atur Halaman PDF",
+            "addText": "Tambahkan Teks ke PDF",
+            "addImages": "Tambahkan Gambar ke PDF",
+            "highlightPdf": "Sorot PDF",
+            "watermarkPdf": "Tambahkan Tanda Air",
+            "cropPdf": "Pangkas PDF",
+            "pageNumbers": "Tambahkan Nomor Halaman",
+            "drawPdf": "Gambar di PDF",
+            "repairPdf": "Perbaikan PDF",
+            "flattenPdf": "Ratakan PDF",
+            "optimizePdf": "Optimalkan PDF",
+            "redactPdf": "Redit PDF",
+            "encryptPdf": "Enkripsi PDF",
+            "removePdfPassword": "Hapus Kata Sandi PDF",
+            "createForms": "Membuat Formulir PDF",
+            "editForms": "Edit Formulir PDF",
+            "signForms": "Tandatangani Formulir PDF",
+            "translateEnglish": "Terjemahkan PDF ke Bahasa Inggris",
+            "translateFrench": "Terjemahkan PDF ke bahasa Prancis",
+            "translateKinyarwanda": "Terjemahkan PDF ke Kinyarwanda",
+            "translateSwahili": "Terjemahkan PDF ke Swahili"
+        },
+        "utilities": {
+            "comparePdf": {
+                "title": "Bandingkan PDF",
+                "description": "Bandingkan dua dokumen PDF dan identifikasi perbedaannya."
+            },
+            "countPages": {
+                "title": "Hitung Halaman PDF",
+                "description": "Menghitung halaman dengan cepat dalam dokumen PDF."
+            },
+            "extractImages": {
+                "title": "Ekstrak Gambar dari PDF",
+                "description": "Ekstrak gambar dan gambar dari dokumen PDF."
+            },
+            "extractText": {
+                "title": "Ekstrak Teks dari PDF",
+                "description": "Ekstrak teks yang dapat dibaca dari file PDF."
+            },
+            "metadata": {
+                "title": "PDF Penampil Metadata",
+                "description": "Lihat properti dan metadata dokumen PDF."
+            },
+            "pageNumbering": {
+                "title": "PDF Penomoran Halaman",
+                "description": "Tambahkan nomor halaman ke dokumen PDF."
+            },
+            "fileInfo": {
+                "title": "PDF",
+                "description": "Lihat ukuran file PDF, jumlah halaman dan properti."
+            },
+            "pdfToZip": {
+                "title": "PDF ke ZIP",
+                "description": "Paket file terkait PDF ke dalam arsip ZIP."
+            },
+            "zipToPdf": {
+                "title": "ZIP ke PDF",
+                "description": "Ekstrak file PDF dari arsip ZIP."
+            }
+        },
+        "resources": {
+            "about": {
+                "title": "Tentang DocuFlow",
+                "description": "Pelajari tentang DocuFlow dan misi kami."
+            },
+            "howToUse": {
+                "title": "Cara Menggunakan DocuFlow",
+                "description": "Pelajari cara menggunakan alat PDF kami langkah demi langkah."
+            },
+            "tutorials": {
+                "title": "PDF Tutorial",
+                "description": "Jelajahi tutorial dan panduan untuk bekerja dengan PDF."
+            },
+            "help": {
+                "title": "Pusat Bantuan",
+                "description": "Temukan bantuan dan jawaban tentang DocuFlow."
+            },
+            "faq": {
+                "title": "Pertanyaan yang Sering Diajukan",
+                "description": "Temukan jawaban atas pertanyaan umum."
+            },
+            "contact": {
+                "title": "Hubungi Kami",
+                "description": "Hubungi tim DocuFlow."
+            },
+            "privacy": {
+                "title": "Kebijakan Privasi",
+                "description": "Pelajari bagaimana DocuFlow menangani privasi pengguna."
+            },
+            "terms": {
+                "title": "Ketentuan Layanan",
+                "description": "Baca syarat dan ketentuan penggunaan DocuFlow."
+            },
+            "blog": {
+                "title": "Blog",
+                "description": "Baca berita, pembaruan, dan kiat produktivitas PDF."
+            }
+        },
+        "comingSoonLabel": "SEGERA HADIR",
+        "comingSoonDescription": "Alat ini direncanakan tetapi belum tersedia. Kami akan memperbarui halaman ini jika sudah siap.",
+        "notFoundLabel": "HALAMAN TIDAK DITEMUKAN",
+        "notFoundTitle": "Kami tidak dapat menemukan halaman ini.",
+        "notFoundDescription": "Halaman mungkin telah berpindah atau alamatnya mungkin salah."
+    },
+    "meta":  {
+                 "title":  "DocuFlow - Alat PDF",
+                 "description":  "Konversi, kompres, terjemahkan, dan kelola dokumen PDF dengan DocuFlow."
+             },
+    "home":  {
+                 "eyebrow":  "Ruang kerja dokumen modern",
+                 "titleStart":  "Semua alat PDF Anda",
+                 "titleEnd":  "di satu tempat",
+                 "description":  "Konversi, kompres, terjemahkan, dan kelola dokumen PDF Anda dengan cepat menggunakan serangkaian alat berbasis browser yang terfokus.",
+                 "searchPlaceholder":  "Cari alat PDF...",
+                 "findTool":  "Temukan alat",
+                 "localPrivacy":  "Sebagian besar alat PDF memproses file secara lokal di perangkat Anda",
+                 "secure":  "Aman",
+                 "fast":  "Konversi cepat",
+                 "popular":  "ALAT POPULER",
+                 "toolSectionTitle":  "Semua yang Anda butuhkan, di satu tempat",
+                 "toolSectionDescription":  "Alat cepat dan sederhana yang dibuat untuk pekerjaan dokumen sehari-hari.",
+                 "whyChoose":  "MENGAPA MEMILIH KAMI",
+                 "benefitsTitle":  "Dibuat untuk pengalaman dokumen yang lebih sederhana",
+                 "howItWorks":  "BAGAIMANA CARA KERJANYA",
+                 "stepsTitle":  "Tiga langkah. Satu hasil bersih.",
+                 "benefits":  {
+                                  "free":  [
+                                               "Alat PDF gratis",
+                                               "Gunakan alat dokumen penting tanpa biaya."
+                                           ],
+                                  "account":  [
+                                                  "Tidak diperlukan akun",
+                                                  "Mulai bekerja segera tanpa mendaftar."
+                                              ],
+                                  "local":  [
+                                                "Pemrosesan lokal",
+                                                "Dokumen Anda tetap ada di browser Anda."
+                                            ],
+                                  "simple":  [
+                                                 "Antarmuka yang sederhana",
+                                                 "Kontrol yang jelas dan alur kerja yang mudah dan terfokus."
+                                             ],
+                                  "fast":  [
+                                               "Alur kerja yang cepat",
+                                               "Memproses file dalam hitungan detik tanpa menunggu server."
+                                           ],
+                                  "private":  [
+                                                  "Berfokus pada privasi",
+                                                  "Sebagian besar alat dijalankan secara lokal; terjemahan mengirimkan teks yang diekstraksi ke penyedianya."
+                                              ]
+                              },
+                 "steps":  [
+                               [
+                                   "Pilih dokumen Anda",
+                                   "Unggah file PDF, JPG, atau DOCX dari perangkat Anda."
+                               ],
+                               [
+                                   "Proses di browser Anda",
+                                   "Pilih pengaturan dan biarkan alat lokal yang bekerja."
+                               ],
+                               [
+                                   "Unduh hasil Anda",
+                                   "Simpan file yang sudah selesai langsung ke perangkat Anda."
+                               ]
+                           ]
+             },
+    "tools":  {
+                  "pdfToWord":  [
+                                    "PDF ke Word",
+                                    "Ubah teks PDF menjadi dokumen Word yang dapat diedit."
+                                ],
+                  "translatePdf":  [
+                                       "Terjemahkan PDF",
+                                       "Terjemahkan teks PDF ke bahasa lain dan unduh PDF baru."
+                                   ],
+                  "jpgToPdf":  [
+                                   "JPG ke PDF",
+                                   "Ubah gambar JPG menjadi satu file PDF yang terorganisir."
+                               ],
+                  "compressPdf":  [
+                                      "Kompres PDF",
+                                      "Kurangi ukuran PDF tanpa mengorbankan kualitas secara berlebihan."
+                                  ],
+                  "mergePdf":  [
+                                   "Gabungkan PDF",
+                                   "Gabungkan beberapa PDF dalam urutan pilihan Anda."
+                               ],
+                  "wordToPdf":  [
+                                    "Word ke PDF",
+                                    "Buat PDF dari dokumen DOCX sepenuhnya di browser Anda."
+                                ],
+                  "splitPdf":  [
+                                   "Pisahkan PDF",
+                                   "Pisahkan dokumen menjadi rentang halaman atau file individual."
+                               ],
+                  "rotatePdf":  [
+                                    "Putar Halaman PDF",
+                                    "Putar halaman yang dipilih dan pertahankan kualitas aslinya."
+                                ],
+                  "deletePdf":  [
+                                    "Hapus Halaman PDF",
+                                    "Hapus halaman yang tidak diinginkan dari dokumen PDF."
+                                ],
+                  "extractPdf":  [
+                                     "Ekstrak Halaman PDF",
+                                     "Simpan halaman atau rentang yang dipilih ke PDF baru."
+                                 ],
+                  "reorderPdf":  [
+                                     "Atur Ulang Halaman PDF",
+                                     "Susun halaman PDF Anda dalam urutan baru."
+                                 ],
+                  "annotatePdf":  [
+                                      "Anotasi PDF",
+                                      "Sorot, gambar, dan tambahkan catatan pada halaman PDF."
+                                  ],
+                  "fillPdf":  [
+                                  "Isi Formulir PDF",
+                                  "Lengkapi bidang interaktif atau tambahkan teks ke PDF."
+                              ],
+                  "signPdf":  [
+                                  "Tanda Tangani PDF",
+                                  "Tambahkan tanda tangan elektronik yang digambar, diketik, atau diunggah."
+                              ],
+                  "protectPdf":  [
+                                     "Lindungi PDF",
+                                     "Enkripsi PDF Anda dengan kata sandi dan izin."
+                                 ],
+                  "unlockPdf":  [
+                                    "Buka Kunci PDF",
+                                    "Hapus perlindungan menggunakan kata sandi yang benar."
+                                ]
+              },
+    "footer":  {
+                   "description":  "Alat dokumen pribadi sederhana yang dijalankan langsung di browser Anda.",
+                   "tools":  "Alat PDF",
+                   "company":  "Perusahaan",
+                   "about":  "Tentang",
+                   "privacy":  "Kebijakan Privasi",
+                   "terms":  "Ketentuan Penggunaan",
+                   "copyright":  "© {{year}} DocuFlow. Semua hak dilindungi undang-undang."
+               },
+    "common":  {
+                   "home":  "Rumah",
+                   "openTool":  "Buka Alat",
+                   "dropFiles":  "Letakkan file Anda di sini",
+                   "clickBrowse":  "atau klik untuk menelusuri",
+                   "browseFiles":  "Telusuri file",
+                   "filesStayLocal":  "File Anda tetap ada di perangkat Anda",
+                   "dropPdf":  "Letakkan PDF Anda di sini",
+                   "dropAnotherPdf":  "Letakkan PDF lainnya di sini",
+                   "choosePdfDevice":  "atau pilih PDF dari perangkat Anda (hingga 100 MB)",
+                   "chooseFilesDevice":  "atau pilih file dari perangkat Anda",
+                   "choosePdf":  "Pilih File PDF",
+                   "reset":  "Setel ulang",
+                   "resetAll":  "Setel ulang semua",
+                   "backHome":  "Kembali ke Rumah",
+                   "download":  "Unduh berkas",
+                   "processing":  "Memproses...",
+                   "loading":  "Memuat...",
+                   "page":  "Halaman {{number}}",
+                   "pages":  "{{count}} halaman",
+                   "originalSize":  "Ukuran asli",
+                   "compressedSize":  "Ukuran terkompresi",
+                   "color":  "Warna",
+                   "textSize":  "Ukuran teks",
+                   "textColor":  "Warna teks",
+                   "selectAll":  "Pilih semua",
+                   "clearSelection":  "Hapus pilihan",
+                   "cancel":  "Batalkan",
+                   "confirmDelete":  "Konfirmasi penghapusan",
+                   "pageRangePlaceholder":  "1-3, 5, 8-10",
+                   "moveUp":  "Naik",
+                   "moveDown":  "Pindah ke bawah",
+                   "pdfPreview":  "Pratinjau PDF",
+                   "usLetter":  "US Letter",
+                   "original":  "Asli",
+                   "privateTitle":  "Pribadi berdasarkan desain",
+                   "privateDescription":  "Pemrosesan terjadi secara lokal di browser Anda. Tidak ada dokumen yang diunggah.",
+                   "removeFile":  "Hapus {{filename}}",
+                   "uploadRejected":  "Satu atau beberapa file ditolak. Setiap file harus valid dan berukuran di bawah 100 MB.",
+                   "homeBreadcrumb":  "Rumah"
+               },
+    "toolShell":  {
+                      "breadcrumbHome":  "Rumah"
+                  },
+    "toolPages":  {
+                      "pdfToWord":  [
+                                        "Ekstrak teks PDF ke dalam dokumen DOCX yang dapat diedit.",
+                                        "Mengekstrak teks",
+                                        "Konversi selesai. PDF yang dipindai mungkin tidak berisi teks yang dapat diekstrak.",
+                                        "Tidak dapat mengonversi PDF ini.",
+                                        "Mengonversi...",
+                                        "Konversi ke Word",
+                                        "Batasan yang diketahui:",
+                                        "OCR tidak termasuk. Tata letak, tabel, gambar, dan font yang rumit mungkin tidak dapat dipertahankan dengan tepat."
+                                    ],
+                      "jpgToPdf":  [
+                                       "Gabungkan gambar JPG menjadi satu PDF, sesuai urutan yang Anda pilih.",
+                                       "Gambar {{number}}",
+                                       "Naik",
+                                       "Pindah ke bawah",
+                                       "Hapus",
+                                       "Ukuran halaman",
+                                       "Orientasi",
+                                       "Penyesuaian gambar",
+                                       "Tegak",
+                                       "Lanskap",
+                                       "Tampilkan seluruh gambar",
+                                       "Isi halaman",
+                                       "Membuat PDF",
+                                       "PDF Anda sudah siap.",
+                                       "Tidak dapat membuat PDF.",
+                                       "Membuat...",
+                                       "Konversikan ke PDF",
+                                       "Setel ulang semua",
+                                       "US Letter",
+                                       "Asli"
+                                   ],
+                      "compressPdf":  [
+                                          "Kurangi ukuran file dengan pengoptimalan lokal browser.",
+                                          "Tingkat kompresi",
+                                          "Rendah",
+                                          "Pembersihan cepat dengan perubahan visual minimal",
+                                          "Sedang",
+                                          "Ukuran dan kualitas seimbang",
+                                          "Tinggi",
+                                          "Hasil lebih kecil, kualitas gambar lebih rendah",
+                                          "Mengompresi PDF",
+                                          "Mengompresi...",
+                                          "Kompres PDF",
+                                          "Tidak dapat mengompresi PDF ini.",
+                                          "Dikurangi sebesar {{size}} ({{percent}}%).",
+                                          "Kompresi selesai, namun hasilnya {{size}} lebih besar dari aslinya. Dokumen asli mungkin sudah dioptimalkan."
+                                      ],
+                      "mergePdf":  [
+                                       "Gabungkan beberapa PDF sambil mempertahankan urutan halaman dalam setiap file.",
+                                       "Menggabungkan PDF",
+                                       "Penggabungan...",
+                                       "Gabungkan PDF",
+                                       "Berhasil digabungkan (halaman {{count}}).",
+                                       "Tidak dapat menggabungkan file PDF ini.",
+                                       "Setel ulang",
+                                       "{{size}} · {{count}} halaman"
+                                   ],
+                      "wordToPdf":  [
+                                        "Konversikan dokumen DOCX menjadi PDF sepenuhnya di browser Anda.",
+                                        "Dokumen dipilih dan siap untuk konversi lokal.",
+                                        "Pratinjau dokumen akan muncul setelah diunggah.",
+                                        "Rendering dokumen",
+                                        "PDF dibuat. Beberapa format DOCX yang tidak didukung mungkin berbeda.",
+                                        "PDF Anda sudah siap.",
+                                        "Tidak dapat mengonversi berkas DOCX ini.",
+                                        "Mengonversi...",
+                                        "Konversikan ke PDF",
+                                        "Catatan pemformatan:",
+                                        "Paragraf, judul, tabel, dan gambar didukung dimana Mammoth dapat menafsirkannya. Tata letak tingkat lanjut mungkin berbeda."
+                                    ],
+                      "split":  [
+                                    "Pisahkan PDF menjadi rentang halaman, grup yang sama, atau halaman individual."
+                                ],
+                      "rotate":  [
+                                     "Putar halaman yang dipilih dan simpan orientasi baru secara permanen."
+                                 ],
+                      "delete":  [
+                                     "Pilih dan hapus halaman dari PDF Anda sambil menjaga sisanya tetap utuh."
+                                 ],
+                      "extract":  [
+                                      "Simpan halaman yang dipilih atau rentang halaman khusus sebagai PDF baru."
+                                  ],
+                      "reorder":  [
+                                      "Susun halaman PDF Anda dalam urutan baru."
+                                  ],
+                      "filePageCount":  "{{size}} · {{count}} halaman",
+                      "loadingPdfPages":  "Memuat halaman PDF",
+                      "splitPdf":  "Pisahkan PDF",
+                      "applyRotation":  "Terapkan rotasi",
+                      "exportPdf":  "Ekspor PDF",
+                      "extractPages":  "Ekstrak halaman",
+                      "exportReorderedPdf":  "Ekspor memesan ulang PDF",
+                      "processing":  "Memproses...",
+                      "reset":  "Setel ulang",
+                      "deleteKeepPage":  "Pilih setidaknya satu halaman untuk disimpan sebelum mengekspor.",
+                      "markedForDeletion":  "Akan dihapus",
+                      "pageRanges":  "Rentang halaman",
+                      "everyPage":  "Setiap halaman",
+                      "equalGroups":  "Grup halaman yang sama",
+                      "splitMethod":  "Metode terpisah",
+                      "rangeHelp":  "Rentang (gunakan titik koma atau baris baru antar dokumen)",
+                      "pagesPerDocument":  "Halaman per dokumen",
+                      "preview":  "Pratinjau: dokumen {{count}}",
+                      "part":  "Bagian {{number}}: {{pages}}",
+                      "selectedPageCount":  "{{count}} halaman dipilih",
+                      "selectedCountRemaining":  "{{selected}} halaman tersisa · {{remaining}} yang dipilih",
+                      "rotateLeft":  "Putar ke kiri",
+                      "rotateRight":  "Putar ke kanan",
+                      "clockwise":  "{{degrees}}° searah jarum jam",
+                      "deleteSelected":  "Hapus yang dipilih",
+                      "confirmDeleteMessage":  "Hapus {{count}} halaman yang dipilih? Hal ini tidak dapat dibatalkan.",
+                      "customPageRanges":  "Rentang halaman khusus",
+                      "extractSeparately":  "Ekstrak setiap halaman yang dipilih secara terpisah",
+                      "zipIndividual":  "Mengunduh masing-masing PDF bersama-sama sebagai file ZIP.",
+                      "reorderHint":  "Seret dan lepas halaman, atau gunakan panah atas/bawah untuk mengatur urutan baru.",
+                      "newSequence":  "Urutan baru:",
+                      "dropPdfBrowse":  "atau klik untuk menelusuri",
+                      "noPagesRemain":  "Setidaknya satu halaman harus tetap berada di PDF yang diekspor.",
+                      "selectPagesToExtract":  "Pilih halaman atau masukkan rentang halaman yang akan diekstraksi.",
+                      "readyZip":  "Arsip ZIP Anda siap diunduh.",
+                      "readyPdf":  "PDF Anda siap diunduh.",
+                      "selectedOrientation":  "Orientasi halaman yang dipilih diperbarui. Ekspor untuk menerapkan rotasi.",
+                      "markedDeleted":  "{{count}} halaman ditandai untuk dihapus. Ekspor untuk menyimpan perubahan.",
+                      "waitForProcessing":  "Tunggu hingga operasi PDF saat ini selesai sebelum memilih file lain.",
+                      "fileTooLarge":  "File ini lebih besar dari batas 100 MB.",
+                      "invalidPdf":  "Silakan pilih file PDF yang valid.",
+                      "couldNotOpen":  "Tidak dapat membuka PDF ini.",
+                      "enterRangeGroup":  "Masukkan setidaknya satu rentang halaman, misalnya 1-3; 4-6.",
+                      "pagePreviewLabel":  "halaman PDF",
+                      "confirmDeleteTitle":  "Konfirmasikan penghapusan halaman",
+                      "rotationControls":  "Kontrol rotasi",
+                      "applyingRotations":  "Menerapkan rotasi",
+                      "creatingFiles":  "Membuat file PDF",
+                      "documentsIncluded":  "Dokumen {{count}} disertakan."
+                  },
+    "translate":  {
+                      "title":  "Terjemahkan PDF",
+                      "description":  "Terjemahkan teks yang dapat dipilih dalam PDF dan buat dokumen terjemahan baru.",
+                      "dropPdf":  "Letakkan PDF di sini",
+                      "chooseDevice":  "atau pilih file dari perangkat Anda",
+                      "choosePdf":  "Pilih File PDF",
+                      "infoTitle":  "Terjemahkan dokumen Anda",
+                      "infoDescription":  "Teks diekstraksi di browser Anda dan dikirim ke layanan terjemahan. PDF asli Anda tidak pernah diunggah.",
+                      "from":  "Terjemahkan Dari",
+                      "to":  "Terjemahkan Ke",
+                      "autoDetect":  "Deteksi Otomatis",
+                      "swap":  "Tukar bahasa",
+                      "chooseSourceToSwap":  "Pilih bahasa sumber untuk ditukar",
+                      "differentLanguages":  "Pilih dua bahasa berbeda untuk menerjemahkan PDF ini.",
+                      "checkExtract":  "Memeriksa PDF dan mengekstrak teks yang dapat dipilih",
+                      "translating":  "Menerjemahkan teks yang diekstraksi",
+                      "creating":  "Membuat PDF yang diterjemahkan",
+                      "progress":  "Kemajuan secara keseluruhan",
+                      "complete":  "Terjemahan selesai. Tinjau pratinjau sebelum mengunduh.",
+                      "detected":  "Bahasa sumber yang terdeteksi: {{language}}.",
+                      "previewLabel":  "Pratinjau PDF yang diterjemahkan",
+                      "previewHeading":  "Pratinjau dokumen yang diterjemahkan",
+                      "previewNote":  "PDF dibuat ulang dari teks terjemahan. Ukuran dan urutan halaman dipertahankan; pemformatan kompleks mungkin berbeda.",
+                      "download":  "Unduh Diterjemahkan PDF",
+                      "another":  "Terjemahkan PDF lainnya",
+                      "limitationsTitle":  "Sebelum Anda mulai:",
+                      "limitations":  "Halaman yang dipindai memerlukan OCR, yang tidak disertakan. Halaman berbasis teks dibuat ulang dengan font browser berkemampuan Unicode; ilustrasi asli dan tata letak yang rumit tidak dipertahankan, dan teks terjemahan dalam keluaran tidak dapat dipilih.",
+                      "scanOnly":  "Tidak ditemukan teks yang dapat dipilih. Tampaknya ini adalah PDF yang dipindai; OCR tidak tersedia di alat ini.",
+                      "partialScan":  "Beberapa halaman tidak dapat diterjemahkan karena tidak ditemukan teks yang dapat dipilih (halaman {{pages}}). Kemungkinan besar ini adalah halaman yang dipindai; OCR tidak tersedia, jadi teks placeholder disertakan.",
+                      "privacy":  "PDF Anda tetap berada di browser. Teks yang diekstraksi dikirim ke Google Cloud Translation melalui server terjemahan situs ini.",
+                      "processingError":  "PDF tidak dapat diterjemahkan. Silakan coba file lain.",
+                      "fileNotPdf":  "File itu bukan PDF. Pilih dokumen PDF untuk melanjutkan.",
+                      "fileEmpty":  "File PDF ini kosong. Pilih dokumen lain.",
+                      "fileTooLarge":  "PDF ini lebih besar dari batas file 100 MB.",
+                      "badPdf":  "PDF ini tidak valid, rusak, atau tidak dapat dibuka.",
+                      "passwordPdf":  "PDF ini dilindungi kata sandi. Buka kuncinya sebelum menerjemahkan.",
+                      "serverOffline":  "Tidak dapat menghubungi layanan terjemahan. Periksa apakah server terjemahan sedang berjalan.",
+                      "providerError":  "Layanan terjemahan tidak dapat menerjemahkan dokumen ini.",
+                      "incomplete":  "Layanan terjemahan memberikan hasil yang tidak lengkap.",
+                      "invalidResult":  "Layanan terjemahan memberikan hasil yang tidak valid.",
+                      "mismatch":  "Halaman yang diterjemahkan tidak cocok dengan sumber PDF.",
+                      "untranslatedPage":  "Tidak ada teks yang dapat dipilih yang dapat diekstraksi dari halaman pindaian ini. OCR tidak tersedia, jadi halaman ini tidak diterjemahkan."
+                  },
+    "advanced":  {
+                     "signatureMethod":  "Metode pembuatan tanda tangan",
+                     "draw":  "Menggambar",
+                     "type":  "Ketik",
+                     "upload":  "Unggah",
+                     "drawSignature":  "Gambarlah tanda tangan",
+                     "clearSignature":  "Tanda tangan yang jelas",
+                     "typeSignature":  "Ketikkan tanda tangan Anda",
+                     "yourName":  "Namamu",
+                     "signatureStyle":  "Gaya tanda tangan",
+                     "chooseSignatureImage":  "Pilih gambar tanda tangan PNG atau JPEG (hingga 10 MB)",
+                     "signatureReady":  "Tanda tangan siap — pilih “Tempatkan tanda tangan” lalu klik PDF.",
+                     "selectOption":  "Pilih sebuah opsi",
+                     "unsupportedField":  "{{name}} — jenis kolom ini tidak dapat diisi di browser.",
+                     "hide":  "Sembunyikan",
+                     "show":  "Tunjukkan",
+                     "backHome":  "Kembali ke Rumah",
+                     "pdfSelected":  "{{size}} · PDF dipilih",
+                     "annotationTools":  "Alat anotasi",
+                     "comment":  "Komentar",
+                     "text":  "Teks",
+                     "writeNote":  "Tulis catatan",
+                     "placeText":  "Ketik teks untuk ditempatkan di halaman",
+                     "createSignature":  "Buat tanda tangan elektronik Anda",
+                     "placeSignature":  "Tempatkan tanda tangan",
+                     "moveResize":  "Pindahkan / ubah ukuran",
+                     "addSigningDate":  "Tambahkan tanggal penandatanganan di sebelah tanda tangan",
+                     "signingDate":  "Tanggal penandatanganan",
+                     "signatureDisclaimer":  "Tanda tangan elektronik yang dibuat di sini bukanlah tanda tangan digital yang berbasis sertifikat atau terverifikasi secara hukum.",
+                     "completeFields":  "Isi kolom formulir",
+                     "detectingFields":  "Mendeteksi bidang formulir…",
+                     "noFields":  "Tidak ada bidang interaktif yang terdeteksi. Ketik teks di bawah dan klik halaman untuk memposisikannya.",
+                     "textToAdd":  "Teks untuk ditambahkan ke halaman",
+                     "clickToPlace":  "Ketik teks, lalu klik halaman PDF",
+                     "annotatePreview":  "Beri anotasi pada PDF Anda",
+                     "placeSignaturePreview":  "Tempatkan tanda tangan Anda",
+                     "pdfPreview":  "Pratinjau PDF",
+                     "active":  "Aktif: {{tool}}",
+                     "clickToPlaceText":  "Klik halaman untuk menempatkan teks",
+                     "processedDocument":  "Dokumen yang diproses",
+                     "originalDocument":  "Dokumen asli",
+                     "openingPassword":  "Tetapkan kata sandi pembuka",
+                     "passwordInstructions":  "Gunakan minimal 8 karakter dengan huruf besar dan kecil serta angka. Kata sandi diproses secara lokal dan tidak pernah dicatat.",
+                     "password":  "Kata sandi",
+                     "confirmPassword":  "Konfirmasikan kata sandi",
+                     "passwordMismatch":  "Kata sandinya tidak cocok.",
+                     "passwordLength":  "Setidaknya 8 karakter",
+                     "passwordUpper":  "Huruf besar",
+                     "passwordLower":  "Sebuah huruf kecil",
+                     "passwordNumber":  "Sebuah angka",
+                     "restrictPermissions":  "Batasi izin dokumen",
+                     "allowPrinting":  "Izinkan pencetakan",
+                     "allowCopying":  "Izinkan menyalin teks dan gambar",
+                     "allowEditing":  "Izinkan pengeditan",
+                     "permissionDisclaimer":  "Pembatasan izin diberlakukan oleh pembaca PDF yang menghormati standar PDF; mereka bukan pengganti untuk mengontrol akses ke file bersama.",
+                     "existingPassword":  "Masukkan kata sandi yang ada",
+                     "authorizedUnlock":  "Hanya dokumen yang Anda izinkan untuk membuka kuncinya yang dapat diproses. Alat ini memverifikasi kata sandi; itu tidak melewati kata sandi yang tidak dikenal.",
+                     "pdfPassword":  "Kata sandi PDF",
+                     "xfaNote":  "Jika PDF menggunakan kolom XFA yang tidak didukung, browser ini tidak dapat mengisinya. Beberapa tampilan lapangan mungkin berbeda pada pemirsa PDF lainnya.",
+                     "processingLocal":  "Memproses PDF secara lokal",
+                     "resultPreview":  "Pratinjau dokumen yang diproses",
+                     "processing":  "Memproses…",
+                     "saveAnnotations":  "Simpan anotasi",
+                     "saveFilled":  "Simpan PDF yang terisi",
+                     "saveSigned":  "Simpan PDF yang ditandatangani",
+                     "encrypt":  "Enkripsi PDF",
+                     "unlock":  "Buka kunci PDF",
+                     "protectComplete":  "PDF Anda dienkripsi. Simpan kata sandi di tempat yang aman; itu tidak dapat dipulihkan dari file ini.",
+                     "unlockComplete":  "Kata sandi PDF telah diverifikasi dan dihapus.",
+                     "signComplete":  "Tanda tangan elektronik Anda telah ditambahkan. Ini bukan tanda tangan digital berbasis sertifikat.",
+                     "fillComplete":  "Perubahan formulir Anda siap untuk dipratinjau dan diunduh.",
+                     "annotateComplete":  "Anotasi Anda siap untuk dipratinjau dan diunduh.",
+                     "couldNotProcess":  "Tidak dapat memproses PDF ini.",
+                     "drawSignatureMethod":  "Gambarlah tanda tangan",
+                     "removeSignature":  "Hapus tanda tangan",
+                     "signatureDrawHint":  "Seret pada halaman untuk menggambar.",
+                     "signatureSelectHint":  "Pilih dan seret tanda tangan untuk mengubah posisinya.",
+                     "signatureMarkHint":  "Seret melintasi area teks yang ingin Anda tandai.",
+                     "signaturePlaceHint":  "Klik halaman untuk menempatkan teks, komentar, atau tanda tangan Anda.",
+                     "enterCommentBeforePlacing":  "Masukkan komentar sebelum menempatkannya.",
+                     "enterTextBeforePlacing":  "Masukkan teks sebelum menempatkannya.",
+                     "createSignatureBeforePlacing":  "Buat atau unggah tanda tangan sebelum menempatkannya.",
+                     "rendering":  "Merender PDF…",
+                     "loadingPreview":  "Memuat pratinjau PDF…",
+                     "undo":  "Membatalkan",
+                     "redo":  "Ulangi",
+                     "previous":  "Sebelumnya",
+                     "next":  "Selanjutnya",
+                     "pageOf":  "Halaman {{page}} dari {{total}}",
+                     "signatureUploadError":  "Pilih gambar PNG atau JPEG yang lebih kecil dari 10 MB.",
+                     "signatureReadError":  "Tidak dapat membaca gambar tanda tangan.",
+                     "formInspectError":  "Tidak dapat memeriksa formulir PDF ini.",
+                     "formInspectXfaError":  "Tidak dapat memeriksa formulir PDF ini. XFA atau kolom formulir yang tidak didukung mungkin tidak dapat diedit.",
+                     "drawText":  "Tambahkan teks",
+                     "textOnPage":  "Teks untuk ditambahkan ke halaman",
+                     "passwordProtect":  "Lindungi PDF",
+                     "toolSignature":  "Tanda tangan",
+                     "toolSelect":  "Pilih",
+                     "toolHighlight":  "Sorot",
+                     "toolUnderline":  "Garis bawahi",
+                     "toolStrikethrough":  "Dicoret",
+                     "toolTextBox":  "Kotak teks",
+                     "toolComment":  "Komentar",
+                     "toolPencil":  "Pensil",
+                     "toolRectangle":  "Persegi panjang",
+                     "toolCircle":  "Lingkaran",
+                     "toolArrow":  "Panah",
+                     "annotateDescription":  "Tandai halaman, tambahkan catatan, dan gambar langsung di atas PDF asli Anda.",
+                     "fillDescription":  "Lengkapi bidang PDF interaktif atau tempatkan teks pada formulir non-interaktif.",
+                     "signDescription":  "Tambahkan tanda tangan elektronik yang digambar, diketik, atau diunggah ke PDF Anda.",
+                     "protectDescription":  "Enkripsi PDF dengan kata sandi pembuka dan batasan izin opsional.",
+                     "unlockDescription":  "Hapus proteksi kata sandi ketika Anda mengetahui kata sandi dokumen."
+                 },
+    "editor":  {
+                   "pageEditor":  "Editor halaman PDF",
+                   "undo":  "Membatalkan",
+                   "redo":  "Ulangi",
+                   "removeSignature":  "Hapus tanda tangan",
+                   "selectHint":  "Pilih dan seret tanda tangan untuk mengubah posisinya.",
+                   "markHint":  "Seret melintasi area teks yang ingin Anda tandai.",
+                   "drawHint":  "Seret pada halaman untuk menggambar.",
+                   "placeHint":  "Klik halaman untuk menempatkan teks, komentar, atau tanda tangan Anda.",
+                   "rendering":  "Merender PDF…",
+                   "loadingPreview":  "Memuat pratinjau PDF…",
+                   "previous":  "Sebelumnya",
+                   "page":  "Halaman {{page}} dari {{total}}",
+                   "next":  "Selanjutnya"
+               },
+    "about":  {
+                  "title":  "Tentang DocuFlow",
+                  "description":  "DocuFlow adalah serangkaian alat produktivitas PDF berbasis browser yang terfokus. Ini dirancang untuk membuat tugas dokumen sehari-hari menjadi sederhana sekaligus menyimpan konten dokumen di perangkat pengguna.",
+                  "local":  "Lokal secara default",
+                  "localDescription":  "Konversi dijalankan di memori browser menggunakan perpustakaan JavaScript yang sudah ada.",
+                  "noAccount":  "Tidak ada akun",
+                  "noAccountDescription":  "Tidak ada alur pendaftaran atau akun penyimpanan dokumen yang diperlukan.",
+                  "expandable":  "Dapat diperluas",
+                  "expandableDescription":  "Setiap alat diisolasi di balik komponen dan arsitektur layanan yang dapat digunakan kembali."
+              },
+    "privacy":  {
+                    "title":  "Kebijakan Privasi",
+                    "description":  "Sebagian besar alat DocuFlow memproses dokumen secara lokal di browser Anda. Terjemahkan PDF mengekstrak teks di browser Anda dan mengirimkan teks tersebut ke Google Cloud Translation melalui server situs ini untuk melakukan terjemahan yang diminta. PDF sendiri tidak dikirimkan ke penyedia terjemahan.",
+                    "storageTitle":  "Penyimpanan dokumen",
+                    "storage":  "File tetap berada di memori browser saat alat terbuka. Kami tidak memelihara database dokumen jarak jauh atau layanan pengunggahan dokumen. Untuk terjemahan, teks yang diekstraksi dikirim ke Google Cloud Translation dan ditangani berdasarkan persyaratan layanan dan kebijakan data Google yang berlaku.",
+                    "downloadsTitle":  "Unduhan",
+                    "downloads":  "File yang dihasilkan dibuat sebagai gumpalan browser lokal dan dapat diunduh langsung ke perangkat Anda.",
+                    "thirdPartyTitle":  "Layanan pihak ketiga",
+                    "thirdParty":  "Alat Terjemahan PDF menggunakan Google Cloud Translation. Tidak ada layanan OCR yang digunakan saat ini."
+                },
+    "errors":  {
+                   "processing":  "Operasi tidak dapat diselesaikan. Silakan coba lagi.",
+                   "pleaseSelectPdf":  "Silakan pilih file PDF.",
+                   "pdfTooLarge":  "PDF ini lebih besar dari batas 100 MB.",
+                   "choosePdf":  "Silakan pilih file PDF.",
+                   "passwordProtectedUnlock":  "PDF ini dilindungi kata sandi. Gunakan Buka Kunci PDF terlebih dahulu.",
+                   "pdfInvalid":  "PDF ini tidak valid, rusak, atau tidak dapat dibuka.",
+                   "formInspect":  "Tidak dapat memeriksa formulir PDF ini. XFA atau kolom formulir yang tidak didukung mungkin tidak dapat diedit.",
+                   "alreadyProtected":  "PDF ini sudah dilindungi kata sandi. Buka kuncinya sebelum menerapkan kata sandi baru.",
+                   "pdfInvalidCorrupted":  "PDF ini tidak valid atau rusak.",
+                   "validPdf":  "File ini bukan PDF yang valid.",
+                   "notPasswordProtected":  "PDF ini tidak dilindungi kata sandi.",
+                   "unsupportedEncryptionUnlock":  "PDF ini menggunakan enkripsi yang tidak didukung. Itu tidak dapat dibuka kuncinya di browser ini.",
+                   "incorrectPassword":  "Kata sandinya salah.",
+                   "damagedEncryption":  "PDF ini menggunakan format enkripsi yang tidak didukung atau rusak.",
+                   "couldNotUnlock":  "Kata sandi tidak dapat membuka kunci PDF ini.",
+                   "noPdfPages":  "PDF ini tidak berisi halaman apa pun.",
+                   "preservePages":  "Tidak dapat menyimpan semua halaman saat menghapus kata sandi PDF ini.",
+                   "previewRender":  "Tidak dapat merender pratinjau halaman PDF.",
+                   "unlockRetry":  "PDF ini dilindungi kata sandi. Silakan buka kuncinya dan coba lagi.",
+                   "exportPage":  "Pilih setidaknya satu halaman untuk diekspor.",
+                   "enterRanges":  "Masukkan satu atau beberapa nomor halaman atau rentang.",
+                   "invalidRange":  "{{range}} bukan nomor halaman atau rentang yang valid.",
+                   "pageRangeBounds":  "Rentang halaman harus antara 1 dan {{count}}.",
+                   "enterRangeGroup":  "Masukkan setidaknya satu rentang halaman, misalnya 1-3; 4-6.",
+                   "waitForOperation":  "Tunggu hingga operasi PDF saat ini selesai sebelum memilih file lain.",
+                   "atLeastOnePage":  "Masukkan ukuran grup halaman minimal 1.",
+                   "selectPagesExtract":  "Pilih halaman atau masukkan rentang halaman yang akan diekstraksi.",
+                   "couldNotOpen":  "Tidak dapat membuka PDF ini.",
+                   "exportRemaining":  "Setidaknya satu halaman harus tetap berada di PDF yang diekspor.",
+                   "zipReady":  "Arsip ZIP Anda siap diunduh.",
+                   "pdfReady":  "PDF Anda siap diunduh.",
+                   "translationNotConfigured":  "Terjemahan tidak dikonfigurasi. Administrator situs harus mengatur GOOGLE_TRANSLATE_API_KEY di server terjemahan.",
+                   "translationTooManyRequests":  "Terlalu banyak permintaan terjemahan. Harap tunggu sebentar dan coba lagi.",
+                   "translationFailed":  "Layanan terjemahan tidak dapat menerjemahkan dokumen ini.",
+                   "translationServerOffline":  "Tidak dapat menghubungi layanan terjemahan. Periksa apakah server terjemahan sedang berjalan."
+               }
+}

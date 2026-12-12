@@ -1,0 +1,746 @@
+{
+    "nav":  {
+                "home":  "ホーム",
+                "allTools":  "すべての PDF ツール",
+                "pdfConverter":  "PDF コンバーター",
+                "about":  "DocuFlowについて",
+                "privacy":  "プライバシー",
+                "moreTools":  "その他の PDF ツール",
+                "searchTools":  "検索 PDF ツール",
+                "toggleMenu":  "メニュー切り替え",
+                "annotate":  "注釈付け PDF",
+                "fillForm":  "記入 PDF フォーム",
+                "sign":  "署名 PDF",
+                "protect":  "保護 PDF",
+                "unlock":  "PDF のロックを解除",
+                "language":  "言語の選択",
+                "primary":  "プライマリ ナビゲーション",
+                "ai":  "AI機能",
+                "pdfSoftware":  "PDF ソフトウェア",
+                "pdfOnlineTools":  "PDF オンライン ツール",
+                "utilities":  "ユーティリティ",
+                "resources":  "リソース"
+            },
+    "megaMenu": {
+        "aiIntro": "PDF ドキュメントの操作に役立つインテリジェントなツール。",
+        "softwareTitle": "ソフトウェア",
+        "featuresTitle": "特長",
+        "categories": {
+            "convert": "PDF変換",
+            "organize": "PDF の整理",
+            "edit": "PDF編集",
+            "compress": "圧縮と最適化",
+            "security": "PDF セキュリティ",
+            "forms": "PDF フォーム",
+            "translate": "PDFを翻訳"
+        },
+        "platforms": {
+            "windows": {
+                "title": "DocuFlow Windows版",
+                "description": "ドキュメントを編集、変換、管理するための Windows 用の強力な PDF ツール."
+            },
+            "macos": {
+                "title": "DocuFlow macOS版",
+                "description": "Mac ユーザー向けのプロフェッショナル PDF ワークフロー."
+            },
+            "ios": {
+                "title": "DocuFlow iOS版",
+                "description": "iPhone および iPad で PDF ドキュメントを管理および編集します。"
+            },
+            "android": {
+                "title": "DocuFlow Android版",
+                "description": "Android で PDF 編集および変換ツールにアクセスします。"
+            }
+        },
+        "ai": {
+            "chatPdf": {
+                "title": "PDFとチャット",
+                "description": "AIを使ってPDF文書と対話し、質問してすぐに回答を得られます。"
+            },
+            "pdfEditor": {
+                "title": "AI PDF エディタ",
+                "description": "AI を活用した編集ツールを使用して PDF ドキュメントを編集および改善します。"
+            },
+            "pdfCopilot": {
+                "title": "PDF コパイロット",
+                "description": "ドキュメントを操作するためのインテリジェントな PDF アシスタント。"
+            },
+            "pdfSummarizer": {
+                "title": "AI PDF サマライザー",
+                "description": "長い PDF ドキュメントを明確かつ簡潔な情報に要約します。"
+            },
+            "pdfTranslator": {
+                "title": "AI PDF トランスレーター",
+                "description": "PDF ドキュメントを複数の言語に翻訳します。"
+            }
+        },
+        "features": {
+            "editPdf": "PDF編集",
+            "convertPdf": "PDF変換",
+            "organizePdf": "PDF の整理",
+            "ocrPdf": "PDFの文字認識（OCR）",
+            "readPdf": "PDF を読む"
+        },
+        "online": {
+            "pdfToJpg": "PDF から JPG",
+            "pdfToExcel": "PDF から Excel",
+            "excelToPdf": "Excel から PDF",
+            "pdfToPowerpoint": "PDF から PowerPoint",
+            "powerpointToPdf": "PowerPoint から PDF",
+            "pdfToPng": "PDF から PNG",
+            "pngToPdf": "PNG から PDF",
+            "pdfToText": "PDF からテキストへ",
+            "textToPdf": "テキストから PDF",
+            "pdfToHtml": "PDF から HTML",
+            "htmlToPdf": "HTML から PDF",
+            "organizePages": "PDF ページの整理",
+            "addText": "PDF にテキストを追加",
+            "addImages": "PDF に画像を追加",
+            "highlightPdf": "PDFをハイライト",
+            "watermarkPdf": "ウォーターマークを追加",
+            "cropPdf": "PDFをクロップ",
+            "pageNumbers": "ページ番号を追加",
+            "drawPdf": "PDF に描画",
+            "repairPdf": "PDFを修復する",
+            "flattenPdf": "PDF を平坦化",
+            "optimizePdf": "PDF を最適化",
+            "redactPdf": "PDF内の情報を墨消し",
+            "encryptPdf": "PDF を暗号化",
+            "removePdfPassword": "PDF パスワードを削除",
+            "createForms": "PDF フォームの作成",
+            "editForms": "PDF フォームの編集",
+            "signForms": "PDF フォームに署名",
+            "translateEnglish": "PDF を英語に翻訳",
+            "translateFrench": "PDF をフランス語に翻訳",
+            "translateKinyarwanda": "PDF をルワンダ語に翻訳",
+            "translateSwahili": "PDF をスワヒリ語に翻訳"
+        },
+        "utilities": {
+            "comparePdf": {
+                "title": "PDF を比較",
+                "description": "2 つの PDF ドキュメントを比較し、相違点を特定します。"
+            },
+            "countPages": {
+                "title": "PDF ページ数",
+                "description": "PDF ドキュメント内のページをすばやくカウントします。"
+            },
+            "extractImages": {
+                "title": "PDF から画像を抽出",
+                "description": "PDF ドキュメントから写真や画像を抽出します。"
+            },
+            "extractText": {
+                "title": "PDF からテキストを抽出",
+                "description": "PDF ファイルから読み取り可能なテキストを抽出します。"
+            },
+            "metadata": {
+                "title": "PDF メタデータ ビューア",
+                "description": "PDF ドキュメントのプロパティとメタデータを表示します。"
+            },
+            "pageNumbering": {
+                "title": "PDF ページ番号",
+                "description": "PDF ドキュメントにページ番号を追加します。"
+            },
+            "fileInfo": {
+                "title": "PDF ファイル情報",
+                "description": "PDF ファイルのサイズ、ページ数、プロパティを表示します。"
+            },
+            "pdfToZip": {
+                "title": "PDF から ZIP",
+                "description": "PDF 関連ファイルを ZIP アーカイブにパッケージ化します。"
+            },
+            "zipToPdf": {
+                "title": "ZIP から PDF",
+                "description": "ZIP アーカイブから PDF ファイルを抽出します。"
+            }
+        },
+        "resources": {
+            "about": {
+                "title": "DocuFlowについて",
+                "description": "DocuFlow と私たちの使命について学びましょう。"
+            },
+            "howToUse": {
+                "title": "DocuFlowの使い方",
+                "description": "PDF ツールの使用方法をステップバイステップで学習します。"
+            },
+            "tutorials": {
+                "title": "PDF チュートリアル",
+                "description": "PDF を操作するためのチュートリアルとガイドをご覧ください。"
+            },
+            "help": {
+                "title": "ヘルプセンター",
+                "description": "DocuFlowに関するサポートと回答をご案内します。"
+            },
+            "faq": {
+                "title": "よくある質問",
+                "description": "よくある質問への回答を見つけます。"
+            },
+            "contact": {
+                "title": "お問い合わせ",
+                "description": "DocuFlow チームにご連絡ください。"
+            },
+            "privacy": {
+                "title": "プライバシー ポリシー",
+                "description": "DocuFlow がユーザーのプライバシーをどのように処理するかを学びます。"
+            },
+            "terms": {
+                "title": "利用規約",
+                "description": "DocuFlow の使用条件をお読みください。"
+            },
+            "blog": {
+                "title": "ブログ",
+                "description": "ニュース、更新情報、PDF の生産性に関するヒントを読む。"
+            }
+        },
+        "comingSoonLabel": "近日提供予定",
+        "comingSoonDescription": "準備ができたらこのページを更新します。",
+        "notFoundLabel": "ページが見つかりません",
+        "notFoundTitle": "このページは見つかりませんでした。",
+        "notFoundDescription": "ページが移動したか、アドレスが間違っている可能性があります。"
+    },
+    "meta":  {
+                 "title":  "DocuFlow - PDF ツール",
+                 "description":  "DocuFlow を使用して、PDF ドキュメントを変換、圧縮、翻訳、管理します。"
+             },
+    "home":  {
+                 "eyebrow":  "モダン ドキュメント ワークスペース",
+                 "titleStart":  "すべての PDF ツールを",
+                 "titleEnd":  "ひとつの場所で",
+                 "description":  "ブラウザベースのツールの集中セットを使用して、PDF ドキュメントをすばやく変換、圧縮、翻訳、管理します。",
+                 "searchPlaceholder":  "PDF ツールを検索...",
+                 "findTool":  "ツールを検索",
+                 "localPrivacy":  "ほとんどの PDF ツールは、デバイス上でファイルをローカルに処理します",
+                 "secure":  "安全な",
+                 "fast":  "高速変換",
+                 "popular":  "人気のツール",
+                 "toolSectionTitle":  "必要なものすべてを 1 か所に",
+                 "toolSectionDescription":  "日常のドキュメント作業のために構築された高速でシンプルなツール。",
+                 "whyChoose":  "当社を選ぶ理由",
+                 "benefitsTitle":  "よりシンプルなドキュメント エクスペリエンスを実現するために構築",
+                 "howItWorks":  "仕組み",
+                 "stepsTitle":  "3 つのステップ。クリーンな結果が 1 つあります。",
+                 "benefits":  {
+                                  "free":  [
+                                               "無料 PDF ツール",
+                                               "必須のドキュメント ツールを無料で使用できます。"
+                                           ],
+                                  "account":  [
+                                                  "アカウントは必要ありません",
+                                                  "サインアップせずにすぐに作業を開始できます。"
+                                              ],
+                                  "local":  [
+                                                "ローカル処理",
+                                                "ドキュメントはブラウザーに残ります。"
+                                            ],
+                                  "simple":  [
+                                                 "シンプルなインターフェイス",
+                                                 "明確なコントロールと簡単で集中的なワークフロー。"
+                                             ],
+                                  "fast":  [
+                                               "高速ワークフロー",
+                                               "サーバーを待たずに数秒でファイルを処理します。"
+                                           ],
+                                  "private":  [
+                                                  "プライバシー重視",
+                                                  "ほとんどのツールはローカルで実行されます。翻訳は、抽出されたテキストをプロバイダーに送信します。"
+                                              ]
+                              },
+                 "steps":  [
+                               [
+                                   "ドキュメントを選択します",
+                                   "デバイスから PDF、JPG、または DOCX ファイルをアップロードします。"
+                               ],
+                               [
+                                   "ブラウザでのプロセス",
+                                   "設定を選択し、ローカル ツールに作業を行わせます。"
+                               ],
+                               [
+                                   "結果をダウンロード",
+                                   "完成したファイルをデバイスに直接保存します。"
+                               ]
+                           ]
+             },
+    "tools":  {
+                  "pdfToWord":  [
+                                    "PDF から Word",
+                                    "PDF テキストを編集可能な Word 文書に変換します。"
+                                ],
+                  "translatePdf":  [
+                                       "PDF を翻訳",
+                                       "PDF テキストを別の言語に翻訳し、新しい PDF をダウンロードします。"
+                                   ],
+                  "jpgToPdf":  [
+                                   "JPG ～ PDF",
+                                   "JPG 画像を 1 つの整理された PDF ファイルに変換します。"
+                               ],
+                  "compressPdf":  [
+                                      "PDF を圧縮",
+                                      "有用な品質を維持しながら、PDF のサイズを縮小します。"
+                                  ],
+                  "mergePdf":  [
+                                   "PDF を結合",
+                                   "複数の PDF を希望の順序で結合します。"
+                               ],
+                  "wordToPdf":  [
+                                    "Word から PDF",
+                                    "DOCX ドキュメントから PDF をローカルに作成します。"
+                                ],
+                  "splitPdf":  [
+                                   "分割 PDF",
+                                   "ドキュメントをページ範囲または個々のファイルに分割します。"
+                               ],
+                  "rotatePdf":  [
+                                    "ページを回転 PDF",
+                                    "選択したページを元の品質を維持したまま回転します。"
+                                ],
+                  "deletePdf":  [
+                                    "PDF ページの削除",
+                                    "PDF ドキュメントから不要なページを削除します。"
+                                ],
+                  "extractPdf":  [
+                                     "PDF ページの抽出",
+                                     "選択したページまたは範囲を新しい PDF に保存します。"
+                                 ],
+                  "reorderPdf":  [
+                                     "PDF ページの並べ替え",
+                                     "PDF ページを新しい順序で並べ替えます。"
+                                 ],
+                  "annotatePdf":  [
+                                      "注釈付け PDF",
+                                      "PDF ページ上でハイライト、描画、メモの追加を行います。"
+                                  ],
+                  "fillPdf":  [
+                                  "記入 PDF フォーム",
+                                  "インタラクティブ フィールドに入力するか、PDF にテキストを追加します。"
+                              ],
+                  "signPdf":  [
+                                  "署名 PDF",
+                                  "描画、入力、またはアップロードした電子署名を追加します。"
+                              ],
+                  "protectPdf":  [
+                                     "保護 PDF",
+                                     "パスワードと権限を使用して PDF を暗号化します。"
+                                 ],
+                  "unlockPdf":  [
+                                    "PDF のロックを解除",
+                                    "正しいパスワードを使用して保護を解除してください。"
+                                ]
+              },
+    "footer":  {
+                   "description":  "ブラウザーで直接実行できる、シンプルなプライベート ドキュメント ツール。",
+                   "tools":  "PDF ツール",
+                   "company":  "会社名",
+                   "about":  "について",
+                   "privacy":  "プライバシー ポリシー",
+                   "terms":  "利用規約",
+                   "copyright":  "© {{year}} DocuFlow.無断転載を禁じます。"
+               },
+    "common":  {
+                   "home":  "ホーム",
+                   "openTool":  "ツールを開く",
+                   "dropFiles":  "ここにファイルをドロップ",
+                   "clickBrowse":  "またはクリックして参照",
+                   "browseFiles":  "ファイルを参照",
+                   "filesStayLocal":  "ファイルはデバイス上に残ります",
+                   "dropPdf":  "PDF をここにドロップ",
+                   "dropAnotherPdf":  "別のファイルをドロップPDF ここに",
+                   "choosePdfDevice":  "またはデバイスから PDF を選択します (最大 100 MB)",
+                   "chooseFilesDevice":  "またはデバイスからファイルを選択します",
+                   "choosePdf":  "PDF ファイルを選択します",
+                   "reset":  "リセット",
+                   "resetAll":  "すべてリセット",
+                   "backHome":  "ホームに戻る",
+                   "download":  "ファイルをダウンロード",
+                   "processing":  "処理中...",
+                   "loading":  "読み込み中...",
+                   "page":  "ページ {{number}}",
+                   "pages":  "{{count}} ページ",
+                   "originalSize":  "元のサイズ",
+                   "compressedSize":  "圧縮サイズ",
+                   "color":  "カラー",
+                   "textSize":  "文字サイズ",
+                   "textColor":  "文字の色",
+                   "selectAll":  "すべて選択",
+                   "clearSelection":  "選択をクリア",
+                   "cancel":  "キャンセル",
+                   "confirmDelete":  "削除の確認",
+                   "pageRangePlaceholder":  "1-3、5、8-10",
+                   "moveUp":  "上に移動",
+                   "moveDown":  "下に移動",
+                   "pdfPreview":  "PDF プレビュー",
+                   "usLetter":  "Letter",
+                   "original":  "オリジナル",
+                   "privateTitle":  "設計によりプライベート",
+                   "privateDescription":  "処理はブラウザ内でローカルに行われます。ドキュメントはアップロードされません。",
+                   "removeFile":  "{{filename}} を削除",
+                   "uploadRejected":  "1 つ以上のファイルが拒否されました。各ファイルは有効であり、100 MB 未満である必要があります。",
+                   "homeBreadcrumb":  "ホーム"
+               },
+    "toolShell":  {
+                      "breadcrumbHome":  "ホーム"
+                  },
+    "toolPages":  {
+                      "pdfToWord":  [
+                                        "PDF テキストを編集可能な DOCX ドキュメントに抽出します。",
+                                        "テキストを抽出しています",
+                                        "変換が完了しました。スキャンされた PDF には、抽出可能なテキストが含まれていない可能性があります。",
+                                        "この PDF を変換できませんでした。",
+                                        "変換中...",
+                                        "Word に変換",
+                                        "既知の制限:",
+                                        "OCR は含まれていません。複雑なレイアウト、表、画像、フォントは正確に保持されない場合があります。"
+                                    ],
+                      "jpgToPdf":  [
+                                       "JPG イメージを選択した順序で 1 つの PDF に結合します。",
+                                       "画像 {{number}}",
+                                       "上に移動",
+                                       "下に移動",
+                                       "削除",
+                                       "ページ サイズ",
+                                       "向き",
+                                       "画像フィット",
+                                       "ポートレート",
+                                       "ランドスケープ",
+                                       "含む",
+                                       "カバーを含む",
+                                       "建物 PDF",
+                                       "PDF の準備ができました。",
+                                       "PDF を作成できませんでした。",
+                                       "作成中...",
+                                       "PDF に変換します",
+                                       "すべてリセット",
+                                       "Letter",
+                                       "オリジナル"
+                                   ],
+                      "compressPdf":  [
+                                          "ブラウザローカルの最適化によりファイル サイズを削減します。",
+                                          "圧縮レベル",
+                                          "低",
+                                          "視覚的な変更を最小限に抑えた高速クリーンアップ",
+                                          "中",
+                                          "バランスの取れたサイズと品質",
+                                          "高",
+                                          "結果が小さくなり、画質が低くなります",
+                                          "圧縮中 PDF",
+                                          "圧縮中...",
+                                          "PDF を圧縮",
+                                          "この PDF を圧縮できませんでした。",
+                                          "{{size}} ({{percent}}%) によって削減されます。",
+                                          "圧縮は完了しましたが、結果は元のサイズよりも {{size}} 大きくなります。オリジナルはすでに最適化されている可能性があります。"
+                                      ],
+                      "mergePdf":  [
+                                       "各ファイル内のページ順序を維持しながら、複数の PDF を結合します。",
+                                       "PDF をマージしています",
+                                       "をマージしています...",
+                                       "PDF をマージしています",
+                                       "正常にマージされました ({{count}} ページ)。",
+                                       "これらの PDF ファイルをマージできませんでした。",
+                                       "リセット",
+                                       "{{size}} · {{count}} ページ"
+                                   ],
+                      "wordToPdf":  [
+                                        "ブラウザ内で DOCX ドキュメントを PDF に完全に変換します。",
+                                        "ドキュメントが選択され、ローカル変換の準備ができました。",
+                                        "アップロード後、ドキュメントのプレビューが表示されます。",
+                                        "レンダリング ドキュメント",
+                                        "PDF が作成されました。一部のサポートされていない DOCX 形式は異なる場合があります。",
+                                        "PDF の準備ができました。",
+                                        "この DOCX ファイルを変換できませんでした。",
+                                        "変換中...",
+                                        "PDF に変換します",
+                                        "書式設定に関する注意:",
+                                        "Mammoth が解釈できる段落、見出し、表、および画像がサポートされています。詳細なレイアウトは異なる場合があります。"
+                                    ],
+                      "split":  [
+                                    "PDF をページ範囲、等しいグループ、または個々のページに分割します。"
+                                ],
+                      "rotate":  [
+                                     "選択したページを回転し、新しい方向を永久に保存します。"
+                                 ],
+                      "delete":  [
+                                     "PDF からページを選択して削除し、残りはそのままにします。"
+                                 ],
+                      "extract":  [
+                                      "選択したページまたはカスタム ページ範囲を新しい PDF として保存します。"
+                                  ],
+                      "reorder":  [
+                                      "PDF ページを新しい順序で並べ替えます。"
+                                  ],
+                      "filePageCount":  "{{size}} · {{count}} ページ",
+                      "loadingPdfPages":  "PDF ページのロード",
+                      "splitPdf":  "分割 PDF",
+                      "applyRotation":  "回転の適用",
+                      "exportPdf":  "エクスポート PDF",
+                      "extractPages":  "ページの抽出",
+                      "exportReorderedPdf":  "並べ替えてエクスポート PDF",
+                      "processing":  "処理中...",
+                      "reset":  "リセット",
+                      "deleteKeepPage":  "少なくとも 1 つのページを選択してくださいエクスポートする前に保管してください。",
+                      "markedForDeletion":  "削除されます",
+                      "pageRanges":  "ページ範囲",
+                      "everyPage":  "すべてのページ",
+                      "equalGroups":  "等しいページ グループ",
+                      "splitMethod":  "分割方法",
+                      "rangeHelp":  "範囲 (ドキュメント間にセミコロンまたは改行を使用します)",
+                      "pagesPerDocument":  "ドキュメントあたりのページ数",
+                      "preview":  "プレビュー: {{count}} ドキュメント",
+                      "part":  "パーツ {{number}}: {{pages}}",
+                      "selectedPageCount":  "{{count}} ページが選択されました",
+                      "selectedCountRemaining":  "{{selected}} が選択されました · {{remaining}} ページが残ります",
+                      "rotateLeft":  "左に回転します",
+                      "rotateRight":  "右回転",
+                      "clockwise":  "{{degrees}}°時計回り",
+                      "deleteSelected":  "選択したページを削除します",
+                      "confirmDeleteMessage":  "選択したページを {{count}} 削除しますか?これを元に戻すことはできません。",
+                      "customPageRanges":  "カスタム ページ範囲",
+                      "extractSeparately":  "選択した各ページを個別に抽出します。",
+                      "zipIndividual":  "個々の PDF を ZIP ファイルとしてまとめてダウンロードします。",
+                      "reorderHint":  "ページをドラッグ アンド ドロップするか、上/下矢印を使用して新しい順序を設定します。",
+                      "newSequence":  "新しいシーケンス:",
+                      "dropPdfBrowse":  "またはクリックして参照",
+                      "noPagesRemain":  "エクスポートされた PDF には少なくとも 1 ページが残る必要があります。",
+                      "selectPagesToExtract":  "ページを選択するか、抽出するページ範囲を入力します。",
+                      "readyZip":  "ZIP アーカイブをダウンロードする準備ができました。",
+                      "readyPdf":  "PDF をダウンロードする準備ができました。",
+                      "selectedOrientation":  "選択したページの向きが更新されました。エクスポートして回転を適用します。",
+                      "markedDeleted":  "{{count}} ページは削除対象としてマークされています。エクスポートして変更を保存します。",
+                      "waitForProcessing":  "現在の PDF 操作が完了するまで待ってから、別のファイルを選択します。",
+                      "fileTooLarge":  "このファイルは 100 MB の制限を超えています。",
+                      "invalidPdf":  "有効な PDF ファイルを選択してください。",
+                      "couldNotOpen":  "この PDF を開けませんでした。",
+                      "enterRangeGroup":  "少なくとも 1 つのページ範囲 (1 ～ 3 など) を入力します。 4-6.",
+                      "pagePreviewLabel":  "PDF ページ",
+                      "confirmDeleteTitle":  "ページ削除の確認",
+                      "rotationControls":  "回転コントロール",
+                      "applyingRotations":  "回転の適用",
+                      "creatingFiles":  "PDF ファイルの作成",
+                      "documentsIncluded":  "{{count}} ドキュメントが含まれています。"
+                  },
+    "translate":  {
+                      "title":  "PDF を翻訳",
+                      "description":  "PDF 内の選択可能なテキストを翻訳し、新しい翻訳済みドキュメントを作成します。",
+                      "dropPdf":  "ここに PDF をドロップします",
+                      "chooseDevice":  "またはデバイスからファイルを選択します",
+                      "choosePdf":  "PDF ファイルを選択します",
+                      "infoTitle":  "ドキュメントを翻訳します",
+                      "infoDescription":  "テキストがブラウザで抽出され、翻訳サービスに送信されます。オリジナルの PDF はアップロードされません。",
+                      "from":  "翻訳元",
+                      "to":  "から翻訳",
+                      "autoDetect":  "に翻訳 自動検出",
+                      "swap":  "言語を交換",
+                      "chooseSourceToSwap":  "交換するソース言語を選択してください",
+                      "differentLanguages":  "この PDF を翻訳する 2 つの異なる言語を選択してください。",
+                      "checkExtract":  "PDF の確認と選択可能なテキストの抽出",
+                      "translating":  "抽出されたテキストの翻訳",
+                      "creating":  "翻訳済みの作成 PDF",
+                      "progress":  "全体的な進捗状況",
+                      "complete":  "翻訳が完了しました。ダウンロードする前にプレビューを確認してください。",
+                      "detected":  "検出されたソース言語: {{language}}。",
+                      "previewLabel":  "翻訳済み PDF プレビュー",
+                      "previewHeading":  "翻訳済みドキュメント プレビュー",
+                      "previewNote":  "PDF は翻訳済みテキストから再構築されます。ページのサイズと順序は保持されます。複雑な書式は異なる場合があります。",
+                      "download":  "翻訳済みの PDF をダウンロード",
+                      "another":  "別の PDF を翻訳",
+                      "limitationsTitle":  "始める前に:",
+                      "limitations":  "スキャンされたページには OCR が必要ですが、これは含まれていません。テキストベースのページは、Unicode 対応のブラウザ フォントを使用して再作成されます。元のイラストや複雑なレイアウトは保持されず、出力内の翻訳されたテキストは選択できません。",
+                      "scanOnly":  "選択可能なテキストが見つかりませんでした。これはスキャンされた PDF のようです。 OCR はこのツールでは使用できません。",
+                      "partialScan":  "選択可能なテキストが見つからなかったため、一部のページを翻訳できませんでした (ページ {{pages}})。これらはおそらくスキャンされたページです。 OCR は使用できないため、代わりにプレースホルダー テキストが含まれます。",
+                      "privacy":  "PDF はブラウザ内に残ります。抽出されたテキストは、このサイトの翻訳サーバーを通じて Google Cloud Translation に送信されます。",
+                      "processingError":  "PDF を翻訳できませんでした。別のファイルを試してください。",
+                      "fileNotPdf":  "そのファイルは PDF ではありません。続行するには、PDF ドキュメントを選択してください。",
+                      "fileEmpty":  "この PDF ファイルは空です。別のドキュメントを選択してください。",
+                      "fileTooLarge":  "この PDF は、100 MB のファイル制限を超えています。",
+                      "badPdf":  "この PDF は無効であるか、破損しているか、開けませんでした。",
+                      "passwordPdf":  "この PDF はパスワードで保護されています。翻訳する前にロックを解除してください。",
+                      "serverOffline":  "翻訳サービスに接続できませんでした。翻訳サーバーが動作していることを確認してください。",
+                      "providerError":  "翻訳サービスはこのドキュメントを翻訳できませんでした。",
+                      "incomplete":  "翻訳サービスは不完全な結果を返しました。",
+                      "invalidResult":  "翻訳サービスが無効な結果を返しました。",
+                      "mismatch":  "翻訳されたページはソース PDF と一致しません。",
+                      "untranslatedPage":  "このスキャンされたページからは選択可能なテキストを抽出できませんでした。 OCR は利用できないため、このページは翻訳されませんでした。"
+                  },
+    "advanced":  {
+                     "signatureMethod":  "署名作成方法",
+                     "draw":  "描画",
+                     "type":  "入力",
+                     "upload":  "アップロード",
+                     "drawSignature":  "署名の描画",
+                     "clearSignature":  "署名のクリア",
+                     "typeSignature":  "署名の入力",
+                     "yourName":  "あなたの名前",
+                     "signatureStyle":  "署名のスタイル",
+                     "chooseSignatureImage":  "PNG または JPEG の署名画像を選択します (最大 10 MB)",
+                     "signatureReady":  "署名の準備完了 — [署名を配置] を選択し、PDF をクリックします。",
+                     "selectOption":  "オプションを選択してください",
+                     "unsupportedField":  "{{name}} — このフィールド タイプはブラウザでは入力できません。",
+                     "hide":  "隠れる",
+                     "show":  "非表示",
+                     "backHome":  "ホームに戻る",
+                     "pdfSelected":  "表示 {{size}} · PDF 選択済み",
+                     "annotationTools":  "注釈ツール",
+                     "comment":  "コメント",
+                     "text":  "テキスト",
+                     "writeNote":  "メモを書く",
+                     "placeText":  "ページに配置するテキストを入力します",
+                     "createSignature":  "電子署名を作成します",
+                     "placeSignature":  "署名を配置します",
+                     "moveResize":  "移動/サイズ変更",
+                     "addSigningDate":  "署名の横に署名日を追加",
+                     "signingDate":  "署名日",
+                     "signatureDisclaimer":  "ここで作成された電子署名は、証明書ベースまたは法的に検証されたデジタル署名ではありません。",
+                     "completeFields":  "フォーム フィールドを完了しました",
+                     "detectingFields":  "フォーム フィールドを検出中…",
+                     "noFields":  "インタラクティブ フィールドが検出されませんでした。以下にテキストを入力し、ページをクリックして配置します。",
+                     "textToAdd":  "ページに追加するテキスト",
+                     "clickToPlace":  "テキストを入力し、PDF ページをクリックします",
+                     "annotatePreview":  "PDF に注釈を付けます",
+                     "placeSignaturePreview":  "署名を配置します",
+                     "pdfPreview":  "PDF プレビュー",
+                     "active":  "アクティブ: {{tool}}",
+                     "clickToPlaceText":  "ページをクリックしてテキストを配置",
+                     "processedDocument":  "処理されたドキュメント",
+                     "originalDocument":  "元のドキュメント",
+                     "openingPassword":  "開始パスワードを設定します。",
+                     "passwordInstructions":  "大文字、小文字、および数字を含む 8 文字以上を使用します。パスワードはローカルで処理され、ログに記録されることはありません。",
+                     "password":  "パスワード",
+                     "confirmPassword":  "パスワードの確認",
+                     "passwordMismatch":  "パスワードが一致しません。",
+                     "passwordLength":  "8 文字以上",
+                     "passwordUpper":  "大文字",
+                     "passwordLower":  "小文字",
+                     "passwordNumber":  "数字",
+                     "restrictPermissions":  "ドキュメント権限を制限",
+                     "allowPrinting":  "印刷を許可",
+                     "allowCopying":  "テキストと画像のコピーを許可",
+                     "allowEditing":  "編集を許可",
+                     "permissionDisclaimer":  "権限制限は、PDF 標準を尊重する PDF リーダーによって強制されます。これらは、共有ファイルへのアクセス制御に代わるものではありません。",
+                     "existingPassword":  "既存のパスワードを入力してください",
+                     "authorizedUnlock":  "ロック解除を許可されたドキュメントのみを処理できます。このツールはパスワードを検証します。不明なパスワードはバイパスされません。",
+                     "pdfPassword":  "PDF パスワード",
+                     "xfaNote":  "PDF がサポートされていない XFA フィールドを使用している場合、このブラウザはそれらのフィールドに入力できません。一部のフィールドの外観は、他の PDF ビューアでは異なる場合があります。",
+                     "processingLocal":  "PDF をローカルで処理中",
+                     "resultPreview":  "処理されたドキュメントのプレビュー",
+                     "processing":  "処理中…",
+                     "saveAnnotations":  "注釈を保存",
+                     "saveFilled":  "入力済みの PDF を保存",
+                     "saveSigned":  "署名済みの PDF を保存",
+                     "encrypt":  "暗号化 PDF",
+                     "unlock":  "PDF のロックを解除",
+                     "protectComplete":  "PDF は暗号化されています。パスワードは安全な場所に保管してください。このファイルからは復元できません。",
+                     "unlockComplete":  "PDF パスワードが検証され、削除されました。",
+                     "signComplete":  "電子署名が追加されました。これは証明書ベースのデジタル署名ではありません。",
+                     "fillComplete":  "フォームの変更をプレビューしてダウンロードする準備ができました。",
+                     "annotateComplete":  "注釈をプレビューしてダウンロードする準備ができました。",
+                     "couldNotProcess":  "この PDF を処理できませんでした。",
+                     "drawSignatureMethod":  "署名の描画",
+                     "removeSignature":  "署名を削除",
+                     "signatureDrawHint":  "ページ上をドラッグして描画します。",
+                     "signatureSelectHint":  "署名を選択してドラッグし、位置を変更します。",
+                     "signatureMarkHint":  "マークを付けたいテキスト領域上をドラッグします。",
+                     "signaturePlaceHint":  "ページをクリックして、テキスト、コメント、または署名を配置します。",
+                     "enterCommentBeforePlacing":  "配置する前にコメントを入力してください。",
+                     "enterTextBeforePlacing":  "配置する前にテキストを入力します。",
+                     "createSignatureBeforePlacing":  "署名を配置する前に、署名を作成またはアップロードします。",
+                     "rendering":  "レンダリング中 PDF…",
+                     "loadingPreview":  "PDF プレビュー読み込み中…",
+                     "undo":  "元に戻す",
+                     "redo":  "やり直し",
+                     "previous":  "前の",
+                     "next":  "次の",
+                     "pageOf":  "{{total}}ページ中{{page}}ページ",
+                     "signatureUploadError":  "10 MB 未満の PNG または JPEG 画像を選択してください。",
+                     "signatureReadError":  "署名画像を読み取れませんでした。",
+                     "formInspectError":  "この PDF フォームを検査できませんでした。",
+                     "formInspectXfaError":  "この PDF フォームを検査できませんでした。 XFA またはサポートされていないフォーム フィールドは編集できない可能性があります。",
+                     "drawText":  "テキストを追加",
+                     "textOnPage":  "ページに追加するテキスト",
+                     "passwordProtect":  "保護 PDF",
+                     "toolSignature":  "サイン",
+                     "toolSelect":  "選択",
+                     "toolHighlight":  "ハイライト",
+                     "toolUnderline":  "下線",
+                     "toolStrikethrough":  "取り消し線",
+                     "toolTextBox":  "テキストボックス",
+                     "toolComment":  "コメント",
+                     "toolPencil":  "鉛筆",
+                     "toolRectangle":  "矩形",
+                     "toolCircle":  "丸",
+                     "toolArrow":  "矢印",
+                     "annotateDescription":  "ページをマークアップし、メモを追加し、元の PDF の上に直接描画します。",
+                     "fillDescription":  "インタラクティブな PDF フィールドに入力するか、非インタラクティブなフォームにテキストを配置します。",
+                     "signDescription":  "描画、入力、またはアップロードした電子署名を PDF に追加します。",
+                     "protectDescription":  "開封パスワードとオプションの権限制限を使用して、PDF を暗号化します。",
+                     "unlockDescription":  "ドキュメントのパスワードがわかっている場合は、パスワード保護を解除します。"
+                 },
+    "editor":  {
+                   "pageEditor":  "PDF ページ エディター",
+                   "undo":  "元に戻す",
+                   "redo":  "やり直し",
+                   "removeSignature":  "署名を削除",
+                   "selectHint":  "署名を選択してドラッグし、位置を変更します。",
+                   "markHint":  "マークを付けたいテキスト領域上をドラッグします。",
+                   "drawHint":  "ページ上をドラッグして描画します。",
+                   "placeHint":  "ページをクリックして、テキスト、コメント、または署名を配置します。",
+                   "rendering":  "レンダリング中 PDF…",
+                   "loadingPreview":  "PDF プレビュー読み込み中…",
+                   "previous":  "前の",
+                   "page":  "ページ{{page}} または {{total}}",
+                   "next":  "次の"
+               },
+    "about":  {
+                  "title":  "DocuFlow について",
+                  "description":  "DocuFlow は、ブラウザベースの PDF 生産性ツールの集中セットです。ドキュメントのコンテンツをユーザーのデバイス上に保持しながら、日常のドキュメント タスクを簡素化するように設計されています。",
+                  "local":  "デフォルトではローカル",
+                  "localDescription":  "変換は、確立された JavaScript ライブラリを使用してブラウザのメモリ内で実行されます。",
+                  "noAccount":  "アカウントがありません",
+                  "noAccountDescription":  "サインアップ フローまたは必要なドキュメント ストレージ アカウントがありません。",
+                  "expandable":  "拡張可能",
+                  "expandableDescription":  "各ツールは、再利用可能なコンポーネントとサービス アーキテクチャの背後に分離されています。"
+              },
+    "privacy":  {
+                    "title":  "プライバシー ポリシー",
+                    "description":  "ほとんどの DocuFlow ツールは、ブラウザーでローカルにドキュメントを処理します。翻訳 PDF はブラウザ内のテキストを抽出し、そのテキストをこのサイトのサーバー経由で Google Cloud Translation に送信し、要求された翻訳を実行します。 PDF 自体は翻訳プロバイダーには送信されません。",
+                    "storageTitle":  "ドキュメント ストレージ",
+                    "storage":  "ツールを開いている間、ファイルはブラウザーのメモリに残ります。当社では、リモート文書データベースや文書アップロード サービスを維持しておりません。翻訳の場合、抽出されたテキストは Google Cloud Translation に送信され、Google の該当するサービス規約とデータ ポリシーに基づいて処理されます。",
+                    "downloadsTitle":  "ダウンロード",
+                    "downloads":  "生成されたファイルはローカル ブラウザー BLOB として作成され、デバイスに直接ダウンロードできます。",
+                    "thirdPartyTitle":  "サードパーティ サービス",
+                    "thirdParty":  "PDF 翻訳ツールは、Google Cloud Translation を使用します。現在、OCR サービスは使用されていません。"
+                },
+    "errors":  {
+                   "processing":  "操作を完了できませんでした。もう一度試してください。",
+                   "pleaseSelectPdf":  "PDF ファイルを選択してください。",
+                   "pdfTooLarge":  "この PDF は 100 MB 制限を超えています。",
+                   "choosePdf":  "PDF ファイルを選択してください。",
+                   "passwordProtectedUnlock":  "この PDF はパスワードで保護されています。最初に PDF のロックを解除してください。",
+                   "pdfInvalid":  "この PDF は無効であるか、破損しているか、開けませんでした。",
+                   "formInspect":  "この PDF フォームを検査できませんでした。 XFA またはサポートされていないフォーム フィールドは編集できない可能性があります。",
+                   "alreadyProtected":  "この PDF はすでにパスワードで保護されています。新しいパスワードを適用する前にロックを解除してください。",
+                   "pdfInvalidCorrupted":  "この PDF は無効であるか壊れています。",
+                   "validPdf":  "このファイルは有効な PDF ではありません。",
+                   "notPasswordProtected":  "この PDF はパスワードで保護されていません。",
+                   "unsupportedEncryptionUnlock":  "この PDF はサポートされていない暗号化を使用しています。このブラウザではロックを解除できません。",
+                   "incorrectPassword":  "パスワードが間違っています。",
+                   "damagedEncryption":  "この PDF は、サポートされていない暗号化形式を使用しているか、破損しています。",
+                   "couldNotUnlock":  "パスワードではこの PDF のロックを解除できませんでした。",
+                   "noPdfPages":  "この PDF にはページが含まれていません。",
+                   "preservePages":  "この PDF パスワードを削除するときに、すべてのページを保存できませんでした。",
+                   "previewRender":  "PDF ページ プレビューをレンダリングできませんでした。",
+                   "unlockRetry":  "この PDF はパスワードで保護されています。ロックを解除して、もう一度お試しください。",
+                   "exportPage":  "エクスポートするページを少なくとも 1 つ選択してください。",
+                   "enterRanges":  "1 つ以上のページ番号またはページ範囲を入力します。",
+                   "invalidRange":  "{{range}} は有効なページ番号または範囲ではありません。",
+                   "pageRangeBounds":  "ページ範囲は 1 ～ {{count}} でなければなりません。",
+                   "enterRangeGroup":  "少なくとも 1 つのページ範囲 (1 ～ 3 など) を入力します。 4-6.",
+                   "waitForOperation":  "現在の PDF 操作が完了するまで待ってから、別のファイルを選択します。",
+                   "atLeastOnePage":  "ページ グループ サイズとして少なくとも 1 を入力してください。",
+                   "selectPagesExtract":  "ページを選択するか、抽出するページ範囲を入力します。",
+                   "couldNotOpen":  "この PDF を開けませんでした。",
+                   "exportRemaining":  "エクスポートされた PDF には少なくとも 1 ページが残る必要があります。",
+                   "zipReady":  "ZIP アーカイブをダウンロードする準備ができました。",
+                   "pdfReady":  "PDF をダウンロードする準備ができました。",
+                   "translationNotConfigured":  "変換は設定されていません。サイト管理者は、翻訳サーバーに GOOGLE_TRANSLATE_API_KEY を設定する必要があります。",
+                   "translationTooManyRequests":  "翻訳リクエストが多すぎます。しばらく待ってから、もう一度試してください。",
+                   "translationFailed":  "翻訳サービスはこのドキュメントを翻訳できませんでした。",
+                   "translationServerOffline":  "翻訳サービスに接続できませんでした。翻訳サーバーが動作していることを確認してください。"
+               }
+}

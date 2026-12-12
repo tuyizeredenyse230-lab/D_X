@@ -1,0 +1,746 @@
+{
+    "nav":  {
+                "home":  "Nyumbani",
+                "allTools":  "Vyombo vyote vya PDF",
+                "pdfConverter":  "Mtoaji wa PDF",
+                "about":  "Kuhusu DocuFlow",
+                "privacy":  "Sera ya faragha",
+                "moreTools":  "Zana zaidi za PDF",
+                "searchTools":  "Tafuta zana za PDF",
+                "toggleMenu":  "Geuza menyu",
+                "annotate":  "Maelezo ya PDF",
+                "fillForm":  "Jaza Fomu ya PDF",
+                "sign":  "Ishara za PDF",
+                "protect":  "Linda PDF",
+                "unlock":  "Fungua PDF",
+                "language":  "Chagua lugha",
+                "primary":  "Urambazaji mkuu",
+                "ai":  "Akili bandia (AI)",
+                "pdfSoftware":  "Programu za PDF",
+                "pdfOnlineTools":  "Zana za PDF za mtandaoni",
+                "utilities":  "Zana za ziada",
+                "resources":  "Rasilimali"
+            },
+    "megaMenu": {
+        "aiIntro": "Zana mahiri zinazokusaidia kufanya kazi na hati za PDF.",
+        "softwareTitle": "Programu",
+        "featuresTitle": "Vipengele",
+        "categories": {
+            "convert": "Badilisha PDF",
+            "organize": "Panga PDF",
+            "edit": "Hariri PDF",
+            "compress": "Finya na uboreshe PDF",
+            "security": "Usalama wa PDF",
+            "forms": "Fomu za PDF",
+            "translate": "Tafsiri PDF"
+        },
+        "platforms": {
+            "windows": {
+                "title": "DocuFlow ya Windows",
+                "description": "Zana madhubuti za PDF za Windows za kuhariri, kubadilisha na kupanga hati."
+            },
+            "macos": {
+                "title": "DocuFlow ya macOS",
+                "description": "Mtiririko wa kazi wa PDF wa kitaalamu kwa watumiaji wa Mac."
+            },
+            "ios": {
+                "title": "DocuFlow ya iOS",
+                "description": "Dhibiti na uhariri hati za PDF kwenye iPhone na iPad."
+            },
+            "android": {
+                "title": "DocuFlow ya Android",
+                "description": "Tumia zana za kuhariri na kubadilisha PDF kwenye Android."
+            }
+        },
+        "ai": {
+            "chatPdf": {
+                "title": "Zungumza na PDF",
+                "description": "Zungumza na hati zako za PDF kwa kutumia AI. Uliza maswali na upate majibu papo hapo."
+            },
+            "pdfEditor": {
+                "title": "Kihariri cha PDF cha AI",
+                "description": "Hariri na uboreshe hati za PDF kwa kutumia zana za kuhariri zinazoendeshwa na AI."
+            },
+            "pdfCopilot": {
+                "title": "Msaidizi wa PDF",
+                "description": "Msaidizi wako mahiri wa PDF wa kuwasiliana na hati."
+            },
+            "pdfSummarizer": {
+                "title": "Muhtasari wa PDF wa AI",
+                "description": "Fupisha hati ndefu za PDF ziwe taarifa zilizo wazi na fupi."
+            },
+            "pdfTranslator": {
+                "title": "Mtafsiri wa PDF wa AI",
+                "description": "Tafsiri hati za PDF katika lugha nyingi."
+            }
+        },
+        "features": {
+            "editPdf": "Hariri PDF",
+            "convertPdf": "Badilisha PDF",
+            "organizePdf": "Panga PDF",
+            "ocrPdf": "Utambuzi wa maandishi kwenye PDF (OCR)",
+            "readPdf": "Soma PDF"
+        },
+        "online": {
+            "pdfToJpg": "Badilisha PDF kuwa JPG",
+            "pdfToExcel": "Badilisha PDF kuwa Excel",
+            "excelToPdf": "Badilisha Excel kuwa PDF",
+            "pdfToPowerpoint": "Badilisha PDF kuwa PowerPoint",
+            "powerpointToPdf": "Badilisha PowerPoint kuwa PDF",
+            "pdfToPng": "Badilisha PDF kuwa PNG",
+            "pngToPdf": "Badilisha PNG kuwa PDF",
+            "pdfToText": "Badilisha PDF kuwa maandishi",
+            "textToPdf": "Badilisha maandishi kuwa PDF",
+            "pdfToHtml": "Badilisha PDF kuwa HTML",
+            "htmlToPdf": "Badilisha HTML kuwa PDF",
+            "organizePages": "Panga kurasa za PDF",
+            "addText": "Ongeza maandishi kwenye PDF",
+            "addImages": "Ongeza picha kwenye PDF",
+            "highlightPdf": "Angazia PDF",
+            "watermarkPdf": "Ongeza alama ya maji",
+            "cropPdf": "Punguza eneo la PDF",
+            "pageNumbers": "Ongeza nambari za kurasa",
+            "drawPdf": "Chora kwenye PDF",
+            "repairPdf": "Rekebisha PDF",
+            "flattenPdf": "Unganisha tabaka za PDF",
+            "optimizePdf": "Boresha PDF",
+            "redactPdf": "Ficha taarifa kwenye PDF",
+            "encryptPdf": "Simba PDF kwa njia fiche",
+            "removePdfPassword": "Ondoa nenosiri la PDF",
+            "createForms": "Unda fomu za PDF",
+            "editForms": "Hariri fomu za PDF",
+            "signForms": "Saini fomu za PDF",
+            "translateEnglish": "Tafsiri PDF kwa Kiingereza",
+            "translateFrench": "Tafsiri PDF kwa Kifaransa",
+            "translateKinyarwanda": "Tafsiri PDF kwa Kinyarwanda",
+            "translateSwahili": "Tafsiri PDF kwa Kiswahili"
+        },
+        "utilities": {
+            "comparePdf": {
+                "title": "Linganisha PDF",
+                "description": "Linganisha hati mbili za PDF na utambue tofauti zake."
+            },
+            "countPages": {
+                "title": "Hesabu kurasa za PDF",
+                "description": "Hesabu kurasa za hati ya PDF kwa haraka."
+            },
+            "extractImages": {
+                "title": "Toa picha kutoka PDF",
+                "description": "Toa picha kutoka kwenye hati za PDF."
+            },
+            "extractText": {
+                "title": "Toa maandishi kutoka PDF",
+                "description": "Toa maandishi yanayosomeka kutoka kwenye faili za PDF."
+            },
+            "metadata": {
+                "title": "Kionyeshi cha metadata ya PDF",
+                "description": "Tazama sifa na metadata za hati ya PDF."
+            },
+            "pageNumbering": {
+                "title": "Nambari za kurasa za PDF",
+                "description": "Ongeza nambari za kurasa kwenye hati za PDF."
+            },
+            "fileInfo": {
+                "title": "Taarifa za faili ya PDF",
+                "description": "Tazama ukubwa wa faili ya PDF, idadi ya kurasa na sifa zake."
+            },
+            "pdfToZip": {
+                "title": "PDF kuwa ZIP",
+                "description": "Weka faili zinazohusiana na PDF pamoja kwenye kumbukumbu za ZIP."
+            },
+            "zipToPdf": {
+                "title": "ZIP kuwa PDF",
+                "description": "Toa faili za PDF kutoka kwenye kumbukumbu za ZIP."
+            }
+        },
+        "resources": {
+            "about": {
+                "title": "Kuhusu DocuFlow",
+                "description": "Jifunze kuhusu DocuFlow na dhamira yetu."
+            },
+            "howToUse": {
+                "title": "Jinsi ya kutumia DocuFlow",
+                "description": "Jifunze kutumia zana zetu za PDF hatua kwa hatua."
+            },
+            "tutorials": {
+                "title": "Mafunzo ya PDF",
+                "description": "Gundua mafunzo na miongozo ya kufanya kazi na PDF."
+            },
+            "help": {
+                "title": "Kituo cha Usaidizi",
+                "description": "Pata usaidizi na majibu kuhusu DocuFlow."
+            },
+            "faq": {
+                "title": "Maswali Yanayoulizwa Mara kwa Mara",
+                "description": "Pata majibu kwa maswali yanayoulizwa mara kwa mara."
+            },
+            "contact": {
+                "title": "Wasiliana Nasi",
+                "description": "Wasiliana na timu ya DocuFlow."
+            },
+            "privacy": {
+                "title": "Sera ya Faragha",
+                "description": "Jifunze jinsi DocuFlow inavyolinda faragha ya watumiaji."
+            },
+            "terms": {
+                "title": "Masharti ya Huduma",
+                "description": "Soma masharti ya kutumia DocuFlow."
+            },
+            "blog": {
+                "title": "Blogu",
+                "description": "Soma habari, masasisho na vidokezo vya kuboresha matumizi ya PDF."
+            }
+        },
+        "comingSoonLabel": "INAKUJA HIVI KARIBUNI",
+        "comingSoonDescription": "Zana hii imepangwa lakini bado haipatikani. Tutasasisha ukurasa huu zana itakapokuwa tayari.",
+        "notFoundLabel": "UKURASA HAUJAPATIKANA",
+        "notFoundTitle": "Hatukuweza kupata ukurasa huu.",
+        "notFoundDescription": "Huenda ukurasa umehamishwa au anwani si sahihi."
+    },
+    "home":  {
+                 "eyebrow":  "Nafasi ya kazi ya hati ya kisasa",
+                 "titleStart":  "Zana zako zote za PDF",
+                 "titleEnd":  "mahali pamoja",
+                 "description":  "Geuza, bana, tafsiri na udhibiti hati zako za PDF haraka ukitumia seti mahususi ya zana zinazotegemea kivinjari.",
+                 "searchPlaceholder":  "Tafuta zana za PDF...",
+                 "findTool":  "Tafuta chombo",
+                 "localPrivacy":  "Zana nyingi za PDF huchakata faili ndani ya kifaa chako",
+                 "secure":  "Salama",
+                 "fast":  "Uongofu wa haraka",
+                 "popular":  "VIFAA MAARUFU",
+                 "toolSectionTitle":  "Kila kitu unachohitaji, katika sehemu moja",
+                 "toolSectionDescription":  "Zana za haraka na rahisi zilizoundwa kwa kazi ya kila siku ya hati.",
+                 "whyChoose":  "KWANINI UTUCHAGUE",
+                 "benefitsTitle":  "Imeundwa kwa matumizi rahisi ya hati",
+                 "howItWorks":  "JINSI INAFANYA KAZI",
+                 "stepsTitle":  "Hatua tatu. Matokeo moja safi.",
+                 "benefits":  {
+                                  "free":  [
+                                               "Zana za bure za PDF",
+                                               "Tumia zana muhimu za hati bila gharama yoyote."
+                                           ],
+                                  "account":  [
+                                                  "Hakuna akaunti inayohitajika",
+                                                  "Anza kufanya kazi mara moja bila kujisajili."
+                                              ],
+                                  "local":  [
+                                                "Uchakataji wa ndani",
+                                                "Hati zako zinasalia kwenye kivinjari chako."
+                                            ],
+                                  "simple":  [
+                                                 "Kiolesura rahisi",
+                                                 "Udhibiti wazi na mtiririko rahisi, unaolenga."
+                                             ],
+                                  "fast":  [
+                                               "Mtiririko wa kazi kwa haraka",
+                                               "Mchakato wa faili kwa sekunde bila seva kusubiri."
+                                           ],
+                                  "private":  [
+                                                  "Inayozingatia Faragha",
+                                                  "Zana nyingi huendeshwa ndani ya nchi; tafsiri hutuma maandishi yaliyotolewa kwa mtoaji wake."
+                                              ]
+                              },
+                 "steps":  [
+                               [
+                                   "Chagua hati yako",
+                                   "Pakia faili ya PDF, JPG, au DOCX kutoka kwa kifaa chako. Mchakato wa"
+                               ],
+                               [
+                                   "katika kivinjari chako",
+                                   "Chagua mipangilio na uruhusu zana za ndani zifanye kazi hiyo."
+                               ],
+                               [
+                                   "Pakua tokeo lako",
+                                   "Hifadhi faili iliyokamilika moja kwa moja kwenye kifaa chako."
+                               ]
+                           ]
+             },
+    "tools":  {
+                  "pdfToWord":  [
+                                    "PDF hadi Word",
+                                    "Badilisha maandishi ya PDF kuwa hati ya Neno inayoweza kuhaririwa."
+                                ],
+                  "translatePdf":  [
+                                       "Tafsiri PDF",
+                                       "Tafsiri maandishi ya PDF katika lugha nyingine na upakue PDF mpya."
+                                   ],
+                  "jpgToPdf":  [
+                                   "JPG hadi PDF",
+                                   "Geuza picha za JPG ziwe faili moja iliyopangwa ya PDF."
+                               ],
+                  "compressPdf":  [
+                                      "Punguza ukubwa wa PDF",
+                                      "Punguza ukubwa wa PDF huku ukihifadhi ubora muhimu."
+                                  ],
+                  "mergePdf":  [
+                                   "Unganisha PDF",
+                                   "Unganisha PDF nyingi katika mpangilio unaopendelea."
+                               ],
+                  "wordToPdf":  [
+                                    "Word hadi PDF",
+                                    "Unda PDF kutoka hati yako ya DOCX ndani ya nchi."
+                                ],
+                  "splitPdf":  [
+                                   "Gawanya PDF",
+                                   "Gawanya hati katika safu za kurasa au faili za kibinafsi."
+                               ],
+                  "rotatePdf":  [
+                                    "Zungusha Kurasa za PDF",
+                                    "Zungusha kurasa zilizochaguliwa na uhifadhi ubora wake halisi."
+                                ],
+                  "deletePdf":  [
+                                    "Futa Kurasa za PDF",
+                                    "Ondoa kurasa zisizohitajika kutoka kwa hati ya PDF."
+                                ],
+                  "extractPdf":  [
+                                     "Dondoo za Kurasa za PDF",
+                                     "Hifadhi kurasa zilizochaguliwa au masafa hadi PDF mpya."
+                                 ],
+                  "reorderPdf":  [
+                                     "Panga Upya Kurasa za PDF",
+                                     "Panga kurasa zako za PDF katika mfuatano mpya."
+                                 ],
+                  "annotatePdf":  [
+                                      "Maelezo ya PDF",
+                                      "Angazia, chora na uongeze madokezo juu ya kurasa za PDF."
+                                  ],
+                  "fillPdf":  [
+                                  "Jaza Fomu ya PDF",
+                                  "Kamilisha sehemu zinazoingiliana au ongeza maandishi kwa PDF."
+                              ],
+                  "signPdf":  [
+                                  "Ishara za PDF",
+                                  "Ongeza saini ya kielektroniki iliyochorwa, iliyochapwa, au iliyopakiwa."
+                              ],
+                  "protectPdf":  [
+                                     "Linda PDF",
+                                     "Simbua PDF yako kwa nenosiri na ruhusa."
+                                 ],
+                  "unlockPdf":  [
+                                    "Fungua PDF",
+                                    "Ondoa ulinzi kwa kutumia nenosiri sahihi."
+                                ]
+              },
+    "footer":  {
+                   "description":  "Zana rahisi na za kibinafsi zinazoendesha moja kwa moja kwenye kivinjari chako.",
+                   "tools":  "PDF Zana",
+                   "company":  "Kampuni",
+                   "about":  "Kuhusu",
+                   "privacy":  "Sera ya Faragha",
+                   "terms":  "Masharti ya kutumia.",
+                   "copyright":  "© {{year}} DocuFlow. Haki zote zimehifadhiwa."
+               },
+    "common":  {
+                   "home":  "Nyumbani",
+                   "openTool":  "Fungua Zana",
+                   "dropFiles":  "Dondosha faili zako hapa",
+                   "clickBrowse":  "au bofya ili kuvinjari",
+                   "browseFiles":  "Vinjari faili",
+                   "filesStayLocal":  "Faili zako husalia kwenye kifaa chako",
+                   "dropPdf":  "Dondosha PDF yako hapa",
+                   "dropAnotherPdf":  "Dondosha PDF nyingine hapa",
+                   "choosePdfDevice":  "au chagua PDF kutoka kwa kifaa chako (hadi MB 100)",
+                   "chooseFilesDevice":  "au chagua faili kutoka kwa kifaa chako",
+                   "choosePdf":  "Chagua faili PDF",
+                   "reset":  "Weka upya",
+                   "resetAll":  "Weka upya zote",
+                   "backHome":  "Rudi Nyumbani",
+                   "download":  "Pakua faili",
+                   "processing":  "Inachakata...",
+                   "loading":  "Inapakia...",
+                   "page":  "Ukurasa wa {{number}}",
+                   "pages":  "Kurasa za {{count}}",
+                   "originalSize":  "Ukubwa wa asili",
+                   "compressedSize":  "Ukubwa uliobanwa",
+                   "color":  "Rangi",
+                   "textSize":  "Ukubwa wa maandishi",
+                   "textColor":  "Rangi ya maandishi",
+                   "selectAll":  "Chagua zote",
+                   "clearSelection":  "Futa uteuzi",
+                   "cancel":  "Ghairi",
+                   "confirmDelete":  "Thibitisha kufuta",
+                   "pageRangePlaceholder":  "1-3, 5, 8-10",
+                   "privateTitle":  "Binafsi kwa muundo",
+                   "privateDescription":  "Uchakataji hufanyika ndani ya kivinjari chako. Hakuna hati iliyopakiwa.",
+                   "removeFile":  "Ondoa {{filename}}",
+                   "uploadRejected":  "Faili moja au zaidi zimekataliwa. Kila faili lazima iwe halali na isizidi MB 100.",
+                   "homeBreadcrumb":  "Nyumbani",
+                   "moveUp":  "Sogeza juu",
+                   "moveDown":  "Sogeza chini",
+                   "pdfPreview":  "Hakikisho la PDF",
+                   "usLetter":  "Letter",
+                   "original":  "Asili"
+               },
+    "toolShell":  {
+                      "breadcrumbHome":  "Nyumbani"
+                  },
+    "toolPages":  {
+                      "pdfToWord":  [
+                                        "Extract PDF kwenye hati inayoweza kuhaririwa ya DOCX.",
+                                        "Utoaji wa maandishi",
+                                        "Ubadilishaji umekamilika. PDF zilizochanganuliwa zinaweza kuwa na maandishi yoyote yanayoweza kutolewa.",
+                                        "Haikuweza kubadilisha hii PDF.",
+                                        "Inabadilisha...",
+                                        "Badilisha hadi Neno",
+                                        "Kikomo kinachojulikana:",
+                                        "OCR haijajumuishwa. Mipangilio changamano, majedwali, picha, na fonti huenda zisihifadhiwe haswa."
+                                    ],
+                      "jpgToPdf":  [
+                                       "Changanya picha za JPG hadi PDF moja, kwa mpangilio utakaochagua.",
+                                       "Picha {{number}}",
+                                       "Sogea juu",
+                                       "Sogea chini",
+                                       "Ondoa",
+                                       "Ukubwa wa Ukurasa",
+                                       "Mwelekeo",
+                                       "Picha inafaa",
+                                       "Picha",
+                                       "Mazingira",
+                                       "Vyenye",
+                                       "Jalada",
+                                       "Jengo la PDF",
+                                       "PDF yako iko tayari.",
+                                       "Haikuweza kuunda PDF.",
+                                       "Inaunda...",
+                                       "Badilisha hadi PDF",
+                                       "Weka upya zote",
+                                       "Letter",
+                                       "Asili"
+                                   ],
+                      "compressPdf":  [
+                                          "Punguza saizi ya faili ukitumia uboreshaji wa ndani wa kivinjari.",
+                                          "Kiwango cha kukandamiza",
+                                          "Chini",
+                                          "Kusafisha haraka na mabadiliko madogo ya kuona",
+                                          "Kati",
+                                          "Ukubwa wa usawa na ubora",
+                                          "Juu",
+                                          "Matokeo madogo, ubora wa chini wa picha",
+                                          "Inafinyiza PDF",
+                                          "Inabana...",
+                                          "Punguza ukubwa wa PDF",
+                                          "Haikuweza kukandamiza hii PDF.",
+                                          "Imepunguzwa kwa {{size}} ({{percent}}%).",
+                                          "Compression imekamilika, lakini matokeo ni {{size}} kubwa kuliko ya asili. Ya asili inaweza kuwa tayari imeboreshwa."
+                                      ],
+                      "mergePdf":  [
+                                       "Unganisha PDF nyingi huku ukihifadhi mpangilio wa ukurasa ndani ya kila faili.",
+                                       "Kuunganisha PDFs",
+                                       "Kuunganisha...",
+                                       "Kuunganisha PDFs",
+                                       "Imeunganishwa kwa ufanisi (kurasa {{count}}).",
+                                       "Haikuweza kuunganisha faili hizi za PDF.",
+                                       "Weka upya",
+                                       "{{size}} · Kurasa za {{count}}"
+                                   ],
+                      "wordToPdf":  [
+                                        "Badilisha hati za DOCX kuwa PDF kabisa kwenye kivinjari chako. Hati ya",
+                                        "imechaguliwa na iko tayari kwa ubadilishaji wa ndani.",
+                                        "Onyesho la kukagua hati litaonekana baada ya kupakiwa.",
+                                        "Utoaji wa hati",
+                                        "PDF imeundwa. Baadhi ya umbizo la DOCX lisilotumika linaweza kutofautiana.",
+                                        "PDF yako iko tayari.",
+                                        "Haikuweza kubadilisha faili hii ya DOCX.",
+                                        "Inabadilisha...",
+                                        "Badilisha hadi PDF",
+                                        "Muundo wa dokezo:",
+                                        "Aya, vichwa, majedwali na picha zinatumika ambapo Mammoth inaweza kuzitafsiri. Mpangilio wa hali ya juu unaweza kutofautiana."
+                                    ],
+                      "split":  [
+                                    "Gawanya PDF katika safu za kurasa, vikundi sawa, au kurasa binafsi."
+                                ],
+                      "rotate":  [
+                                     "Zungusha kurasa zilizochaguliwa na uhifadhi mwelekeo mpya kabisa."
+                                 ],
+                      "delete":  [
+                                     "Chagua na uondoe kurasa kutoka kwa PDF yako huku ukiweka zingine zikiwa sawa."
+                                 ],
+                      "extract":  [
+                                      "Hifadhi kurasa zilizochaguliwa au safu maalum za kurasa kama PDF mpya."
+                                  ],
+                      "reorder":  [
+                                      "Panga kurasa zako za PDF katika mfuatano mpya."
+                                  ],
+                      "filePageCount":  "{{size}} · Kurasa za {{count}}",
+                      "loadingPdfPages":  "Inapakia kurasa za PDF",
+                      "splitPdf":  "Gawanya PDF",
+                      "applyRotation":  "Weka mzunguko",
+                      "exportPdf":  "Hamisha PDF",
+                      "extractPages":  "Dondoo kurasa",
+                      "exportReorderedPdf":  "Hamisha iliyopangwa upya PDF",
+                      "processing":  "Inachakata...",
+                      "reset":  "Weka upya",
+                      "deleteKeepPage":  "Chagua angalau ukurasa mmoja wa kuhifadhi kabla ya kusafirisha.",
+                      "markedForDeletion":  "Itaondolewa",
+                      "pageRanges":  "Masafa ya kurasa",
+                      "everyPage":  "Kila ukurasa",
+                      "equalGroups":  "Vikundi vya ukurasa sawa",
+                      "splitMethod":  "Njia ya mgawanyiko",
+                      "rangeHelp":  "Masafa (tumia nusukoloni au mistari mipya kati ya hati)",
+                      "pagesPerDocument":  "Kurasa kwa hati",
+                      "preview":  "Hakiki: Hati za {{count}}",
+                      "part":  "Sehemu ya {{number}}: {{pages}}",
+                      "selectedPageCount":  "Kurasa za {{count}} zimechaguliwa",
+                      "selectedCountRemaining":  "{{selected}} imechaguliwa · Kurasa za {{remaining}} zimesalia",
+                      "rotateLeft":  "Zungusha kushoto",
+                      "rotateRight":  "Zungusha kulia",
+                      "clockwise":  "{{degrees}}° kisaa",
+                      "deleteSelected":  "Futa iliyochaguliwa",
+                      "confirmDeleteMessage":  "Ungependa kufuta kurasa zilizochaguliwa za {{count}}? Hili haliwezi kutenduliwa.",
+                      "customPageRanges":  "Masafa ya kurasa maalum",
+                      "extractSeparately":  "Toa kila ukurasa uliochaguliwa kivyake",
+                      "zipIndividual":  "Inapakua PDF maalum pamoja kama faili ZIP.",
+                      "reorderHint":  "Buruta na udondoshe kurasa, au tumia vishale vya juu/chini ili kuweka mfuatano mpya.",
+                      "newSequence":  "Mfuatano mpya:",
+                      "dropPdfBrowse":  "au bofya ili kuvinjari",
+                      "noPagesRemain":  "Angalau ukurasa mmoja lazima usalie katika PDF iliyosafirishwa.",
+                      "selectPagesToExtract":  "Chagua kurasa au uweke masafa ya kurasa ili kutoa.",
+                      "readyZip":  "Kumbukumbu yako ya ZIP iko tayari kupakuliwa.",
+                      "readyPdf":  "PDF yako iko tayari kupakuliwa.",
+                      "selectedOrientation":  "Mwelekeo wa ukurasa uliochaguliwa umesasishwa. Hamisha ili kutumia mzunguko. Kurasa za",
+                      "markedDeleted":  "{{count}} zilizowekwa alama za kufutwa. Hamisha ili kuhifadhi mabadiliko.",
+                      "waitForProcessing":  "Subiri operesheni ya sasa ya PDF imalize kabla ya kuchagua faili nyingine.",
+                      "fileTooLarge":  "Faili hii ni kubwa kuliko kikomo cha MB 100.",
+                      "invalidPdf":  "Tafadhali chagua faili halali ya PDF.",
+                      "couldNotOpen":  "Haikuweza kufungua hii PDF. Kurasa za",
+                      "pagePreviewLabel":  "PDF",
+                      "confirmDeleteTitle":  "Thibitisha ufutaji wa ukurasa",
+                      "enterRangeGroup":  "Weka angalau safu moja ya kurasa, kama 1-3; 4-6.",
+                      "rotationControls":  "Vidhibiti vya mzunguko",
+                      "applyingRotations":  "Inatumia mizunguko",
+                      "creatingFiles":  "Inaunda faili za PDF",
+                      "documentsIncluded":  "Hati {{count}} zimejumuishwa."
+                  },
+    "translate":  {
+                      "title":  "Tafsiri PDF",
+                      "description":  "Tafsiri maandishi yanayoweza kuchaguliwa katika PDF na uunde hati mpya iliyotafsiriwa.",
+                      "dropPdf":  "Weka PDF hapa",
+                      "chooseDevice":  "au chagua faili kutoka kwa kifaa chako",
+                      "choosePdf":  "Chagua faili PDF",
+                      "infoTitle":  "Tafsiri hati yako",
+                      "infoDescription":  "Maandishi yanatolewa kwenye kivinjari chako na kutumwa kwa huduma ya utafsiri. PDF yako asili haijapakiwa.",
+                      "from":  "Tafsiri Kutoka",
+                      "to":  "Tafsiri Kwa",
+                      "autoDetect":  "Gundua Kiotomatiki",
+                      "swap":  "Badilisha lugha",
+                      "chooseSourceToSwap":  "Chagua lugha chanzo ili kubadilishana",
+                      "differentLanguages":  "Chagua lugha mbili tofauti ili kutafsiri PDF.",
+                      "checkExtract":  "Kuangalia PDF na kutoa maandishi yanayoweza kuchaguliwa",
+                      "translating":  "Kutafsiri maandishi yaliyotolewa",
+                      "creating":  "Inaunda PDF iliyotafsiriwa",
+                      "progress":  "Maendeleo ya jumla",
+                      "complete":  "Tafsiri imekamilika. Kagua onyesho la kukagua kabla ya kupakua.",
+                      "detected":  "Lugha chanzo imetambuliwa: {{language}}.",
+                      "previewLabel":  "Iliyotafsiriwa PDF onyesho la kukagua",
+                      "previewHeading":  "Onyesho la kukagua hati iliyotafsiriwa",
+                      "previewNote":  "PDF imejengwa upya kutokana na maandishi yaliyotafsiriwa. Ukubwa wa ukurasa na mpangilio huhifadhiwa; uumbizaji changamano unaweza kutofautiana.",
+                      "download":  "Pakua Iliyotafsiriwa PDF",
+                      "another":  "Tafsiri nyingine PDF",
+                      "limitationsTitle":  "Kabla ya kuanza:",
+                      "limitations":  "Kurasa zilizochanganuliwa zinahitaji OCR, ambayo haijajumuishwa. Kurasa za maandishi zinaundwa upya kwa fonti za kivinjari zenye uwezo wa Unicode; vielelezo asilia na mpangilio changamano havihifadhiwi, na maandishi yaliyotafsiriwa katika matokeo hayawezi kuchaguliwa.",
+                      "scanOnly":  "Hakuna maandishi ya kuchaguliwa yaliyopatikana. Hii inaonekana kuwa PDF iliyochanganuliwa; OCR haipatikani kwenye zana hii.",
+                      "partialScan":  "Baadhi ya kurasa hazikuweza kutafsiriwa kwa sababu hakuna maandishi yanayoweza kuchaguliwa yaliyopatikana (kurasa {{pages}}). Huenda hizi ni kurasa zilizochanganuliwa; OCR haipatikani, kwa hivyo maandishi ya kishikilia nafasi yamejumuishwa badala yake.",
+                      "privacy":  "PDF yako itasalia kwenye kivinjari. Maandishi yaliyotolewa hutumwa kwa Google Cloud Translation kupitia seva ya utafsiri ya tovuti hii.",
+                      "processingError":  "PDF haikuweza kutafsiriwa. Tafadhali jaribu faili nyingine.",
+                      "fileNotPdf":  "Faili hiyo si PDF. Chagua hati ya PDF ili kuendelea.",
+                      "fileEmpty":  "Faili hili la PDF ni tupu. Chagua hati nyingine.",
+                      "fileTooLarge":  "PDF hii ni kubwa kuliko kikomo cha faili cha 100 MB.",
+                      "badPdf":  "PDF hii ni batili, imeharibika, au haikuweza kufunguliwa.",
+                      "passwordPdf":  "PDF hii inalindwa kwa nenosiri. Ifungue kabla ya kutafsiri.",
+                      "serverOffline":  "Haikuweza kufikia huduma ya utafsiri. Hakikisha kuwa seva ya kutafsiri inafanya kazi.",
+                      "providerError":  "Huduma ya utafsiri haikuweza kutafsiri hati hii.",
+                      "incomplete":  "Huduma ya tafsiri ilileta matokeo ambayo hayajakamilika.",
+                      "invalidResult":  "Huduma ya tafsiri ilileta matokeo batili.",
+                      "mismatch":  "Kurasa zilizotafsiriwa hazilingani na chanzo PDF.",
+                      "untranslatedPage":  "Hakuna maandishi yanayoweza kuchaguliwa kutoka kwa ukurasa huu uliochanganuliwa. OCR haipatikani, kwa hivyo ukurasa huu haukutafsiriwa."
+                  },
+    "advanced":  {
+                     "signatureMethod":  "Mbinu ya kuunda saini",
+                     "draw":  "Chora",
+                     "type":  "Aina",
+                     "upload":  "Pakia",
+                     "drawSignature":  "Chora saini",
+                     "clearSignature":  "Sahihi wazi",
+                     "typeSignature":  "Andika sahihi yako",
+                     "yourName":  "Jina lako",
+                     "signatureStyle":  "Mtindo wa saini",
+                     "chooseSignatureImage":  "Chagua picha ya sahihi ya PNG au JPEG (hadi MB 10)",
+                     "signatureReady":  "Sahihi iko tayari — chagua “Weka saini” kisha ubofye PDF.",
+                     "selectOption":  "Chagua chaguo",
+                     "unsupportedField":  "{{name}} — aina hii ya sehemu haiwezi kujazwa kwenye kivinjari.",
+                     "hide":  "Ficha",
+                     "show":  "Onyesha",
+                     "backHome":  "Rudi Nyumbani",
+                     "pdfSelected":  "{{size}} · PDF imechaguliwa",
+                     "annotationTools":  "Zana za ufafanuzi",
+                     "comment":  "Maoni",
+                     "text":  "Maandishi",
+                     "writeNote":  "Andika dokezo",
+                     "placeText":  "Andika maandishi ili kuweka kwenye ukurasa",
+                     "createSignature":  "Unda saini yako ya kielektroniki",
+                     "placeSignature":  "Weka saini",
+                     "moveResize":  "Sogeza / badilisha ukubwa",
+                     "addSigningDate":  "Ongeza tarehe ya kusaini karibu na sahihi",
+                     "signingDate":  "Tarehe ya kusaini",
+                     "signatureDisclaimer":  "Sahihi za kielektroniki zilizoundwa hapa si sahihi za kidijitali zenye cheti au zilizothibitishwa kisheria.",
+                     "completeFields":  "Kamilisha sehemu za fomu",
+                     "detectingFields":  "Inatambua sehemu za fomu...",
+                     "noFields":  "Hakuna sehemu zinazoingiliana zilizogunduliwa. Andika maandishi hapa chini na ubofye ukurasa ili kuiweka.",
+                     "textToAdd":  "Maandishi ya kuongeza kwenye ukurasa",
+                     "clickToPlace":  "Andika maandishi, kisha ubofye ukurasa wa PDF",
+                     "annotatePreview":  "Eleza PDF yako",
+                     "placeSignaturePreview":  "Weka saini yako",
+                     "pdfPreview":  "Muhtasari wa PDF",
+                     "active":  "Inatumika: {{tool}}",
+                     "clickToPlaceText":  "Bofya ukurasa ili kuweka maandishi",
+                     "processedDocument":  "Hati iliyochakatwa",
+                     "originalDocument":  "Hati asili",
+                     "openingPassword":  "Weka nenosiri la kufungua",
+                     "passwordInstructions":  "Tumia angalau herufi 8 zenye herufi kubwa na ndogo na nambari. Nywila huchakatwa ndani ya nchi na kamwe hazijaingia.",
+                     "password":  "Nenosiri",
+                     "confirmPassword":  "Thibitisha nenosiri",
+                     "passwordMismatch":  "Manenosiri hayalingani.",
+                     "passwordLength":  "Angalau herufi 8",
+                     "passwordUpper":  "Barua kubwa",
+                     "passwordLower":  "Barua ndogo",
+                     "passwordNumber":  "Nambari",
+                     "restrictPermissions":  "Zuia ruhusa za hati",
+                     "allowPrinting":  "Ruhusu uchapishaji",
+                     "allowCopying":  "Ruhusu kunakili maandishi na picha",
+                     "allowEditing":  "Ruhusu uhariri",
+                     "permissionDisclaimer":  "Vizuizi vya ruhusa vinatekelezwa na wasomaji wa PDF wanaoheshimu kiwango cha PDF; sio mbadala wa kudhibiti ufikiaji wa faili iliyoshirikiwa.",
+                     "existingPassword":  "Ingiza nenosiri lililopo",
+                     "authorizedUnlock":  "Hati ambazo umeidhinishwa kufungua pekee ndizo zinaweza kuchakatwa. Chombo hiki huthibitisha nenosiri; haiendi nywila zisizojulikana.",
+                     "pdfPassword":  "Nenosiri la PDF",
+                     "xfaNote":  "Ikiwa PDF hutumia sehemu za XFA ambazo hazitumiki, kivinjari hiki hakiwezi kuzijaza. Baadhi ya maonyesho ya sehemu yanaweza kutofautiana katika watazamaji wengine wa PDF.",
+                     "processingLocal":  "Inachakata PDF ndani ya nchi",
+                     "resultPreview":  "Onyesho la kukagua hati lililochakatwa",
+                     "processing":  "Inachakata...",
+                     "saveAnnotations":  "Hifadhi maelezo",
+                     "saveFilled":  "Hifadhi PDF iliyojaa",
+                     "saveSigned":  "Hifadhi PDF iliyotiwa saini",
+                     "encrypt":  "Simba kwa njia fiche PDF",
+                     "unlock":  "Fungua PDF",
+                     "protectComplete":  "PDF yako imesimbwa kwa njia fiche. Weka nenosiri mahali salama; haiwezi kurejeshwa kutoka kwa faili hii.",
+                     "unlockComplete":  "Nenosiri la PDF lilithibitishwa na kuondolewa.",
+                     "signComplete":  "Sahihi yako ya kielektroniki iliongezwa. Hii si sahihi ya dijiti inayotegemea cheti.",
+                     "fillComplete":  "Mabadiliko yako ya fomu yako tayari kuhakikiwa na kupakua.",
+                     "annotateComplete":  "Vidokezo vyako viko tayari kuhakiki na kupakua.",
+                     "couldNotProcess":  "Haikuweza kuchakata PDF.",
+                     "drawSignatureMethod":  "Chora saini",
+                     "removeSignature":  "Ondoa saini",
+                     "signatureDrawHint":  "Buruta kwenye ukurasa ili kuchora.",
+                     "signatureSelectHint":  "Chagua na uburute saini ili kuiweka upya.",
+                     "signatureMarkHint":  "Buruta katika sehemu ya maandishi unayotaka kutia alama.",
+                     "signaturePlaceHint":  "Bofya ukurasa ili kuweka maandishi, maoni au saini yako.",
+                     "rendering":  "Inatoa PDF...",
+                     "loadingPreview":  "Inapakia onyesho la kukagua PDF…",
+                     "undo":  "Tendua",
+                     "redo":  "Rudia",
+                     "previous":  "Iliyotangulia",
+                     "next":  "Inayofuata",
+                     "pageOf":  "Ukurasa wa {{page}} wa {{total}}",
+                     "signatureUploadError":  "Chagua picha ya PNG au JPEG isiyozidi MB 10.",
+                     "signatureReadError":  "Haikuweza kusoma picha sahihi.",
+                     "formInspectError":  "Haikuweza kukagua fomu hii ya PDF.",
+                     "formInspectXfaError":  "Haikuweza kukagua fomu hii ya PDF. XFA au sehemu za fomu zisizotumika haziwezi kuhaririwa.",
+                     "drawText":  "Ongeza maandishi",
+                     "textOnPage":  "Maandishi ya kuongeza kwenye ukurasa",
+                     "passwordProtect":  "Linda PDF",
+                     "enterCommentBeforePlacing":  "Weka maoni kabla ya kuyaweka.",
+                     "enterTextBeforePlacing":  "Weka maandishi kabla ya kuyaweka.",
+                     "createSignatureBeforePlacing":  "Unda au pakia sahihi kabla ya kuiweka.",
+                     "toolSignature":  "Sahihi",
+                     "toolSelect":  "Chagua",
+                     "toolHighlight":  "Angazia",
+                     "toolUnderline":  "Piga mstari chini",
+                     "toolStrikethrough":  "Piga mstari katikati",
+                     "toolTextBox":  "Kisanduku cha maandishi",
+                     "toolComment":  "Maoni",
+                     "toolPencil":  "Penseli",
+                     "toolRectangle":  "Mstatili",
+                     "toolCircle":  "Duara",
+                     "toolArrow":  "Mshale",
+                     "annotateDescription":  "Weka alama kwenye kurasa, ongeza madokezo na uchore moja kwa moja juu ya PDF yako asili.",
+                     "fillDescription":  "Jaza sehemu za PDF zinazoingiliana au uweke maandishi kwenye fomu isiyoingiliana.",
+                     "signDescription":  "Ongeza sahihi ya kielektroniki iliyochorwa, iliyoandikwa au iliyopakiwa kwenye PDF yako.",
+                     "protectDescription":  "Linda PDF kwa usimbaji fiche kwa nenosiri la kufungua na vizuizi vya hiari vya ruhusa.",
+                     "unlockDescription":  "Ondoa ulinzi wa nenosiri ikiwa unajua nenosiri la hati."
+                 },
+    "editor":  {
+                   "pageEditor":  "Mhariri wa ukurasa wa PDF",
+                   "undo":  "Tendua",
+                   "redo":  "Rudia",
+                   "removeSignature":  "Ondoa saini",
+                   "selectHint":  "Chagua na uburute saini ili kuiweka upya.",
+                   "markHint":  "Buruta katika sehemu ya maandishi unayotaka kutia alama.",
+                   "drawHint":  "Buruta kwenye ukurasa ili kuchora.",
+                   "placeHint":  "Bofya ukurasa ili kuweka maandishi, maoni au saini yako.",
+                   "rendering":  "Inatoa PDF...",
+                   "loadingPreview":  "Inapakia onyesho la kukagua PDF…",
+                   "previous":  "Iliyotangulia",
+                   "page":  "Ukurasa wa {{page}} wa {{total}}",
+                   "next":  "Inayofuata"
+               },
+    "about":  {
+                  "title":  "Kuhusu DocuFlow",
+                  "description":  "DocuFlow ni seti iliyolengwa ya zana za tija za PDF kulingana na kivinjari. Imeundwa ili kurahisisha kazi za kila siku za hati huku tukiweka yaliyomo kwenye hati kwenye kifaa cha mtumiaji.",
+                  "local":  "Karibu Nawe kwa chaguomsingi",
+                  "localDescription":  "Vigeuzi huendeshwa kwenye kumbukumbu ya kivinjari kwa kutumia maktaba zilizoanzishwa za JavaScript.",
+                  "noAccount":  "Hakuna akaunti",
+                  "noAccountDescription":  "Hakuna mtiririko wa kujisajili au akaunti ya kuhifadhi hati inayohitajika.",
+                  "expandable":  "Inayoweza kupanuliwa",
+                  "expandableDescription":  "Kila zana imetengwa nyuma ya sehemu inayoweza kutumika tena na usanifu wa huduma."
+              },
+    "privacy":  {
+                    "title":  "Sera ya Faragha",
+                    "description":  "Zana nyingi za DocuFlow huchakata hati ndani ya kivinjari chako. Tafsiri PDF inatoa maandishi katika kivinjari chako na kutuma maandishi hayo kwa Google Cloud Translation kupitia seva ya tovuti hii ili kutekeleza utafsiri ulioombwa. PDF yenyewe haijatumwa kwa mtoaji wa tafsiri.",
+                    "storageTitle":  "Hifadhi ya hati",
+                    "storage":  "Faili husalia katika kumbukumbu ya kivinjari wakati zana imefunguliwa. Hatutunzi hifadhidata ya hati ya mbali au huduma ya kupakia hati. Kwa tafsiri, maandishi yaliyotolewa hutumwa kwa Google Cloud Translation na kushughulikiwa chini ya sheria na masharti ya huduma na sera za data zinazotumika za Google. Pakua",
+                    "downloadsTitle":  "Vipakuliwa",
+                    "downloads":  "Faili zinazozalishwa huundwa kama vipeperushi vya kivinjari vya ndani na vinaweza kupakuliwa moja kwa moja kwenye kifaa chako.",
+                    "thirdPartyTitle":  "Huduma za mtu wa tatu",
+                    "thirdParty":  "Zana ya Tafsiri PDF inatumia Google Cloud Translation. Hakuna huduma ya OCR inayotumika kwa sasa."
+                },
+    "errors":  {
+                   "processing":  "Operesheni haikuweza kukamilika. Tafadhali jaribu tena.",
+                   "pleaseSelectPdf":  "Tafadhali chagua faili ya PDF.",
+                   "pdfTooLarge":  "PDF ni kubwa kuliko kikomo cha MB 100.",
+                   "choosePdf":  "Tafadhali chagua faili PDF.",
+                   "passwordProtectedUnlock":  "PDF hii inalindwa kwa nenosiri. Tumia Unlock PDF kwanza.",
+                   "pdfInvalid":  "PDF hii ni batili, imeharibika, au haikuweza kufunguliwa.",
+                   "formInspect":  "Haikuweza kukagua fomu hii ya PDF. XFA au sehemu za fomu zisizotumika haziwezi kuhaririwa.",
+                   "alreadyProtected":  "PDF hii tayari imelindwa kwa nenosiri. Ifungue kabla ya kutumia nenosiri jipya.",
+                   "pdfInvalidCorrupted":  "PDF hii ni batili au imeharibika.",
+                   "validPdf":  "Faili hii si PDF halali.",
+                   "notPasswordProtected":  "PDF hii haijalindwa kwa nenosiri.",
+                   "unsupportedEncryptionUnlock":  "PDF hutumia usimbaji fiche ambao hautumiki. Haiwezi kufunguliwa katika kivinjari hiki.",
+                   "incorrectPassword":  "Nenosiri si sahihi.",
+                   "damagedEncryption":  "PDF hii hutumia umbizo la usimbuaji lisilotumika au limeharibika.",
+                   "couldNotUnlock":  "Nenosiri halikuweza kufungua PDF.",
+                   "noPdfPages":  "PDF hii haina kurasa zozote.",
+                   "preservePages":  "Haikuweza kuhifadhi kurasa zote wakati wa kuondoa nenosiri hili la PDF.",
+                   "previewRender":  "Haikuweza kutoa onyesho la kukagua ukurasa wa PDF.",
+                   "unlockRetry":  "PDF hii inalindwa kwa nenosiri. Tafadhali ifungue na ujaribu tena.",
+                   "exportPage":  "Chagua angalau ukurasa mmoja wa kuuza nje.",
+                   "enterRanges":  "Weka nambari za ukurasa mmoja au zaidi au safu.",
+                   "invalidRange":  "{{range}} si nambari sahihi ya ukurasa au masafa. Masafa ya Ukurasa wa",
+                   "pageRangeBounds":  "lazima yawe kati ya 1 na {{count}}.",
+                   "enterRangeGroup":  "Ingiza angalau safu moja ya kurasa, kama vile 1-3; 4-6.",
+                   "waitForOperation":  "Subiri operesheni ya sasa ya PDF imalize kabla ya kuchagua faili nyingine.",
+                   "atLeastOnePage":  "Weka ukubwa wa kikundi cha ukurasa wa angalau 1. Tafsiri ya",
+                   "selectPagesExtract":  "Chagua kurasa au uweke masafa ya kurasa ili kutoa.",
+                   "couldNotOpen":  "Haikuweza kufungua hii PDF. Kurasa za",
+                   "exportRemaining":  "Angalau ukurasa mmoja lazima usalie katika PDF iliyosafirishwa.",
+                   "zipReady":  "Kumbukumbu yako ya ZIP iko tayari kupakuliwa.",
+                   "pdfReady":  "PDF yako iko tayari kupakuliwa.",
+                   "translationNotConfigured":  "haijasanidiwa. Msimamizi wa tovuti lazima aweke GOOGLE_TRANSLATE_API_KEY kwenye seva ya tafsiri.",
+                   "translationTooManyRequests":  "Maombi mengi sana ya tafsiri. Tafadhali subiri kidogo na ujaribu tena.",
+                   "translationFailed":  "Huduma ya utafsiri haikuweza kutafsiri hati hii.",
+                   "translationServerOffline":  "Haikuweza kufikia huduma ya utafsiri. Hakikisha kuwa seva ya kutafsiri inafanya kazi."
+               },
+    "meta":  {
+                 "title":  "DocuFlow - Zana za PDF",
+                 "description":  "Badilisha, bana, tafsiri na udhibiti hati za PDF ukitumia DocuFlow."
+             }
+}

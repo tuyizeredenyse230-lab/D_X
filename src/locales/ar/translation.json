@@ -1,0 +1,746 @@
+{
+    "nav":  {
+                "home":  "الصفحة الرئيسية",
+                "allTools":  "جميع أدوات PDF",
+                "pdfConverter":  "PDF المحول",
+                "about":  "حول DocuFlow",
+                "privacy":  "الخصوصية",
+                "moreTools":  "المزيد من أدوات PDF",
+                "searchTools":  "بحث أدوات PDF",
+                "toggleMenu":  "تبديل القائمة",
+                "annotate":  "تعليق توضيحي PDF",
+                "fillForm":  "تعبئة نموذج PDF",
+                "sign":  "تسجيل PDF",
+                "protect":  "حماية PDF",
+                "unlock":  "فتح PDF",
+                "language":  "تحديد اللغة",
+                "primary":  "الملاحة الأساسية",
+                "ai":  "الذكاء الاصطناعي",
+                "pdfSoftware":  "برنامج PDF",
+                "pdfOnlineTools":  "أدوات PDF عبر الإنترنت",
+                "utilities":  "المرافق",
+                "resources":  "الموارد"
+            },
+    "megaMenu": {
+        "aiIntro": "أدوات ذكية لمساعدتك في العمل مع مستندات PDF.",
+        "softwareTitle": "البرامج",
+        "featuresTitle": "الميزات",
+        "categories": {
+            "convert": "تحويل PDF",
+            "organize": "تنظيم PDF",
+            "edit": "تحرير PDF",
+            "compress": "الضغط والتحسين",
+            "security": "أمان PDF",
+            "forms": "نماذج PDF",
+            "translate": "ترجمة PDF"
+        },
+        "platforms": {
+            "windows": {
+                "title": "DocuFlow لنظام التشغيل Windows",
+                "description": "أدوات PDF قوية لنظام التشغيل Windows لتحرير المستندات وتحويلها وإدارتها."
+            },
+            "macos": {
+                "title": "DocuFlow لنظام التشغيل macOS",
+                "description": "سير عمل PDF احترافي لمستخدمي Mac."
+            },
+            "ios": {
+                "title": "DocuFlow لنظام iOS",
+                "description": "إدارة وتحرير مستندات PDF على iPhone وiPad."
+            },
+            "android": {
+                "title": "DocuFlow لنظام Android",
+                "description": "الوصول إلى أدوات تحرير وتحويل ملفات PDF على Android."
+            }
+        },
+        "ai": {
+            "chatPdf": {
+                "title": "الدردشة مع ملفات PDF",
+                "description": "تفاعل مع مستندات PDF باستخدام الذكاء الاصطناعي. اطرح أسئلة واحصل على إجابات فورية."
+            },
+            "pdfEditor": {
+                "title": "AI محرر PDF",
+                "description": "قم بتحرير وتحسين مستندات PDF باستخدام أدوات التحرير المدعومة بالذكاء الاصطناعي."
+            },
+            "pdfCopilot": {
+                "title": "مساعد PDF الذكي",
+                "description": "مساعد PDF الذكي الخاص بك للتفاعل مع المستندات."
+            },
+            "pdfSummarizer": {
+                "title": "ملخص PDF بالذكاء الاصطناعي",
+                "description": "تلخيص مستندات PDF الطويلة إلى معلومات واضحة وموجزة."
+            },
+            "pdfTranslator": {
+                "title": "مترجم PDF بالذكاء الاصطناعي",
+                "description": "ترجمة مستندات PDF إلى لغات متعددة."
+            }
+        },
+        "features": {
+            "editPdf": "تحرير PDF",
+            "convertPdf": "تحويل PDF",
+            "organizePdf": "تنظيم PDF",
+            "ocrPdf": "التعرّف الضوئي على النص في PDF (OCR)",
+            "readPdf": "قراءة PDF"
+        },
+        "online": {
+            "pdfToJpg": "من PDF إلى JPG",
+            "pdfToExcel": "من PDF إلى Excel",
+            "excelToPdf": "اكسل إلى PDF",
+            "pdfToPowerpoint": "من PDF إلى PowerPoint",
+            "powerpointToPdf": "باور بوينت إلى PDF",
+            "pdfToPng": "من PDF إلى PNG",
+            "pngToPdf": "من PNG إلى PDF",
+            "pdfToText": "PDF إلى نص",
+            "textToPdf": "أرسل نصًا إلى PDF",
+            "pdfToHtml": "من PDF إلى HTML",
+            "htmlToPdf": "من HTML إلى PDF",
+            "organizePages": "تنظيم صفحات PDF",
+            "addText": "إضافة نص إلى PDF",
+            "addImages": "إضافة الصور إلى PDF",
+            "highlightPdf": "تسليط الضوء على PDF",
+            "watermarkPdf": "أضف علامة مائية",
+            "cropPdf": "اقتصاص صفحات PDF",
+            "pageNumbers": "إضافة أرقام الصفحات",
+            "drawPdf": "ارسم على PDF",
+            "repairPdf": "إصلاح PDF",
+            "flattenPdf": "تسطيح PDF",
+            "optimizePdf": "تحسين PDF",
+            "redactPdf": "حجب المعلومات الحساسة في PDF",
+            "encryptPdf": "تشفير PDF",
+            "removePdfPassword": "إزالة كلمة مرور PDF",
+            "createForms": "إنشاء نماذج PDF",
+            "editForms": "تحرير نماذج PDF",
+            "signForms": "توقيع نماذج PDF",
+            "translateEnglish": "ترجمة PDF إلى الإنجليزية",
+            "translateFrench": "ترجمة PDF إلى الفرنسية",
+            "translateKinyarwanda": "ترجمة PDF إلى كينيارواندا",
+            "translateSwahili": "ترجمة PDF إلى السواحلية"
+        },
+        "utilities": {
+            "comparePdf": {
+                "title": "قارن PDF",
+                "description": "قارن بين مستندين بتنسيق PDF وحدد الاختلافات."
+            },
+            "countPages": {
+                "title": "عدد صفحات PDF",
+                "description": "عد الصفحات بسرعة في مستند PDF."
+            },
+            "extractImages": {
+                "title": "استخراج الصور من PDF",
+                "description": "استخرج الصور من مستندات PDF."
+            },
+            "extractText": {
+                "title": "استخراج النص من PDF",
+                "description": "استخرج النص المقروء من ملفات PDF."
+            },
+            "metadata": {
+                "title": "عارض بيانات PDF الوصفية",
+                "description": "عرض خصائص مستند PDF والبيانات الوصفية."
+            },
+            "pageNumbering": {
+                "title": "ترقيم صفحات PDF",
+                "description": "أضف أرقام الصفحات إلى مستندات PDF."
+            },
+            "fileInfo": {
+                "title": "معلومات ملف PDF",
+                "description": "عرض حجم ملف PDF وعدد الصفحات والخصائص."
+            },
+            "pdfToZip": {
+                "title": "من PDF إلى ZIP",
+                "description": "حزم الملفات المتعلقة بـ PDF في أرشيفات ZIP."
+            },
+            "zipToPdf": {
+                "title": "ZIP إلى PDF",
+                "description": "استخراج ملفات PDF من أرشيفات ZIP."
+            }
+        },
+        "resources": {
+            "about": {
+                "title": "حول DocuFlow",
+                "description": "تعرف على DocuFlow ومهمتنا."
+            },
+            "howToUse": {
+                "title": "كيفية استخدام DocuFlow",
+                "description": "تعرف على كيفية استخدام أدوات PDF الخاصة بنا خطوة بخطوة."
+            },
+            "tutorials": {
+                "title": "دروس PDF",
+                "description": "استكشف البرامج التعليمية والأدلة للتعامل مع ملفات PDF."
+            },
+            "help": {
+                "title": "مركز المساعدة",
+                "description": "ابحث عن المساعدة والإجابات حول DocuFlow."
+            },
+            "faq": {
+                "title": "الأسئلة المتداولة",
+                "description": "ابحث عن إجابات للأسئلة الشائعة."
+            },
+            "contact": {
+                "title": "اتصل بنا",
+                "description": "تواصل مع فريق DocuFlow."
+            },
+            "privacy": {
+                "title": "سياسة الخصوصية",
+                "description": "تعرف على كيفية تعامل DocuFlow مع خصوصية المستخدم."
+            },
+            "terms": {
+                "title": "شروط الخدمة",
+                "description": "اقرأ شروط وأحكام استخدام DocuFlow."
+            },
+            "blog": {
+                "title": "مدونة",
+                "description": "اقرأ الأخبار والتحديثات ونصائح إنتاجية بتنسيق PDF."
+            }
+        },
+        "comingSoonLabel": "قريبًا",
+        "comingSoonDescription": "سنقوم بتحديث هذه الصفحة عندما تصبح جاهزة.",
+        "notFoundLabel": "الصفحة غير موجودة",
+        "notFoundTitle": "لم نتمكن من العثور على هذه الصفحة.",
+        "notFoundDescription": "ربما تم نقل الصفحة أو قد يكون العنوان غير صحيح."
+    },
+    "meta":  {
+                 "title":  "DocuFlow - أدوات PDF",
+                 "description":  "قم بتحويل وضغط وترجمة وإدارة مستندات PDF باستخدام DocuFlow."
+             },
+    "home":  {
+                 "eyebrow":  "مساحة عمل المستندات الحديثة",
+                 "titleStart":  "جميع أدوات PDF في",
+                 "titleEnd":  "مكان واحد",
+                 "description":  "قم بتحويل مستندات PDF وضغطها وترجمتها وإدارتها بسرعة باستخدام مجموعة مركزة من الأدوات المستندة إلى المتصفح.",
+                 "searchPlaceholder":  "بحث في أدوات PDF...",
+                 "findTool":  "ابحث عن أداة",
+                 "localPrivacy":  "تقوم معظم أدوات PDF بمعالجة الملفات محليًا على جهازك",
+                 "secure":  "آمن",
+                 "fast":  "تحويل سريع",
+                 "popular":  "أدوات شعبية",
+                 "toolSectionTitle":  "كل ما تحتاجه، في مكان واحد",
+                 "toolSectionDescription":  "أدوات سريعة وبسيطة مصممة للعمل اليومي في المستندات.",
+                 "whyChoose":  "لماذا تختارنا",
+                 "benefitsTitle":  "مصمم لتجربة مستندات أبسط",
+                 "howItWorks":  "كيف يعمل",
+                 "stepsTitle":  "ثلاث خطوات. نتيجة واحدة نظيفة.",
+                 "benefits":  {
+                                  "free":  [
+                                               "أدوات PDF المجانية",
+                                               "استخدم أدوات المستندات الأساسية دون أي تكلفة."
+                                           ],
+                                  "account":  [
+                                                  "لا يوجد حساب مطلوب",
+                                                  "ابدأ العمل فورًا دون الاشتراك."
+                                              ],
+                                  "local":  [
+                                                "المعالجة المحلية",
+                                                "تظل مستنداتك في متصفحك."
+                                            ],
+                                  "simple":  [
+                                                 "واجهة بسيطة",
+                                                 "عناصر تحكم واضحة وسير عمل سهل ومركّز."
+                                             ],
+                                  "fast":  [
+                                               "سير عمل سريع",
+                                               "معالجة الملفات في ثوانٍ دون انتظار الخادم."
+                                           ],
+                                  "private":  [
+                                                  "التركيز على الخصوصية",
+                                                  "تعمل معظم الأدوات محليًا؛ تقوم الترجمة بإرسال النص المستخرج إلى مزودها."
+                                              ]
+                              },
+                 "steps":  [
+                               [
+                                   "حدد مستندك",
+                                   "قم بتحميل ملف PDF أو JPG أو DOCX من جهازك."
+                               ],
+                               [
+                                   "قم بإجراء العملية في متصفحك",
+                                   "اختر الإعدادات واترك الأدوات المحلية تقوم بالعمل."
+                               ],
+                               [
+                                   "تنزيل النتيجة",
+                                   "احفظ الملف النهائي مباشرة على جهازك."
+                               ]
+                           ]
+             },
+    "tools":  {
+                  "pdfToWord":  [
+                                    "PDF إلى Word",
+                                    "تحويل نص PDF إلى مستند Word قابل للتحرير."
+                                ],
+                  "translatePdf":  [
+                                       "ترجمة PDF",
+                                       "ترجمة نص PDF إلى لغة أخرى وتنزيل PDF جديد."
+                                   ],
+                  "jpgToPdf":  [
+                                   "JPG إلى PDF",
+                                   "قم بتحويل صور JPG إلى ملف PDF منظم واحد."
+                               ],
+                  "compressPdf":  [
+                                      "ضغط PDF",
+                                      "قم بتقليل حجم PDF مع الحفاظ على الجودة المفيدة."
+                                  ],
+                  "mergePdf":  [
+                                   "دمج PDF",
+                                   "قم بدمج عدة PDFs في الترتيب المفضل لديك."
+                               ],
+                  "wordToPdf":  [
+                                    "Word إلى PDF",
+                                    "قم بإنشاء PDF من مستند DOCX محليًا."
+                                ],
+                  "splitPdf":  [
+                                   "تقسيم PDF",
+                                   "تقسيم مستند إلى نطاقات صفحات أو ملفات فردية."
+                               ],
+                  "rotatePdf":  [
+                                    "تدوير الصفحات PDF",
+                                    "قم بتدوير الصفحات المحددة والحفاظ على جودتها الأصلية."
+                                ],
+                  "deletePdf":  [
+                                    "حذف صفحات PDF",
+                                    "قم بإزالة الصفحات غير المرغوب فيها من مستند PDF."
+                                ],
+                  "extractPdf":  [
+                                     "استخراج صفحات PDF",
+                                     "احفظ الصفحات أو النطاقات المحددة إلى PDF جديد."
+                                 ],
+                  "reorderPdf":  [
+                                     "إعادة ترتيب صفحات PDF",
+                                     "قم بترتيب صفحات PDF بتسلسل جديد."
+                                 ],
+                  "annotatePdf":  [
+                                      "تعليق توضيحي PDF",
+                                      "قم بتمييز الملاحظات ورسمها وإضافتها عبر صفحات PDF."
+                                  ],
+                  "fillPdf":  [
+                                  "تعبئة نموذج PDF",
+                                  "أكمل الحقول التفاعلية أو أضف نصًا إلى PDF."
+                              ],
+                  "signPdf":  [
+                                  "تسجيل PDF",
+                                  "إضافة توقيع إلكتروني مرسوم أو مكتوب أو محمّل."
+                              ],
+                  "protectPdf":  [
+                                     "حماية PDF",
+                                     "قم بتشفير PDF بكلمة مرور وأذونات."
+                                 ],
+                  "unlockPdf":  [
+                                    "فتح PDF",
+                                    "قم بإزالة الحماية باستخدام كلمة المرور الصحيحة."
+                                ]
+              },
+    "footer":  {
+                   "description":  "أدوات مستندات بسيطة وخاصة تعمل مباشرة في متصفحك.",
+                   "tools":  "PDF أدوات",
+                   "company":  "شركة",
+                   "about":  "حول الخصوصية",
+                   "privacy":  "سياسة الخصوصية",
+                   "terms":  "شروط الاستخدام",
+                   "copyright":  "© {{year}} DocuFlow. جميع الحقوق محفوظة. أداة فتح"
+               },
+    "common":  {
+                   "home":  "الصفحة الرئيسية",
+                   "openTool":  "أداة مفتوحة",
+                   "dropFiles":  "أسقط ملفاتك هنا",
+                   "clickBrowse":  "أو انقر للتصفح",
+                   "browseFiles":  "تصفح الملفات",
+                   "filesStayLocal":  "تبقى ملفاتك على جهازك",
+                   "dropPdf":  "أسقط PDF هنا",
+                   "dropAnotherPdf":  "أسقط PDF آخر هنا",
+                   "choosePdfDevice":  "أو اختر PDF من جهازك (حتى 100 ميجابايت)",
+                   "chooseFilesDevice":  "أو اختر ملفًا من جهازك",
+                   "choosePdf":  "اختر PDF ملف",
+                   "reset":  "إعادة تعيين",
+                   "resetAll":  "إعادة تعيين كافة",
+                   "backHome":  "العودة إلى الصفحة الرئيسية",
+                   "download":  "تنزيل الملف",
+                   "processing":  "معالجة...",
+                   "loading":  "جاري التحميل... صفحة",
+                   "page":  "{{number}}",
+                   "pages":  "صفحات {{count}}",
+                   "originalSize":  "الحجم الأصلي",
+                   "compressedSize":  "حجم مضغوط",
+                   "color":  "اللون",
+                   "textSize":  "حجم النص",
+                   "textColor":  "لون النص",
+                   "selectAll":  "تحديد الكل",
+                   "clearSelection":  "مسح التحديد",
+                   "cancel":  "إلغاء",
+                   "confirmDelete":  "تأكيد الحذف",
+                   "pageRangePlaceholder":  "1-3، 5، 8-10",
+                   "moveUp":  "تحرك للأعلى",
+                   "moveDown":  "تحرك للأسفل",
+                   "pdfPreview":  "معاينة PDF",
+                   "usLetter":  "Letter",
+                   "original":  "الأصلي",
+                   "privateTitle":  "خاص حسب التصميم تتم معالجة",
+                   "privateDescription":  "محليًا في متصفحك. لم يتم تحميل أي مستند.",
+                   "removeFile":  "قم بإزالة {{filename}}",
+                   "uploadRejected":  "تم رفض ملف واحد أو أكثر. يجب أن يكون كل ملف صالحًا وأن يقل حجمه عن 100 ميجابايت.",
+                   "homeBreadcrumb":  "الصفحة الرئيسية"
+               },
+    "toolShell":  {
+                      "breadcrumbHome":  "الصفحة الرئيسية"
+                  },
+    "toolPages":  {
+                      "pdfToWord":  [
+                                        "قم باستخراج نص PDF إلى مستند DOCX قابل للتحرير.",
+                                        "اكتمل استخراج النص",
+                                        ". قد لا تحتوي ملفات PDF الممسوحة ضوئيًا على نص قابل للاستخراج.",
+                                        "تعذر تحويل PDF هذا.",
+                                        "تحويل...",
+                                        "تحويل إلى Word",
+                                        "القيود المعروفة:",
+                                        "لم يتم تضمين OCR. قد لا يتم الاحتفاظ بالتخطيطات المعقدة والجداول والصور والخطوط بشكل دقيق."
+                                    ],
+                      "jpgToPdf":  [
+                                       "قم بدمج صور JPG في صورة PDF واحدة، بالترتيب الذي تختاره.",
+                                       "صورة {{number}}",
+                                       "نقل لأعلى",
+                                       "نقل لأسفل",
+                                       "إزالة",
+                                       "حجم الصفحة",
+                                       "الاتجاه",
+                                       "الصورة مناسبة",
+                                       "صورة شخصية",
+                                       "منظر طبيعي",
+                                       "تحتوي على",
+                                       "غطاء",
+                                       "مبنى PDF",
+                                       "PDF الخاص بك جاهز.",
+                                       "تعذر إنشاء PDF. إنشاء",
+                                       "...",
+                                       "تحويل إلى PDF",
+                                       "إعادة تعيين كافة",
+                                       "Letter",
+                                       "الأصلي"
+                                   ],
+                      "compressPdf":  [
+                                          "تقليل حجم الملف من خلال التحسين المحلي للمتصفح.",
+                                          "مستوى الضغط",
+                                          "منخفض",
+                                          "تنظيف سريع بأقل تغيير مرئي",
+                                          "متوسط ​​",
+                                          "حجم وجودة متوازنان",
+                                          "عالية",
+                                          "نتيجة أصغر، جودة صورة أقل",
+                                          "ضغط PDF",
+                                          "ضغط...",
+                                          "ضغط PDF",
+                                          "تعذر ضغط PDF. تم تقليل",
+                                          "بنسبة {{size}} ({{percent}}%). اكتمل ضغط",
+                                          "، ولكن النتيجة هي أن {{size}} أكبر من النسخة الأصلية. قد يكون الأصل قد تم تحسينه بالفعل."
+                                      ],
+                      "mergePdf":  [
+                                       "قم بدمج عدة PDFs مع الحفاظ على ترتيب الصفحات داخل كل ملف.",
+                                       "دمج PDFs",
+                                       "دمج...",
+                                       "دمج PDFs",
+                                       "تم الدمج بنجاح (صفحات {{count}}).",
+                                       "تعذر دمج ملفات PDF هذه.",
+                                       "إعادة تعيين",
+                                       "{{size}} · صفحات {{count}}"
+                                   ],
+                      "wordToPdf":  [
+                                        "قم بتحويل مستندات DOCX إلى PDF بالكامل في متصفحك.",
+                                        "الوثيقة محددة وجاهزة للتحويل المحلي.",
+                                        "ستظهر معاينة المستند بعد التحميل. تم إنشاء مستند العرض",
+                                        "تقديم الوثيقة",
+                                        "PDF. قد تختلف بعض تنسيقات DOCX غير المدعومة.",
+                                        "PDF الخاص بك جاهز.",
+                                        "تعذر تحويل ملف DOCX هذا.",
+                                        "تحويل...",
+                                        "تحويل إلى PDF",
+                                        "ملاحظة حول التنسيق:",
+                                        "يتم دعم الفقرات والعناوين والجداول والصور حيث يمكن لـ Mammoth تفسيرها. قد يختلف التخطيط المتقدم."
+                                    ],
+                      "split":  [
+                                    "قم بتقسيم PDF إلى نطاقات صفحات، أو مجموعات متساوية، أو صفحات فردية."
+                                ],
+                      "rotate":  [
+                                     "قم بتدوير الصفحات المحددة وحفظ الاتجاه الجديد بشكل دائم."
+                                 ],
+                      "delete":  [
+                                     "حدد الصفحات وأزلها من PDF مع الحفاظ على الباقي سليمًا."
+                                 ],
+                      "extract":  [
+                                      "احفظ الصفحات المحددة أو نطاقات الصفحات المخصصة كـ PDF جديد."
+                                  ],
+                      "reorder":  [
+                                      "قم بترتيب صفحات PDF بتسلسل جديد."
+                                  ],
+                      "filePageCount":  "{{size}} · صفحات {{count}}",
+                      "loadingPdfPages":  "تحميل صفحات PDF",
+                      "splitPdf":  "تقسيم PDF",
+                      "applyRotation":  "تطبيق التدوير",
+                      "exportPdf":  "تصدير PDF",
+                      "extractPages":  "استخراج الصفحات",
+                      "exportReorderedPdf":  "إعادة ترتيب التصدير PDF",
+                      "processing":  "معالجة...",
+                      "reset":  "إعادة تعيين",
+                      "deleteKeepPage":  "حدد صفحة واحدة على الأقل للاحتفاظ بها قبل التصدير.",
+                      "markedForDeletion":  "ستتم إزالة",
+                      "pageRanges":  "نطاقات الصفحات",
+                      "everyPage":  "كل صفحة",
+                      "equalGroups":  "مجموعات صفحات متساوية",
+                      "splitMethod":  "طريقة التقسيم",
+                      "rangeHelp":  "النطاقات (استخدم الفواصل المنقوطة أو الأسطر الجديدة بين المستندات)",
+                      "pagesPerDocument":  "الصفحات لكل مستند",
+                      "preview":  "معاينة: مستند (مستندات) {{count}}",
+                      "part":  "الجزء {{number}}: {{pages}}",
+                      "selectedPageCount":  "صفحات {{count}} محددة",
+                      "selectedCountRemaining":  "{{selected}} محددة · صفحات {{remaining}} المتبقية",
+                      "rotateLeft":  "تدوير لليسار",
+                      "rotateRight":  "تدوير لليمين",
+                      "clockwise":  "{{degrees}}° في اتجاه عقارب الساعة",
+                      "deleteSelected":  "حذف",
+                      "confirmDeleteMessage":  "المحدد حذف الصفحة (الصفحات) المحددة {{count}}؟ لا يمكن التراجع عن هذا.",
+                      "customPageRanges":  "نطاقات الصفحات المخصصة",
+                      "extractSeparately":  "استخراج كل صفحة محددة بشكل منفصل",
+                      "zipIndividual":  "يقوم بتنزيل PDFs الفردية معًا كملف ZIP.",
+                      "reorderHint":  "قم بسحب وإفلات الصفحات، أو استخدم الأسهم لأعلى/لأسفل لضبط التسلسل الجديد.",
+                      "newSequence":  "التسلسل الجديد:",
+                      "dropPdfBrowse":  "أو انقر للتصفح",
+                      "noPagesRemain":  "يجب أن تبقى صفحة واحدة على الأقل في PDF الذي تم تصديره.",
+                      "selectPagesToExtract":  "حدد الصفحات أو أدخل نطاق الصفحات لاستخراجه.",
+                      "readyZip":  "أرشيف ZIP الخاص بك جاهز للتنزيل.",
+                      "readyPdf":  "PDF الخاص بك جاهز للتنزيل.",
+                      "selectedOrientation":  "تم تحديث اتجاه الصفحة المحدد. تصدير لتطبيق التناوب. تم وضع علامة على الصفحة (الصفحات)",
+                      "markedDeleted":  "{{count}} للحذف. تصدير لحفظ التغيير.",
+                      "waitForProcessing":  "انتظر حتى تنتهي عملية PDF الحالية قبل اختيار ملف آخر.",
+                      "fileTooLarge":  "هذا الملف أكبر من الحد المسموح به وهو 100 ميجابايت.",
+                      "invalidPdf":  "برجاء اختيار ملف PDF صالح.",
+                      "couldNotOpen":  "تعذر فتح PDF هذا. صفحات",
+                      "enterRangeGroup":  "أدخل نطاق صفحات واحدًا على الأقل، مثل 1-3؛ 4-6.",
+                      "pagePreviewLabel":  "PDF",
+                      "confirmDeleteTitle":  "تأكيد حذف الصفحة",
+                      "rotationControls":  "ضوابط التناوب",
+                      "applyingRotations":  "تطبيق التناوب",
+                      "creatingFiles":  "إنشاء ملفات PDF",
+                      "documentsIncluded":  "تم تضمين وثائق {{count}}."
+                  },
+    "translate":  {
+                      "title":  "ترجمة PDF",
+                      "description":  "ترجمة النص القابل للتحديد في PDF وإنشاء مستند مترجم جديد.",
+                      "dropPdf":  "قم بإسقاط PDF هنا",
+                      "chooseDevice":  "أو اختر ملفًا من جهازك",
+                      "choosePdf":  "اختر PDF ملف",
+                      "infoTitle":  "ترجمة مستندك",
+                      "infoDescription":  "يتم استخراج النص في متصفحك وإرساله إلى خدمة الترجمة. لم يتم تحميل PDF الأصلي مطلقًا.",
+                      "from":  "ترجمة من",
+                      "to":  "ترجمة إلى",
+                      "autoDetect":  "كشف تلقائي",
+                      "swap":  "تبديل اللغات",
+                      "chooseSourceToSwap":  "اختر لغة مصدر للتبديل",
+                      "differentLanguages":  "اختر لغتين مختلفتين لترجمة PDF.",
+                      "checkExtract":  "التحقق من PDF واستخراج النص المحدد",
+                      "translating":  "ترجمة النص المستخرج",
+                      "creating":  "إنشاء PDF مترجم",
+                      "progress":  "التقدم العام",
+                      "complete":  "اكتملت الترجمة. قم بمراجعة المعاينة قبل التنزيل.",
+                      "detected":  "لغة المصدر المكتشفة: {{language}}.",
+                      "previewLabel":  "معاينة PDF المترجمة",
+                      "previewHeading":  "معاينة المستند المترجم",
+                      "previewNote":  "تمت إعادة بناء PDF من النص المترجم. يتم الاحتفاظ بأحجام الصفحات وترتيبها؛ قد يختلف التنسيق المعقد.",
+                      "download":  "تنزيل مترجم PDF",
+                      "another":  "ترجمة PDF آخر",
+                      "limitationsTitle":  "قبل البدء:",
+                      "limitations":  "تتطلب الصفحات الممسوحة ضوئيًا OCR، وهو غير مضمن. يتم إعادة إنشاء الصفحات المستندة إلى النص باستخدام خطوط متصفح تدعم Unicode؛ لا يتم الاحتفاظ بالرسوم التوضيحية الأصلية والتخطيط المعقد، ولا يمكن تحديد النص المترجم في المخرجات.",
+                      "scanOnly":  "لم يتم العثور على نص قابل للتحديد. يبدو أن هذا هو PDF الممسوح ضوئيًا؛ OCR غير متوفر في هذه الأداة.",
+                      "partialScan":  "تعذرت ترجمة بعض الصفحات لأنه لم يتم العثور على نص يمكن تحديده (الصفحات {{pages}}). من المحتمل أن تكون هذه صفحات ممسوحة ضوئيًا؛ OCR غير متاح، لذلك يتم تضمين نص العنصر النائب بدلاً من ذلك.",
+                      "privacy":  "يبقى PDF في المتصفح. يتم إرسال النص المستخرج إلى Google Cloud Translation من خلال خادم الترجمة لهذا الموقع.",
+                      "processingError":  "لا يمكن ترجمة PDF. الرجاء تجربة ملف آخر.",
+                      "fileNotPdf":  "هذا الملف ليس PDF. اختر مستند PDF للمتابعة.",
+                      "fileEmpty":  "هذا الملف PDF فارغ. اختر مستندًا آخر.",
+                      "fileTooLarge":  "إن PDF أكبر من الحد الأقصى للملف وهو 100 ميجابايت.",
+                      "badPdf":  "PDF هذا غير صالح، أو تالف، أو لا يمكن فتحه.",
+                      "passwordPdf":  "هذا PDF محمي بكلمة مرور. فتحه قبل الترجمة.",
+                      "serverOffline":  "تعذر الوصول إلى خدمة الترجمة. تأكد من تشغيل خادم الترجمة.",
+                      "providerError":  "لم تتمكن خدمة الترجمة من ترجمة هذا المستند.",
+                      "incomplete":  "أرجعت خدمة الترجمة نتيجة غير كاملة.",
+                      "invalidResult":  "أرجعت خدمة الترجمة نتيجة غير صالحة.",
+                      "mismatch":  "الصفحات المترجمة لا تتطابق مع المصدر PDF.",
+                      "untranslatedPage":  "لا يمكن استخراج نص يمكن تحديده من هذه الصفحة الممسوحة ضوئيًا. OCR غير متوفر، لذلك لم تتم ترجمة هذه الصفحة."
+                  },
+    "advanced":  {
+                     "signatureMethod":  "طريقة إنشاء التوقيع",
+                     "draw":  "رسم",
+                     "type":  "اكتب",
+                     "upload":  "تحميل",
+                     "drawSignature":  "رسم التوقيع",
+                     "clearSignature":  "مسح التوقيع",
+                     "typeSignature":  "اكتب توقيعك",
+                     "yourName":  "اسمك",
+                     "signatureStyle":  "نمط التوقيع",
+                     "chooseSignatureImage":  "اختر صورة توقيع PNG أو JPEG (حتى 10 ميجابايت)",
+                     "signatureReady":  "التوقيع جاهز - اختر \"وضع التوقيع\" ثم انقر فوق PDF.",
+                     "selectOption":  "حدد خيارًا",
+                     "unsupportedField":  "{{name}} — لا يمكن ملء هذا النوع من الحقل في المتصفح.",
+                     "hide":  "إخفاء",
+                     "show":  "إظهار",
+                     "backHome":  "العودة إلى الصفحة الرئيسية",
+                     "pdfSelected":  "{{size}} · PDF محدد",
+                     "annotationTools":  "أدوات التعليقات التوضيحية",
+                     "comment":  "تعليق",
+                     "text":  "نص",
+                     "writeNote":  "كتابة ملاحظة",
+                     "placeText":  "اكتب نصًا لوضعه على الصفحة",
+                     "createSignature":  "قم بإنشاء توقيعك الإلكتروني",
+                     "placeSignature":  "ضع التوقيع",
+                     "moveResize":  "نقل / تغيير الحجم",
+                     "addSigningDate":  "إضافة تاريخ التوقيع بجوار التوقيع",
+                     "signingDate":  "تاريخ التوقيع",
+                     "signatureDisclaimer":  "التوقيعات الإلكترونية التي تم إنشاؤها هنا ليست توقيعات رقمية مستندة إلى شهادة أو تم التحقق منها قانونيًا.",
+                     "completeFields":  "أكمل حقول النموذج",
+                     "detectingFields":  "اكتشاف حقول النموذج...",
+                     "noFields":  "لم يتم اكتشاف أي حقول تفاعلية. اكتب النص أدناه وانقر على الصفحة لتحديد موضعه.",
+                     "textToAdd":  "نص لإضافته إلى الصفحة",
+                     "clickToPlace":  "اكتب نصًا، ثم انقر فوق صفحة PDF",
+                     "annotatePreview":  "أضف تعليقًا توضيحيًا على PDF",
+                     "placeSignaturePreview":  "ضع توقيعك",
+                     "pdfPreview":  "معاينة PDF",
+                     "active":  "نشط: {{tool}}",
+                     "clickToPlaceText":  "انقر فوق الصفحة لوضع النص",
+                     "processedDocument":  "المستند الذي تمت معالجته",
+                     "originalDocument":  "المستند الأصلي",
+                     "openingPassword":  "قم بتعيين كلمة مرور فتح",
+                     "passwordInstructions":  "استخدم 8 أحرف على الأقل بأحرف كبيرة وصغيرة ورقم. تتم معالجة كلمات المرور محليًا ولا يتم تسجيلها أبدًا.",
+                     "password":  "كلمة المرور",
+                     "confirmPassword":  "تأكيد كلمة المرور",
+                     "passwordMismatch":  "كلمات المرور غير متطابقة.",
+                     "passwordLength":  "8 أحرف على الأقل",
+                     "passwordUpper":  "حرف كبير",
+                     "passwordLower":  "حرف صغير",
+                     "passwordNumber":  "رقم",
+                     "restrictPermissions":  "تقييد أذونات المستندات",
+                     "allowPrinting":  "السماح بالطباعة",
+                     "allowCopying":  "السماح بنسخ النصوص والصور",
+                     "allowEditing":  "السماح بالتحرير",
+                     "permissionDisclaimer":  "يتم فرض قيود الأذونات بواسطة أجهزة قراءة PDF التي تحترم معيار PDF؛ فهي ليست بديلاً للتحكم في الوصول إلى ملف مشترك.",
+                     "existingPassword":  "أدخل كلمة المرور الحالية",
+                     "authorizedUnlock":  "يمكن معالجة المستندات المصرح لك بفتحها فقط. تتحقق هذه الأداة من كلمة المرور؛ ولا يتجاوز كلمات المرور غير المعروفة.",
+                     "pdfPassword":  "كلمة المرور PDF",
+                     "xfaNote":  "إذا كان PDF يستخدم حقول XFA غير مدعومة، فلن يتمكن هذا المتصفح من ملئها. قد تختلف بعض المظاهر الميدانية في أجهزة عرض PDF الأخرى.",
+                     "processingLocal":  "معالجة PDF محليًا",
+                     "resultPreview":  "معاينة المستند التي تمت معالجتها",
+                     "processing":  "معالجة…",
+                     "saveAnnotations":  "حفظ التعليقات التوضيحية",
+                     "saveFilled":  "حفظ معبأ PDF",
+                     "saveSigned":  "حفظ التوقيع PDF",
+                     "encrypt":  "تشفير PDF",
+                     "unlock":  "فتح PDF",
+                     "protectComplete":  "لقد تم تشفير PDF الخاص بك. احتفظ بكلمة المرور في مكان آمن؛ ولا يمكن استرداده من هذا الملف.",
+                     "unlockComplete":  "تم التحقق من كلمة المرور PDF وإزالتها.",
+                     "signComplete":  "تمت إضافة توقيعك الإلكتروني. هذا ليس توقيعًا رقميًا قائمًا على الشهادة.",
+                     "fillComplete":  "تغييرات النموذج الخاصة بك جاهزة للمعاينة والتنزيل.",
+                     "annotateComplete":  "تعليقاتك التوضيحية جاهزة للمعاينة والتنزيل.",
+                     "couldNotProcess":  "تعذر معالجة PDF هذا.",
+                     "drawSignatureMethod":  "رسم التوقيع",
+                     "removeSignature":  "إزالة التوقيع",
+                     "signatureDrawHint":  "اسحب على الصفحة للرسم.",
+                     "signatureSelectHint":  "حدد التوقيع واسحبه لتغيير موضعه.",
+                     "signatureMarkHint":  "اسحب عبر منطقة النص التي تريد وضع علامة عليها.",
+                     "signaturePlaceHint":  "انقر فوق الصفحة لوضع النص أو التعليق أو التوقيع. عرض",
+                     "enterCommentBeforePlacing":  "أدخل تعليقا قبل وضعه.",
+                     "enterTextBeforePlacing":  "أدخل النص قبل وضعه.",
+                     "createSignatureBeforePlacing":  "قم بإنشاء أو تحميل التوقيع قبل وضعه.",
+                     "rendering":  "PDF…",
+                     "loadingPreview":  "جارٍ تحميل معاينة PDF…",
+                     "undo":  "تراجع عن",
+                     "redo":  "إعادة",
+                     "previous":  "السابق",
+                     "next":  "التالي",
+                     "pageOf":  "صفحة {{page}} من {{total}}",
+                     "signatureUploadError":  "اختر صورة PNG أو JPEG أصغر من 10 ميجابايت.",
+                     "signatureReadError":  "تعذر قراءة صورة التوقيع.",
+                     "formInspectError":  "تعذر فحص نموذج PDF هذا.",
+                     "formInspectXfaError":  "تعذر فحص نموذج PDF هذا. XFA أو حقول النموذج غير المدعومة قد لا تكون قابلة للتحرير.",
+                     "drawText":  "إضافة نص",
+                     "textOnPage":  "نص لإضافته إلى الصفحة",
+                     "passwordProtect":  "حماية PDF",
+                     "toolSignature":  "إمضاء",
+                     "toolSelect":  "يختار",
+                     "toolHighlight":  "تسليط الضوء",
+                     "toolUnderline":  "تسطير",
+                     "toolStrikethrough":  "يتوسطه خط",
+                     "toolTextBox":  "مربع النص",
+                     "toolComment":  "تعليق",
+                     "toolPencil":  "قلم رصاص",
+                     "toolRectangle":  "المستطيل",
+                     "toolCircle":  "دائرة",
+                     "toolArrow":  "سهم",
+                     "annotateDescription":  "قم بتمييز الصفحات وإضافة الملاحظات والرسم مباشرة على PDF الأصلي.",
+                     "fillDescription":  "أكمل حقول PDF التفاعلية أو ضع النص في نموذج غير تفاعلي.",
+                     "signDescription":  "أضف توقيعًا إلكترونيًا مرسومًا أو مكتوبًا أو محمّلاً إلى PDF.",
+                     "protectDescription":  "قم بتشفير PDF بكلمة مرور فتح وقيود الأذونات الاختيارية.",
+                     "unlockDescription":  "قم بإزالة حماية كلمة المرور عندما تعرف كلمة مرور المستند."
+                 },
+    "editor":  {
+                   "pageEditor":  "محرر الصفحات PDF",
+                   "undo":  "تراجع عن",
+                   "redo":  "إعادة",
+                   "removeSignature":  "إزالة التوقيع",
+                   "selectHint":  "حدد التوقيع واسحبه لتغيير موضعه.",
+                   "markHint":  "اسحب عبر منطقة النص التي تريد وضع علامة عليها.",
+                   "drawHint":  "اسحب على الصفحة للرسم.",
+                   "placeHint":  "انقر فوق الصفحة لوضع النص أو التعليق أو التوقيع. عرض",
+                   "rendering":  "PDF…",
+                   "loadingPreview":  "جارٍ تحميل معاينة PDF…",
+                   "previous":  "السابق",
+                   "page":  "صفحة {{page}} من {{total}}",
+                   "next":  "التالي"
+               },
+    "about":  {
+                  "title":  "حول DocuFlow",
+                  "description":  "DocuFlow عبارة عن مجموعة مركزة من أدوات الإنتاجية PDF المستندة إلى المتصفح. إنه مصمم لجعل مهام المستندات اليومية بسيطة مع الاحتفاظ بمحتوى المستند على جهاز المستخدم.",
+                  "local":  "محلي بشكل افتراضي",
+                  "localDescription":  "يتم تشغيل التحويلات في ذاكرة المتصفح باستخدام مكتبات JavaScript المنشأة.",
+                  "noAccount":  "لا يوجد حساب",
+                  "noAccountDescription":  "لا يوجد تدفق للتسجيل أو حساب تخزين المستندات المطلوب.",
+                  "expandable":  "قابلة للتوسيع",
+                  "expandableDescription":  "يتم عزل كل أداة خلف بنية الخدمة والمكونات القابلة لإعادة الاستخدام."
+              },
+    "privacy":  {
+                    "title":  "سياسة الخصوصية",
+                    "description":  "تقوم معظم أدوات DocuFlow بمعالجة المستندات محليًا في متصفحك. ترجمة PDF يستخرج النص في متصفحك ويرسل هذا النص إلى Google Cloud Translation من خلال خادم هذا الموقع لإجراء الترجمة المطلوبة. لا يتم إرسال PDF نفسه إلى موفر الترجمة.",
+                    "storageTitle":  "تخزين المستندات",
+                    "storage":  "تظل الملفات في ذاكرة المتصفح أثناء فتح الأداة. نحن لا نحتفظ بقاعدة بيانات للمستندات عن بعد أو خدمة تحميل المستندات. للترجمة، يتم إرسال النص المستخرج إلى Google Cloud Translation ويتم التعامل معه بموجب شروط الخدمة وسياسات البيانات المعمول بها في Google. التنزيلات",
+                    "downloadsTitle":  "التنزيلات",
+                    "downloads":  "يتم إنشاء الملفات التي تم إنشاؤها ككائنات ثنائية كبيرة الحجم في المتصفح المحلي ويمكن تنزيلها مباشرة على جهازك.",
+                    "thirdPartyTitle":  "خدمات الجهات الخارجية",
+                    "thirdParty":  "تستخدم أداة الترجمة PDF Google Cloud Translation. لا توجد خدمة OCR مستخدمة حاليًا."
+                },
+    "errors":  {
+                   "processing":  "لا يمكن إكمال العملية. يرجى المحاولة مرة أخرى.",
+                   "pleaseSelectPdf":  "الرجاء تحديد ملف PDF.",
+                   "pdfTooLarge":  "هذا PDF أكبر من الحد الأقصى البالغ 100 ميجابايت.",
+                   "choosePdf":  "برجاء اختيار ملف PDF.",
+                   "passwordProtectedUnlock":  "هذا PDF محمي بكلمة مرور. استخدم إلغاء القفل PDF أولاً.",
+                   "pdfInvalid":  "PDF هذا غير صالح، أو تالف، أو لا يمكن فتحه.",
+                   "formInspect":  "تعذر فحص نموذج PDF هذا. XFA أو حقول النموذج غير المدعومة قد لا تكون قابلة للتحرير.",
+                   "alreadyProtected":  "هذا PDF محمي بكلمة مرور بالفعل. قم بإلغاء قفله قبل تطبيق كلمة مرور جديدة.",
+                   "pdfInvalidCorrupted":  "PDF هذا غير صالح أو تالف.",
+                   "validPdf":  "هذا الملف ليس PDF صالحًا.",
+                   "notPasswordProtected":  "هذا PDF ليس محميًا بكلمة مرور.",
+                   "unsupportedEncryptionUnlock":  "يستخدم PDF هذا تشفيرًا غير مدعوم. لا يمكن فتحه في هذا المتصفح.",
+                   "incorrectPassword":  "كلمة المرور غير صحيحة.",
+                   "damagedEncryption":  "يستخدم PDF تنسيق تشفير غير مدعوم أو أنه تالف.",
+                   "couldNotUnlock":  "تعذر على كلمة المرور إلغاء قفل PDF.",
+                   "noPdfPages":  "لا يحتوي هذا PDF على أية صفحات.",
+                   "preservePages":  "تعذر الحفاظ على كافة الصفحات أثناء إزالة كلمة المرور PDF هذه.",
+                   "previewRender":  "تعذر عرض معاينة صفحة PDF.",
+                   "unlockRetry":  "هذا PDF محمي بكلمة مرور. يرجى فتحه والمحاولة مرة أخرى.",
+                   "exportPage":  "اختر صفحة واحدة على الأقل للتصدير.",
+                   "enterRanges":  "أدخل واحدًا أو أكثر من أرقام الصفحات أو النطاقات.",
+                   "invalidRange":  "{{range}} ليس رقم صفحة أو نطاقًا صالحًا.",
+                   "pageRangeBounds":  "يجب أن تتراوح نطاقات الصفحات بين 1 و{{count}}.",
+                   "enterRangeGroup":  "أدخل نطاق صفحات واحدًا على الأقل، مثل 1-3؛ 4-6.",
+                   "waitForOperation":  "انتظر حتى تنتهي عملية PDF الحالية قبل اختيار ملف آخر.",
+                   "atLeastOnePage":  "أدخل حجم مجموعة صفحات لا يقل عن 1. لم يتم تكوين ترجمة",
+                   "selectPagesExtract":  "حدد الصفحات أو أدخل نطاق الصفحات لاستخراجه.",
+                   "couldNotOpen":  "تعذر فتح PDF هذا. صفحات",
+                   "exportRemaining":  "يجب أن تبقى صفحة واحدة على الأقل في PDF الذي تم تصديره.",
+                   "zipReady":  "أرشيف ZIP الخاص بك جاهز للتنزيل.",
+                   "pdfReady":  "PDF الخاص بك جاهز للتنزيل.",
+                   "translationNotConfigured":  ". يجب على مسؤول الموقع تعيين GOOGLE_TRANSLATE_API_KEY على خادم الترجمة.",
+                   "translationTooManyRequests":  "عدد كبير جدًا من طلبات الترجمة. يرجى الانتظار لمدة دقيقة وحاول مرة أخرى.",
+                   "translationFailed":  "لم تتمكن خدمة الترجمة من ترجمة هذا المستند.",
+                   "translationServerOffline":  "تعذر الوصول إلى خدمة الترجمة. تأكد من تشغيل خادم الترجمة."
+               }
+}

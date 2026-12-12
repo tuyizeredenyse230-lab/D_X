@@ -1,0 +1,746 @@
+{
+  "nav": {
+    "home": "Pagina iniziale",
+    "allTools": "Tutti gli strumenti PDF",
+    "pdfConverter": "Convertitore PDF",
+    "about": "Chi siamo",
+    "privacy": "Privacy",
+    "moreTools": "Altri strumenti PDF",
+    "searchTools": "Cerca Strumenti PDF",
+    "toggleMenu": "Attiva/disattiva menu",
+    "annotate": "Annota PDF",
+    "fillForm": "Compila PDF Forma",
+    "sign": "Firma PDF",
+    "protect": "Proteggi PDF",
+    "unlock": "Sblocca PDF",
+    "language": "Seleziona lingua",
+    "primary": "Navigazione primaria",
+    "ai": "IA",
+    "pdfSoftware": "PDF",
+    "pdfOnlineTools": "Strumenti online PDF",
+    "utilities": "Utilità",
+    "resources": "Risorse"
+  },
+  "megaMenu": {
+      "aiIntro": "Strumenti intelligenti per aiutarti a lavorare con documenti PDF.",
+      "softwareTitle": "Programmi",
+      "featuresTitle": "Caratteristiche",
+      "categories": {
+          "convert": "Converti PDF",
+          "organize": "Organizza PDF",
+          "edit": "Modifica PDF",
+          "compress": "Comprimi e ottimizza",
+          "security": "PDF Sicurezza",
+          "forms": "Moduli PDF",
+          "translate": "Traduci PDF"
+      },
+      "platforms": {
+          "windows": {
+              "title": "DocuFlow per Windows",
+              "description": "Potenti strumenti PDF per Windows per modificare, convertire e gestire documenti."
+          },
+          "macos": {
+              "title": "DocuFlow per macOS",
+              "description": "Flussi di lavoro PDF professionali per utenti Mac."
+          },
+          "ios": {
+              "title": "DocuFlow per iOS",
+              "description": "Gestisci e modifica documenti PDF su iPhone e iPad."
+          },
+          "android": {
+              "title": "DocuFlow per Android",
+              "description": "Accedi agli strumenti di modifica e conversione PDF su Android."
+          }
+      },
+      "ai": {
+          "chatPdf": {
+              "title": "Chatta con un PDF",
+              "description": "Chatta con i tuoi documenti PDF utilizzando l'intelligenza artificiale. Fai domande e ottieni risposte immediate."
+          },
+          "pdfEditor": {
+              "title": "AI Editor PDF",
+              "description": "Modifica e migliora i documenti PDF utilizzando strumenti di modifica basati sull'intelligenza artificiale."
+          },
+          "pdfCopilot": {
+              "title": "PDF Copilota",
+              "description": "Lo assistente PDF intelligente per interagire con i documenti."
+          },
+          "pdfSummarizer": {
+              "title": "AI Riepilogo PDF",
+              "description": "Riassumere lunghi documenti PDF in informazioni chiare e concise."
+          },
+          "pdfTranslator": {
+              "title": "Traduttore PDF AI",
+              "description": "Traduci documenti PDF in più lingue."
+          }
+      },
+      "features": {
+          "editPdf": "Modifica PDF",
+          "convertPdf": "Converti PDF",
+          "organizePdf": "Organizza PDF",
+          "ocrPdf": "Riconoscimento del testo nei PDF",
+          "readPdf": "Leggi PDF"
+      },
+      "online": {
+          "pdfToJpg": "PDF a JPG",
+          "pdfToExcel": "PDF a Excel",
+          "excelToPdf": "Excel in PDF",
+          "pdfToPowerpoint": "PDF in PowerPoint",
+          "powerpointToPdf": "Da PowerPoint a PDF",
+          "pdfToPng": "PDF a PNG",
+          "pngToPdf": "PNG a PDF",
+          "pdfToText": "PDF in testo",
+          "textToPdf": "Ttesto in PDF",
+          "pdfToHtml": "PDF a HTML",
+          "htmlToPdf": "HTML a PDF",
+          "organizePages": "Organizza pagine PDF",
+          "addText": "Aggiungi testo a PDF",
+          "addImages": "Aggiungi immagini al PDF",
+          "highlightPdf": "Evidenzia PDF",
+          "watermarkPdf": "Aggiungi filigrana",
+          "cropPdf": "Ritaglia PDF",
+          "pageNumbers": "Aggiungi numeri di pagina",
+          "drawPdf": "Disegna su PDF",
+          "repairPdf": "Riparazione PDF",
+          "flattenPdf": "Appiattisci PDF",
+          "optimizePdf": "Ottimizza PDF",
+          "redactPdf": "Redigi PDF",
+          "encryptPdf": "Crittografa PDF",
+          "removePdfPassword": "Rimuovi password PDF",
+          "createForms": "Crea moduli PDF",
+          "editForms": "Modifica moduli PDF",
+          "signForms": "Firma moduli PDF",
+          "translateEnglish": "Traduci PDF in inglese",
+          "translateFrench": "Traduci PDF in francese",
+          "translateKinyarwanda": "Traduci PDF in Kinyarwanda",
+          "translateSwahili": "Traduci PDF in swahili"
+      },
+      "utilities": {
+          "comparePdf": {
+              "title": "Confronta PDF",
+              "description": "Confronta due documenti PDF e identifica le differenze."
+          },
+          "countPages": {
+              "title": "Conteggio pagine PDF",
+              "description": "Conta rapidamente le pagine in un documento PDF."
+          },
+          "extractImages": {
+              "title": "Estrai immagini da PDF",
+              "description": "Estrai immagini e immagini da documenti PDF."
+          },
+          "extractText": {
+              "title": "Estrai testo da PDF",
+              "description": "Estrai testo leggibile dai file PDF."
+          },
+          "metadata": {
+              "title": "Visualizzatore metadati PDF",
+              "description": "Visualizza proprietà e metadati del documento PDF."
+          },
+          "pageNumbering": {
+              "title": "Numerazione pagine PDF",
+              "description": "Aggiungi numeri di pagina ai documenti PDF."
+          },
+          "fileInfo": {
+              "title": "Informazioni sul file PDF",
+              "description": "Visualizza dimensioni, numero di pagine e proprietà del file PDF."
+          },
+          "pdfToZip": {
+              "title": "PDF a ZIP",
+              "description": "Package file relativi a PDF in archivi ZIP."
+          },
+          "zipToPdf": {
+              "title": "ZIP in PDF",
+              "description": "Estrai file PDF dagli archivi ZIP."
+          }
+      },
+      "resources": {
+          "about": {
+              "title": "Informazioni su DocuFlow",
+              "description": "Ulteriori informazioni su DocuFlow e sulla nostra missione."
+          },
+          "howToUse": {
+              "title": "Come utilizzare DocuFlow",
+              "description": "Luari come utilizzare i nostri strumenti PDF passo dopo passo."
+          },
+          "tutorials": {
+              "title": "Tutorial PDF",
+              "description": "Esplora tutorial e guide per lavorare con i PDF."
+          },
+          "help": {
+              "title": "Centro assistenza",
+              "description": "Trova assistenza e risposte su DocuFlow."
+          },
+          "faq": {
+              "title": "Domande frequenti",
+              "description": "Trova le risposte alle domande più comuni."
+          },
+          "contact": {
+              "title": "Contattaci",
+              "description": "Entra in contatto con il team DocuFlow."
+          },
+          "privacy": {
+              "title": "Informativa sulla privacy",
+              "description": "Lupri come DocuFlow gestisce la privacy degli utenti."
+          },
+          "terms": {
+              "title": "Termini di servizio",
+              "description": "Leggi i termini e le condizioni di utilizzo di DocuFlow."
+          },
+          "blog": {
+              "title": "Blog",
+              "description": "Leggi notizie, aggiornamenti e suggerimenti sulla produttività in formato PDF."
+          }
+      },
+      "comingSoonLabel": "PROSSIMAMENTE",
+      "comingSoonDescription": "Questo strumento è pianificato ma non è ancora disponibile. Aggiorneremo questa pagina quando sarà pronta.",
+      "notFoundLabel": "PAGINA NON TROVATA",
+      "notFoundTitle": "Impossibile trovare questa pagina.",
+      "notFoundDescription": "La pagina potrebbe essere stata spostata o l'indirizzo potrebbe essere errato."
+  },
+  "meta": {
+    "title": "DocuFlow - strumenti PDF",
+    "description": "Converti, comprimi, traduci e gestisci documenti PDF con DocuFlow."
+  },
+  "home": {
+    "eyebrow": "Area di lavoro moderna per i documenti",
+    "titleStart": "Tutti i tuoi strumenti PDF",
+    "titleEnd": "in un unico posto",
+    "description": "Converti, comprimi, traduci e gestisci rapidamente i tuoi documenti PDF con un set mirato di strumenti basati su browser.",
+    "searchPlaceholder": "Cerca strumenti PDF...",
+    "findTool": "Trova uno strumento",
+    "localPrivacy": "La maggior parte degli strumenti PDF elaborano i file localmente sul tuo dispositivo",
+    "secure": "Sicuro",
+    "fast": "Conversione veloce",
+    "popular": "STRUMENTI POPOLARI",
+    "toolSectionTitle": "Tutto ciò di cui hai bisogno, in un unico posto",
+    "toolSectionDescription": "Strumenti veloci e semplici creati per il lavoro quotidiano sui documenti.",
+    "whyChoose": "PERCHÉ SCEGLIERE NOI",
+    "benefitsTitle": "Costruito per un'esperienza documentale più semplice",
+    "howItWorks": "COME FUNZIONA",
+    "stepsTitle": "Tre passaggi. Un risultato pulito.",
+    "benefits": {
+      "free": [
+        "Strumenti PDF gratuiti",
+        "Utilizza gli strumenti essenziali per i documenti senza alcun costo."
+      ],
+      "account": [
+        "Nessun account richiesto",
+        "Inizia a lavorare immediatamente senza registrarti."
+      ],
+      "local": [
+        "Elaborazione locale",
+        "I tuoi documenti rimangono nel tuo browser."
+      ],
+      "simple": [
+        "Interfaccia semplice",
+        "Controlli chiari e un flusso di lavoro semplice e mirato."
+      ],
+      "fast": [
+        "Flusso di lavoro veloce",
+        "Elabora i file in pochi secondi senza attese del server."
+      ],
+      "private": [
+        "Orientato alla privacy",
+        "La maggior parte degli strumenti viene eseguita localmente; la traduzione invia il testo estratto al suo fornitore."
+      ]
+    },
+    "steps": [
+      [
+        "Seleziona il tuo documento",
+        "Carica un file PDF, JPG o DOCX dal tuo dispositivo."
+      ],
+      [
+        "Elabora nel tuo browser",
+        "Scegli le impostazioni e lascia che gli strumenti locali facciano il lavoro."
+      ],
+      [
+        "Scarica il tuo risultato",
+        "Salva il file finito direttamente sul tuo dispositivo."
+      ]
+    ]
+  },
+  "tools": {
+    "pdfToWord": [
+      "Da PDF a Word",
+      "Converte il testo PDF in un documento Word modificabile."
+    ],
+    "translatePdf": [
+      "Traduci PDF",
+      "Traduci il testo PDF in un'altra lingua e scarica un nuovo PDF."
+    ],
+    "jpgToPdf": [
+      "Da JPG a PDF",
+      "Trasforma le immagini JPG in un unico file PDF organizzato."
+    ],
+    "compressPdf": [
+      "Comprimi PDF",
+      "Riduci le dimensioni PDF preservando la qualità utile."
+    ],
+    "mergePdf": [
+      "Unisci PDF",
+      "Combina più PDF nell'ordine preferito."
+    ],
+    "wordToPdf": [
+      "Da Word a PDF",
+      "Crea un PDF dal tuo documento DOCX localmente."
+    ],
+    "splitPdf": [
+      "Dividi PDF",
+      "Dividere un documento in intervalli di pagine o singoli file."
+    ],
+    "rotatePdf": [
+      "Ruota PDF Pagine",
+      "Ruota le pagine selezionate e mantiene la loro qualità originale."
+    ],
+    "deletePdf": [
+      "Elimina pagine PDF",
+      "Rimuovere le pagine indesiderate da un documento PDF."
+    ],
+    "extractPdf": [
+      "Estrai pagine PDF",
+      "Salva le pagine o gli intervalli selezionati in un nuovo PDF."
+    ],
+    "reorderPdf": [
+      "Riordina le pagine PDF",
+      "Disponi le pagine PDF in una nuova sequenza."
+    ],
+    "annotatePdf": [
+      "Annota PDF",
+      "Evidenzia, disegna e aggiungi note sulle pagine PDF."
+    ],
+    "fillPdf": [
+      "Compila PDF Forma",
+      "Completa i campi interattivi o aggiungi testo a PDF."
+    ],
+    "signPdf": [
+      "Firma PDF",
+      "Aggiungere una firma elettronica disegnata, digitata o caricata."
+    ],
+    "protectPdf": [
+      "Proteggi PDF",
+      "Crittografa il tuo PDF con una password e autorizzazioni."
+    ],
+    "unlockPdf": [
+      "Sblocca PDF",
+      "Rimuovere la protezione utilizzando la password corretta."
+    ]
+  },
+  "footer": {
+    "description": "Strumenti per documenti semplici e privati ​​che vengono eseguiti direttamente nel tuo browser.",
+    "tools": "Strumenti PDF",
+    "company": "Azienda",
+    "about": "Chi siamo",
+    "privacy": "Informativa sulla privacy",
+    "terms": "Termini di utilizzo",
+    "copyright": "© {{year}} DocuFlow. Tutti i diritti riservati."
+  },
+  "common": {
+    "home": "Pagina iniziale",
+    "openTool": "Apri strumento",
+    "dropFiles": "Trascina i tuoi file qui",
+    "clickBrowse": "o fai clic per sfogliare",
+    "browseFiles": "Sfoglia i file",
+    "filesStayLocal": "I tuoi file rimangono sul tuo dispositivo",
+    "dropPdf": "Trascina il tuo PDF qui",
+    "dropAnotherPdf": "Trascina un altro PDF qui",
+    "choosePdfDevice": "o scegli un PDF dal tuo dispositivo (fino a 100 MB)",
+    "chooseFilesDevice": "oppure seleziona un file dal tuo dispositivo",
+    "choosePdf": "Scegli PDF File",
+    "reset": "Ripristina",
+    "resetAll": "Ripristina tutto",
+    "backHome": "Torna alla home",
+    "download": "Scarica file",
+    "processing": "Elaborazione...",
+    "loading": "Caricamento...",
+    "page": "Pagina {{number}}",
+    "pages": "{{count}} pagine",
+    "originalSize": "Formato originale",
+    "compressedSize": "Dimensione compressa",
+    "color": "Colore",
+    "textSize": "Dimensione testo",
+    "textColor": "Colore testo",
+    "selectAll": "Seleziona tutto",
+    "clearSelection": "Cancella selezione",
+    "cancel": "Annulla",
+    "confirmDelete": "Conferma eliminazione",
+    "pageRangePlaceholder": "1-3, 5, 8-10",
+    "moveUp": "Sposta su",
+    "moveDown": "Sposta giù",
+    "pdfPreview": "Anteprima del PDF",
+    "usLetter": "Letter",
+    "original": "Originale",
+    "privateTitle": "Privato per progettazione",
+    "privateDescription": "L'elaborazione avviene localmente nel tuo browser. Nessun documento è caricato.",
+    "removeFile": "Rimuovi {{filename}}",
+    "uploadRejected": "Uno o più file sono stati rifiutati. Ogni file deve essere valido e inferiore a 100 MB.",
+    "homeBreadcrumb": "Pagina iniziale"
+  },
+  "toolShell": {
+    "breadcrumbHome": "Pagina iniziale"
+  },
+  "toolPages": {
+    "pdfToWord": [
+      "Estrai il testo PDF in un documento DOCX modificabile.",
+      "Estrazione testo",
+      "Conversione completata. Gli PDF scansionati potrebbero non contenere testo estraibile.",
+      "Impossibile convertire questo PDF.",
+      "Conversione...",
+      "Converti in Word",
+      "Limitazione nota:",
+      "OCR non è incluso. È possibile che layout, tabelle, immagini e caratteri complessi non vengano conservati esattamente."
+    ],
+    "jpgToPdf": [
+      "Combina le immagini JPG in un unico PDF, nell'ordine che preferisci.",
+      "Immagine {{number}}",
+      "Sposta su",
+      "Sposta giù",
+      "Rimuovi",
+      "Formato pagina",
+      "Orientamento",
+      "Adatta immagine",
+      "Ritratto",
+      "Paesaggio",
+      "Contiene",
+      "Copertina",
+      "Edificio PDF",
+      "Il tuo PDF è pronto.",
+      "Impossibile creare PDF.",
+      "Creazione...",
+      "Converti in PDF",
+      "Ripristina tutto",
+      "Letter",
+      "Originale"
+    ],
+    "compressPdf": [
+      "Riduci le dimensioni del file con l'ottimizzazione locale del browser.",
+      "Livello di compressione",
+      "Basso",
+      "Pulizia rapida con modifiche visive minime",
+      "Medio",
+      "Dimensioni e qualità bilanciate",
+      "Alto",
+      "Risultato più piccolo, qualità dell'immagine inferiore",
+      "Compressione PDF",
+      "Compressione in corso...",
+      "Comprimi PDF",
+      "Impossibile comprimere questo PDF.",
+      "Ridotto di {{size}} ({{percent}}%).",
+      "Compressione completata, ma il risultato è {{size}} più grande dell'originale. L'originale potrebbe essere già ottimizzato."
+    ],
+    "mergePdf": [
+      "Combina più PDF preservando l'ordine delle pagine all'interno di ciascun file.",
+      "Unione di PDF",
+      "Unione...",
+      "Unisci PDF",
+      "Unione riuscita (pagine {{count}}).",
+      "Impossibile unire questi file PDF.",
+      "Ripristina",
+      "{{size}} · {{count}} pagine"
+    ],
+    "wordToPdf": [
+      "Converti i documenti DOCX in un PDF interamente nel tuo browser.",
+      "Documento selezionato e pronto per la conversione locale.",
+      "Dopo il caricamento verrà visualizzata un'anteprima del documento.",
+      "Documento di rendering",
+      "PDF creato. Alcune formattazioni DOCX non supportate potrebbero differire.",
+      "Il tuo PDF è pronto.",
+      "Impossibile convertire questo file DOCX.",
+      "Conversione...",
+      "Converti in PDF",
+      "Nota sulla formattazione:",
+      "Sono supportati paragrafi, intestazioni, tabelle e immagini laddove Mammoth può interpretarli. Il layout avanzato potrebbe differire."
+    ],
+    "split": [
+      "Dividere un PDF in intervalli di pagine, gruppi uguali o singole pagine."
+    ],
+    "rotate": [
+      "Ruota le pagine selezionate e salva il nuovo orientamento in modo permanente."
+    ],
+    "delete": [
+      "Seleziona e rimuovi le pagine dal tuo PDF mantenendo intatto il resto."
+    ],
+    "extract": [
+      "Salva le pagine selezionate o gli intervalli di pagine personalizzate come nuovo PDF."
+    ],
+    "reorder": [
+      "Disponi le pagine PDF in una nuova sequenza."
+    ],
+    "filePageCount": "{{size}} · {{count}} pagine",
+    "loadingPdfPages": "Caricamento pagine PDF",
+    "splitPdf": "Dividi PDF",
+    "applyRotation": "Applica rotazione",
+    "exportPdf": "Esporta PDF",
+    "extractPages": "Estrai pagine",
+    "exportReorderedPdf": "Esporta riordinato PDF",
+    "processing": "Elaborazione...",
+    "reset": "Ripristina",
+    "deleteKeepPage": "Selezionare almeno una pagina da conservare prima dell'esportazione.",
+    "markedForDeletion": "Verrà rimosso",
+    "pageRanges": "Intervalli di pagine",
+    "everyPage": "Ogni pagina",
+    "equalGroups": "Gruppi di pagine uguali",
+    "splitMethod": "Metodo di divisione",
+    "rangeHelp": "Intervalli (utilizzare punto e virgola o nuove righe tra i documenti)",
+    "pagesPerDocument": "Pagine per documento",
+    "preview": "Anteprima: documento/i {{count}}",
+    "part": "Parte {{number}}: {{pages}}",
+    "selectedPageCount": "{{count}} pagine selezionate",
+    "selectedCountRemaining": "{{selected}} selezionato · {{remaining}} pagine rimanenti",
+    "rotateLeft": "Ruota a sinistra",
+    "rotateRight": "Ruota a destra",
+    "clockwise": "{{degrees}}° in senso orario",
+    "deleteSelected": "Elimina selezionato",
+    "confirmDeleteMessage": "Elimina {{count}} pagina/e selezionata/e? Questa operazione non può essere annullata.",
+    "customPageRanges": "Intervalli di pagine personalizzati",
+    "extractSeparately": "Estrai ciascuna pagina selezionata separatamente",
+    "zipIndividual": "Scarica i singoli PDF insieme come file ZIP.",
+    "reorderHint": "Trascina e rilascia le pagine o utilizza le frecce su/giù per impostare la nuova sequenza.",
+    "newSequence": "Nuova sequenza:",
+    "dropPdfBrowse": "o fai clic per sfogliare",
+    "noPagesRemain": "Almeno una pagina deve rimanere nello PDF esportato.",
+    "selectPagesToExtract": "Seleziona le pagine o inserisci un intervallo di pagine da estrarre.",
+    "readyZip": "Il tuo archivio ZIP è pronto per il download.",
+    "readyPdf": "Il tuo PDF è pronto per il download.",
+    "selectedOrientation": "Orientamento della pagina selezionata aggiornato. Esporta per applicare la rotazione.",
+    "markedDeleted": "{{count}} pagine contrassegnate per l'eliminazione. Esporta per salvare la modifica.",
+    "waitForProcessing": "Attendere il completamento dell'operazione PDF corrente prima di scegliere un altro file.",
+    "fileTooLarge": "Questo file supera il limite di 100 MB.",
+    "invalidPdf": "Scegli un file PDF valido.",
+    "couldNotOpen": "Impossibile aprire questo PDF.",
+    "enterRangeGroup": "Inserisci almeno un intervallo di pagine, ad esempio 1-3; 4-6.",
+    "pagePreviewLabel": "PDF pagine",
+    "confirmDeleteTitle": "Conferma eliminazione pagina",
+    "rotationControls": "Controlli di rotazione",
+    "applyingRotations": "Applicazione rotazioni",
+    "creatingFiles": "Creazione file PDF",
+    "documentsIncluded": "{{count}} documenti inclusi."
+  },
+  "translate": {
+    "title": "Traduci PDF",
+    "description": "Traduce il testo selezionabile in un PDF e crea un nuovo documento tradotto.",
+    "dropPdf": "Lascia un PDF qui",
+    "chooseDevice": "oppure seleziona un file dal tuo dispositivo",
+    "choosePdf": "Scegli PDF File",
+    "infoTitle": "Traduci il tuo documento",
+    "infoDescription": "Il testo viene estratto nel tuo browser e inviato al servizio di traduzione. Il tuo PDF originale non viene mai caricato.",
+    "from": "Traduci da",
+    "to": "Traduci in",
+    "autoDetect": "Rilevamento automatico",
+    "swap": "Scambia lingue",
+    "chooseSourceToSwap": "Scegli una lingua di origine per scambiare",
+    "differentLanguages": "Scegli due lingue diverse per tradurre questo PDF.",
+    "checkExtract": "Controllo PDF ed estrazione del testo selezionabile",
+    "translating": "Traduzione del testo estratto",
+    "creating": "Creazione della traduzione PDF",
+    "progress": "Avanzamento generale",
+    "complete": "Traduzione completata. Rivedi l'anteprima prima del download.",
+    "detected": "Lingua di origine rilevata: {{language}}.",
+    "previewLabel": "Anteprima PDF tradotta",
+    "previewHeading": "Anteprima del documento tradotto",
+    "previewNote": "PDF viene ricostruito dal testo tradotto. Le dimensioni e l'ordine delle pagine vengono mantenuti; la formattazione complessa potrebbe differire.",
+    "download": "Scarica tradotto PDF",
+    "another": "Traduci un altro PDF",
+    "limitationsTitle": "Prima di iniziare:",
+    "limitations": "Le pagine scansionate richiedono OCR, che non è incluso. Le pagine basate su testo vengono ricreate con caratteri browser compatibili con Unicode; le illustrazioni originali e il layout complesso non vengono conservati e il testo tradotto nell'output non è selezionabile.",
+    "scanOnly": "Non è stato trovato alcun testo selezionabile. Sembra essere uno PDF scansionato; OCR non è disponibile in questo strumento.",
+    "partialScan": "Impossibile tradurre alcune pagine perché non è stato trovato il testo selezionabile (pagine {{pages}}). Si tratta probabilmente di pagine digitalizzate; OCR non è disponibile, quindi viene incluso il testo segnaposto.",
+    "privacy": "Il tuo PDF rimane nel browser. Il testo estratto viene inviato a Google Cloud Translation tramite il server di traduzione di questo sito.",
+    "processingError": "Impossibile tradurre PDF. Prova con un altro file.",
+    "fileNotPdf": "Quel file non è un PDF. Scegli un documento PDF per continuare.",
+    "fileEmpty": "Questo file PDF è vuoto. Scegli un altro documento.",
+    "fileTooLarge": "Questo PDF supera il limite di file di 100 MB.",
+    "badPdf": "Questo PDF non è valido, danneggiato o non può essere aperto.",
+    "passwordPdf": "Questo PDF è protetto da password. Sbloccalo prima di tradurre.",
+    "serverOffline": "Impossibile raggiungere il servizio di traduzione. Controlla che il server di traduzione sia in esecuzione.",
+    "providerError": "Il servizio di traduzione non è riuscito a tradurre questo documento.",
+    "incomplete": "Il servizio di traduzione ha restituito un risultato incompleto.",
+    "invalidResult": "Il servizio di traduzione ha restituito un risultato non valido.",
+    "mismatch": "Le pagine tradotte non corrispondono alla fonte PDF.",
+    "untranslatedPage": "Nessun testo selezionabile può essere estratto da questa pagina digitalizzata. OCR non è disponibile, quindi questa pagina non è stata tradotta."
+  },
+  "advanced": {
+    "signatureMethod": "Metodo di creazione della firma",
+    "draw": "Disegna",
+    "type": "Digita",
+    "upload": "Carica",
+    "drawSignature": "Disegna firma",
+    "clearSignature": "Cancella firma",
+    "typeSignature": "Digita la tua firma",
+    "yourName": "Il tuo nome",
+    "signatureStyle": "Stile firma",
+    "chooseSignatureImage": "Scegli uno PNG o Immagine della firma JPEG (fino a 10 MB)",
+    "signatureReady": "Firma pronta: scegli \"Inserisci firma\", quindi fai clic su PDF.",
+    "selectOption": "Seleziona un'opzione",
+    "unsupportedField": "{{name}}: questo tipo di campo non può essere compilato nel browser.",
+    "hide": "Nascondi",
+    "show": "Mostra",
+    "backHome": "Torna alla home",
+    "pdfSelected": "{{size}} · PDF selezionato",
+    "annotationTools": "Strumenti di annotazione",
+    "comment": "Commento",
+    "text": "Testo",
+    "writeNote": "Scrivi una nota",
+    "placeText": "Digita il testo da inserire nella pagina",
+    "createSignature": "Crea il tuo elettronico firma",
+    "placeSignature": "Posiziona firma",
+    "moveResize": "Sposta/ridimensiona",
+    "addSigningDate": "Aggiungi la data della firma accanto alla firma",
+    "signingDate": "Data della firma",
+    "signatureDisclaimer": "Le firme elettroniche create qui non sono firme digitali basate su certificati o verificate legalmente.",
+    "completeFields": "Compila i campi modulo",
+    "detectingFields": "Rilevamento campi modulo…",
+    "noFields": "Nessun campo interattivo rilevato. Digita il testo qui sotto e fai clic sulla pagina per posizionarla.",
+    "textToAdd": "Testo da aggiungere alla pagina",
+    "clickToPlace": "Digita il testo, quindi fai clic sulla pagina PDF",
+    "annotatePreview": "Annota il tuo PDF",
+    "placeSignaturePreview": "Inserisci la tua firma",
+    "pdfPreview": "PDF anteprima",
+    "active": "Attivo: {{tool}}",
+    "clickToPlaceText": "Fai clic sulla pagina per inserire il testo",
+    "processedDocument": "Documento elaborato",
+    "originalDocument": "Documento originale",
+    "openingPassword": "Imposta una password di apertura",
+    "passwordInstructions": "Utilizza almeno 8 caratteri con lettere maiuscole e minuscole e un numero. Le password vengono elaborate localmente e non vengono mai registrate.",
+    "password": "Password",
+    "confirmPassword": "Conferma password",
+    "passwordMismatch": "Le password non corrispondono.",
+    "passwordLength": "Almeno 8 caratteri",
+    "passwordUpper": "Una lettera maiuscola",
+    "passwordLower": "Una lettera minuscola",
+    "passwordNumber": "Un numero",
+    "restrictPermissions": "Limita le autorizzazioni del documento",
+    "allowPrinting": "Consenti la stampa",
+    "allowCopying": "Consenti la copia di testo e immagini",
+    "allowEditing": "Consenti la modifica",
+    "permissionDisclaimer": "Vengono applicate le restrizioni sulle autorizzazioni dai lettori PDF che rispettano lo standard PDF; non sostituiscono il controllo dell'accesso a un file condiviso.",
+    "existingPassword": "Inserisci la password esistente",
+    "authorizedUnlock": "Possono essere elaborati solo i documenti che sei autorizzato a sbloccare. Questo strumento verifica la password; non ignora le password sconosciute.",
+    "pdfPassword": "Password PDF",
+    "xfaNote": "Se PDF utilizza campi XFA non supportati, questo browser non potrà compilarli. Alcuni aspetti del campo potrebbero differire in altri visualizzatori PDF.",
+    "processingLocal": "Elaborazione PDF localmente",
+    "resultPreview": "Anteprima documento elaborato",
+    "processing": "Elaborazione…",
+    "saveAnnotations": "Salva annotazioni",
+    "saveFilled": "Salva compilato PDF",
+    "saveSigned": "Salva firmato PDF",
+    "encrypt": "Crittografa PDF",
+    "unlock": "Sblocca PDF",
+    "protectComplete": "Il tuo PDF è crittografato. Conservare la password in un luogo sicuro; non può essere recuperato da questo file.",
+    "unlockComplete": "La password PDF è stata verificata e rimossa.",
+    "signComplete": "La tua firma elettronica è stata aggiunta. Questa non è una firma digitale basata su certificato.",
+    "fillComplete": "Le modifiche al modulo sono pronte per essere visualizzate in anteprima e scaricate.",
+    "annotateComplete": "Le tue annotazioni sono pronte per essere visualizzate in anteprima e scaricate.",
+    "couldNotProcess": "Impossibile elaborare questo PDF.",
+    "drawSignatureMethod": "Disegna firma",
+    "removeSignature": "Rimuovi firma",
+    "signatureDrawHint": "Trascina sulla pagina per disegnare.",
+    "signatureSelectHint": "Selezionare e trascinare una firma per riposizionarla.",
+    "signatureMarkHint": "Trascinare sull'area di testo che si desidera contrassegnare.",
+    "signaturePlaceHint": "Fare clic sulla pagina per inserire testo, commento o firma.",
+    "enterCommentBeforePlacing": "Inserisci un commento prima di inserirlo.",
+    "enterTextBeforePlacing": "Immettere il testo prima di posizionarlo.",
+    "createSignatureBeforePlacing": "Crea o carica una firma prima di inserirla.",
+    "rendering": "Rendering del PDF…",
+    "loadingPreview": "Caricamento anteprima PDF…",
+    "undo": "Annulla",
+    "redo": "Ripeti",
+    "previous": "Precedente",
+    "next": "Successivo",
+    "pageOf": "Pagina {{page}} di {{total}}",
+    "signatureUploadError": "Scegli un Immagine PNG o JPEG inferiore a 10 MB.",
+    "signatureReadError": "Impossibile leggere l'immagine della firma.",
+    "formInspectError": "Impossibile controllare questo modulo PDF.",
+    "formInspectXfaError": "Impossibile controllare questo modulo PDF. XFA o campi modulo non supportati potrebbero non essere modificabili.",
+    "drawText": "Aggiungi testo",
+    "textOnPage": "Testo da aggiungere alla pagina",
+    "passwordProtect": "Proteggi PDF",
+    "toolSignature": "Firma",
+    "toolSelect": "Seleziona",
+    "toolHighlight": "Evidenzia",
+    "toolUnderline": "Sottolineato",
+    "toolStrikethrough": "Barrato",
+    "toolTextBox": "Casella di testo",
+    "toolComment": "Commento",
+    "toolPencil": "Matita",
+    "toolRectangle": "Rettangolo",
+    "toolCircle": "Cerchio",
+    "toolArrow": "Freccia",
+    "annotateDescription": "Contrassegna pagine, aggiungi note e disegna direttamente sul tuo PDF originale.",
+    "fillDescription": "Completa i campi interattivi PDF o inserisci il testo in un modulo non interattivo.",
+    "signDescription": "Aggiungi una firma elettronica disegnata, digitata o caricata al tuo PDF.",
+    "protectDescription": "Crittografa un PDF con una password di apertura e restrizioni di autorizzazione opzionali.",
+    "unlockDescription": "Rimuovi la protezione tramite password quando conosci la password del documento."
+  },
+  "editor": {
+    "pageEditor": "PDF editor di pagine",
+    "undo": "Annulla",
+    "redo": "Ripeti",
+    "removeSignature": "Rimuovi firma",
+    "selectHint": "Selezionare e trascinare una firma per riposizionarla.",
+    "markHint": "Trascinare sull'area di testo che si desidera contrassegnare.",
+    "drawHint": "Trascina sulla pagina per disegnare.",
+    "placeHint": "Fare clic sulla pagina per inserire testo, commento o firma.",
+    "rendering": "Rendering del PDF…",
+    "loadingPreview": "Caricamento anteprima PDF…",
+    "previous": "Precedente",
+    "page": "Pagina {{page}} di {{total}}",
+    "next": "Successivo"
+  },
+  "about": {
+    "title": "Informazioni su DocuFlow",
+    "description": "DocuFlow è un insieme mirato di strumenti di produttività PDF basati su browser. È progettato per semplificare le attività quotidiane dei documenti mantenendo il contenuto del documento sul dispositivo dell'utente.",
+    "local": "Locale per impostazione predefinita",
+    "localDescription": "Le conversioni vengono eseguite nella memoria del browser utilizzando le librerie JavaScript consolidate.",
+    "noAccount": "Nessun account",
+    "noAccountDescription": "Non esiste alcun flusso di registrazione o account di archiviazione documenti richiesto.",
+    "expandable": "Espandibile",
+    "expandableDescription": "Ogni strumento è isolato dietro un componente riutilizzabile e un'architettura di servizio."
+  },
+  "privacy": {
+    "title": "Informativa sulla privacy",
+    "description": "La maggior parte degli strumenti DocuFlow elaborano i documenti localmente nel browser. Translate PDF estrae il testo nel tuo browser e lo invia a Google Cloud Translation tramite il server di questo sito per eseguire la traduzione richiesta. Lo stesso PDF non viene inviato al fornitore di traduzione.",
+    "storageTitle": "Archiviazione documenti",
+    "storage": "I file rimangono nella memoria del browser mentre uno strumento è aperto. Non manteniamo un database di documenti remoti o un servizio di caricamento di documenti. Per la traduzione, il testo estratto viene inviato a Google Cloud Translation e gestito secondo i termini di servizio e le norme sui dati applicabili di Google.",
+    "downloadsTitle": "Download",
+    "downloads": "I file generati vengono creati come BLOB del browser locale e possono essere scaricati direttamente sul dispositivo.",
+    "thirdPartyTitle": "Servizi di terze parti",
+    "thirdParty": "Lo strumento Traduci PDF utilizza Google Cloud Translation. Nessun servizio OCR è attualmente utilizzato."
+  },
+  "errors": {
+    "processing": "Impossibile completare l'operazione. Per favore riprova.",
+    "pleaseSelectPdf": "Selezionare un file PDF.",
+    "pdfTooLarge": "Questo PDF supera il limite di 100 MB.",
+    "choosePdf": "Scegli un file PDF.",
+    "passwordProtectedUnlock": "Questo PDF è protetto da password. Utilizzare prima Sblocca PDF.",
+    "pdfInvalid": "Questo PDF non è valido, danneggiato o non può essere aperto.",
+    "formInspect": "Impossibile controllare questo modulo PDF. XFA o campi modulo non supportati potrebbero non essere modificabili.",
+    "alreadyProtected": "Questo PDF è già protetto da password. Sbloccalo prima di applicare una nuova password.",
+    "pdfInvalidCorrupted": "Questo PDF non è valido o è danneggiato.",
+    "validPdf": "Questo file non è un PDF valido.",
+    "notPasswordProtected": "Questo PDF non è protetto da password.",
+    "unsupportedEncryptionUnlock": "Questo PDF utilizza la crittografia non supportata. Non può essere sbloccato in questo browser.",
+    "incorrectPassword": "La password non è corretta.",
+    "damagedEncryption": "Questo PDF utilizza un formato di crittografia non supportato o è danneggiato.",
+    "couldNotUnlock": "La password non è riuscita a sbloccare questo PDF.",
+    "noPdfPages": "Questo PDF non contiene pagine.",
+    "preservePages": "Impossibile conservare tutte le pagine durante la rimozione di questa password PDF.",
+    "previewRender": "Impossibile eseguire il rendering dell'anteprima della pagina PDF.",
+    "unlockRetry": "Questo PDF è protetto da password. Sbloccalo e riprova.",
+    "exportPage": "Scegli almeno una pagina da esportare.",
+    "enterRanges": "Inserisci uno o più numeri o intervalli di pagina.",
+    "invalidRange": "{{range}} non è un numero o intervallo di pagina valido.",
+    "pageRangeBounds": "Gli intervalli di pagine devono essere compresi tra 1 e {{count}}.",
+    "enterRangeGroup": "Immettere almeno un intervallo di pagine, ad esempio 1-3; 4-6.",
+    "waitForOperation": "Attendere il completamento dell'operazione PDF corrente prima di scegliere un altro file.",
+    "atLeastOnePage": "Immettere una dimensione del gruppo di pagine pari ad almeno 1.",
+    "selectPagesExtract": "Seleziona le pagine o inserisci un intervallo di pagine da estrarre.",
+    "couldNotOpen": "Impossibile aprire questo PDF.",
+    "exportRemaining": "Almeno una pagina deve rimanere nello PDF esportato.",
+    "zipReady": "Il tuo archivio ZIP è pronto per il download.",
+    "pdfReady": "Il tuo PDF è pronto per il download.",
+    "translationNotConfigured": "La traduzione non è configurata. L'amministratore del sito deve impostare GOOGLE_TRANSLATE_API_KEY sul server di traduzione.",
+    "translationTooManyRequests": "Troppe richieste di traduzione. Attendi un minuto e riprova.",
+    "translationFailed": "Il servizio di traduzione non è riuscito a tradurre questo documento.",
+    "translationServerOffline": "Impossibile raggiungere il servizio di traduzione. Controlla che il server di traduzione sia in esecuzione."
+  }
+}

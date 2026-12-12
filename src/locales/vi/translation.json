@@ -1,0 +1,746 @@
+{
+  "nav": {
+    "home": "Trang chủ",
+    "allTools": "Tất cả các công cụ PDF",
+    "pdfConverter": "Chuyển đổi PDF",
+    "about": "Giới thiệu",
+    "privacy": "Quyền riêng tư",
+    "moreTools": "Thêm các công cụ PDF",
+    "searchTools": "Tìm kiếm các công cụ PDF",
+    "toggleMenu": "Chuyển đổi menu",
+    "annotate": "Chú thích PDF",
+    "fillForm": "Điền PDF Biểu mẫu",
+    "sign": "Ký PDF",
+    "protect": "Bảo vệ PDF",
+    "unlock": "Mở khóa PDF",
+    "language": "Chọn ngôn ngữ",
+    "primary": "Điều hướng chính",
+    "ai": "Tr? tu? nh?n t?o (AI)",
+    "pdfSoftware": "Phần mềm PDF",
+    "pdfOnlineTools": "PDF Công cụ trực tuyến",
+    "utilities": "Tiện ích",
+    "resources": "Tài nguyên"
+  },
+  "megaMenu": {
+      "aiIntro": "Công cụ thông minh giúp bạn làm việc với tài liệu PDF.",
+      "softwareTitle": "Phần mềm",
+      "featuresTitle": "Tính năng",
+      "categories": {
+          "convert": "Chuyển đổi PDF",
+          "organize": "Tổ chức PDF",
+          "edit": "Chỉnh sửa PDF",
+          "compress": "Nén và tối ưu hóa",
+          "security": "PDF Bảo mật",
+          "forms": "Biểu mẫu PDF",
+          "translate": "Dịch PDF"
+      },
+      "platforms": {
+          "windows": {
+              "title": "DocuFlow dành cho Windows",
+              "description": "Công cụ PDF mạnh mẽ dành cho Windows để chỉnh sửa, chuyển đổi và quản lý tài liệu."
+          },
+          "macos": {
+              "title": "DocuFlow dành cho macOS",
+              "description": "Quy trình làm việc PDF chuyên nghiệp dành cho người dùng Mac."
+          },
+          "ios": {
+              "title": "DocuFlow cho iOS",
+              "description": "Quản lý và chỉnh sửa tài liệu PDF trên iPhone và iPad."
+          },
+          "android": {
+              "title": "DocuFlow dành cho Android",
+              "description": "Truy cập các công cụ chỉnh sửa và chuyển đổi PDF trên Android."
+          }
+      },
+      "ai": {
+          "chatPdf": {
+              "title": "Trò chuyện PDF",
+              "description": "Đặt câu hỏi và nhận câu trả lời ngay lập tức."
+          },
+          "pdfEditor": {
+              "title": "AI Trình chỉnh sửa PDF",
+              "description": "Chỉnh sửa và cải thiện tài liệu PDF bằng các công cụ chỉnh sửa được hỗ trợ bởi AI."
+          },
+          "pdfCopilot": {
+              "title": "Phi công phụ PDF",
+              "description": "Trợ lý PDF thông minh của bạn để tương tác với tài liệu."
+          },
+          "pdfSummarizer": {
+              "title": "Công cụ tóm tắt PDF AI",
+              "description": "Tóm tắt các tài liệu PDF dài thành thông tin rõ ràng và ngắn gọn."
+          },
+          "pdfTranslator": {
+              "title": "Trình dịch PDF AI",
+              "description": "Dịch tài liệu PDF sang nhiều ngôn ngữ."
+          }
+      },
+      "features": {
+          "editPdf": "Chỉnh sửa PDF",
+          "convertPdf": "Chuyển đổi PDF",
+          "organizePdf": "Tổ chức PDF",
+          "ocrPdf": "Nh?n d?ng v?n b?n trong PDF",
+          "readPdf": "Đọc PDF"
+      },
+      "online": {
+          "pdfToJpg": "PDF sang JPG",
+          "pdfToExcel": "PDF sang Excel",
+          "excelToPdf": "Excel sang PDF",
+          "pdfToPowerpoint": "PDF sang PowerPoint",
+          "powerpointToPdf": "PowerPoint sang PDF",
+          "pdfToPng": "PDF sang PNG",
+          "pngToPdf": "PNG sang PDF",
+          "pdfToText": "PDF sang văn bản",
+          "textToPdf": "Chuyển văn bản sang PDF",
+          "pdfToHtml": "PDF sang HTML",
+          "htmlToPdf": "HTML sang PDF",
+          "organizePages": "Sắp xếp các trang PDF",
+          "addText": "Thêm văn bản vào PDF",
+          "addImages": "Thêm hình ảnh vào PDF",
+          "highlightPdf": "Đánh dấu PDF",
+          "watermarkPdf": "Thêm hình mờ",
+          "cropPdf": "Cắt PDF",
+          "pageNumbers": "Thêm số trang",
+          "drawPdf": "Vẽ trên PDF",
+          "repairPdf": "Sửa chữa PDF",
+          "flattenPdf": "Làm phẳng PDF",
+          "optimizePdf": "Tối ưu hóa PDF",
+          "redactPdf": "Che th?ng tin trong PDF",
+          "encryptPdf": "Mã hóa PDF",
+          "removePdfPassword": "Xóa mật khẩu PDF",
+          "createForms": "Tạo biểu mẫu PDF",
+          "editForms": "Chỉnh sửa biểu mẫu PDF",
+          "signForms": "Ký biểu mẫu PDF",
+          "translateEnglish": "Dịch PDF sang tiếng Anh",
+          "translateFrench": "Dịch PDF sang tiếng Pháp",
+          "translateKinyarwanda": "Dịch PDF sang tiếng Kinyarwanda",
+          "translateSwahili": "Dịch PDF sang tiếng Swahili"
+      },
+      "utilities": {
+          "comparePdf": {
+              "title": "So sánh PDF",
+              "description": "So sánh hai tài liệu PDF và xác định sự khác biệt."
+          },
+          "countPages": {
+              "title": "Đếm trang PDF",
+              "description": "Đếm nhanh các trang trong tài liệu PDF."
+          },
+          "extractImages": {
+              "title": "Trích xuất hình ảnh từ PDF",
+              "description": "Trích xuất hình ảnh từ tài liệu PDF."
+          },
+          "extractText": {
+              "title": "Trích xuất văn bản từ PDF",
+              "description": "Trích xuất văn bản có thể đọc được từ tệp PDF."
+          },
+          "metadata": {
+              "title": "Trình xem siêu dữ liệu PDF",
+              "description": "Xem thuộc tính và siêu dữ liệu tài liệu PDF."
+          },
+          "pageNumbering": {
+              "title": "Đánh số trang PDF",
+              "description": "Thêm số trang vào tài liệu PDF."
+          },
+          "fileInfo": {
+              "title": "PDF Thông tin tệp",
+              "description": "Xem kích thước, số trang và thuộc tính tệp PDF."
+          },
+          "pdfToZip": {
+              "title": "PDF sang ZIP",
+              "description": "Gói các tệp liên quan đến PDF vào kho lưu trữ ZIP."
+          },
+          "zipToPdf": {
+              "title": "ZIP sang PDF",
+              "description": "Trích xuất tệp PDF từ kho lưu trữ ZIP."
+          }
+      },
+      "resources": {
+          "about": {
+              "title": "Giới thiệu về DocuFlow",
+              "description": "Tìm hiểu về DocuFlow và sứ mệnh của chúng tôi."
+          },
+          "howToUse": {
+              "title": "Cách sử dụng DocuFlow",
+              "description": "Tìm hiểu cách sử dụng các công cụ PDF của chúng tôi từng bước."
+          },
+          "tutorials": {
+              "title": "Hướng dẫn về PDF",
+              "description": "Khám phá các hướng dẫn và hướng dẫn làm việc với tệp PDF."
+          },
+          "help": {
+              "title": "Trung tâm trợ giúp",
+              "description": "Tìm hỗ trợ và giải đáp về DocuFlow."
+          },
+          "faq": {
+              "title": "Câu hỏi thường gặp",
+              "description": "Tìm câu trả lời cho các câu hỏi thường gặp."
+          },
+          "contact": {
+              "title": "Liên hệ với chúng tôi",
+              "description": "Liên hệ với nhóm DocuFlow."
+          },
+          "privacy": {
+              "title": "Chính sách quyền riêng tư",
+              "description": "Tìm hiểu cách DocuFlow xử lý quyền riêng tư của người dùng."
+          },
+          "terms": {
+              "title": "Điều khoản dịch vụ",
+              "description": "Đọc các điều khoản và điều kiện sử dụng DocuFlow."
+          },
+          "blog": {
+              "title": "Blog",
+              "description": "Đọc tin tức, thông tin cập nhật và mẹo tăng năng suất PDF."
+          }
+      },
+      "comingSoonLabel": "SẮP RA MẮT",
+      "comingSoonDescription": "Chúng tôi sẽ cập nhật trang này khi nó sẵn sàng.",
+      "notFoundLabel": "KHÔNG TÌM THẤY TRANG",
+      "notFoundTitle": "Chúng tôi không thể tìm thấy trang này.",
+      "notFoundDescription": "Trang này có thể đã được di chuyển hoặc địa chỉ có thể không chính xác."
+  },
+  "meta": {
+    "title": "DocuFlow - Công cụ PDF",
+    "description": "Chuyển đổi, nén, dịch và quản lý tài liệu PDF với DocuFlow."
+  },
+  "home": {
+    "eyebrow": "Không gian làm việc tài liệu hiện đại",
+    "titleStart": "Tất cả công cụ PDF bạn cần",
+    "titleEnd": "đều ở một nơi",
+    "description": "Chuyển đổi, nén, dịch và quản lý tài liệu PDF của bạn một cách nhanh chóng bằng một bộ công cụ tập trung dựa trên trình duyệt.",
+    "searchPlaceholder": "Tìm kiếm công cụ PDF...",
+    "findTool": "Tìm công cụ",
+    "localPrivacy": "Hầu hết các công cụ PDF xử lý tệp cục bộ trên thiết bị của bạn",
+    "secure": "Bảo mật",
+    "fast": "Chuyển đổi nhanh",
+    "popular": "CÔNG CỤ PHỔ BIẾN",
+    "toolSectionTitle": "Mọi thứ bạn cần, ở một nơi",
+    "toolSectionDescription": "Các công cụ nhanh chóng, đơn giản được xây dựng cho công việc xử lý tài liệu hàng ngày.",
+    "whyChoose": "TẠI SAO CHỌN CHÚNG TÔI",
+    "benefitsTitle": "Được xây dựng để mang lại trải nghiệm tài liệu đơn giản hơn",
+    "howItWorks": "CÁCH HOẠT ĐỘNG",
+    "stepsTitle": "Ba bước. Một kết quả rõ ràng.",
+    "benefits": {
+      "free": [
+        "Công cụ PDF miễn phí",
+        "Sử dụng các công cụ tài liệu cần thiết miễn phí."
+      ],
+      "account": [
+        "Không cần tài khoản",
+        "Bắt đầu làm việc ngay mà không cần đăng ký."
+      ],
+      "local": [
+        "Xử lý cục bộ",
+        "Tài liệu của bạn vẫn còn trong trình duyệt."
+      ],
+      "simple": [
+        "Giao diện đơn giản",
+        "Điều khiển rõ ràng và quy trình làm việc tập trung, dễ dàng."
+      ],
+      "fast": [
+        "Quy trình làm việc nhanh",
+        "Xử lý tệp trong vài giây mà không cần máy chủ chờ đợi."
+      ],
+      "private": [
+        "Tập trung vào quyền riêng tư",
+        "Hầu hết các công cụ đều chạy cục bộ; bản dịch sẽ gửi văn bản được trích xuất đến nhà cung cấp của nó."
+      ]
+    },
+    "steps": [
+      [
+        "Chọn tài liệu của bạn",
+        "Tải lên tệp PDF, JPG hoặc DOCX từ thiết bị của bạn."
+      ],
+      [
+        "Xử lý trong trình duyệt của bạn",
+        "Chọn cài đặt và để các công cụ cục bộ thực hiện công việc."
+      ],
+      [
+        "Tải xuống kết quả của bạn",
+        "Lưu tệp đã hoàn thành trực tiếp vào thiết bị của bạn."
+      ]
+    ]
+  },
+  "tools": {
+    "pdfToWord": [
+      "PDF sang Word",
+      "Chuyển đổi văn bản PDF thành tài liệu Word có thể chỉnh sửa."
+    ],
+    "translatePdf": [
+      "Dịch PDF",
+      "Dịch văn bản PDF sang ngôn ngữ khác và tải xuống PDF mới."
+    ],
+    "jpgToPdf": [
+      "JPG sang PDF",
+      "Biến hình ảnh JPG thành một tệp PDF có tổ chức."
+    ],
+    "compressPdf": [
+      "Nén PDF",
+      "Giảm kích thước PDF trong khi vẫn giữ được chất lượng hữu ích."
+    ],
+    "mergePdf": [
+      "Hợp nhất PDF",
+      "Kết hợp nhiều PDF theo thứ tự ưa thích của bạn."
+    ],
+    "wordToPdf": [
+      "Word đến PDF",
+      "Tạo PDF từ tài liệu DOCX của bạn cục bộ."
+    ],
+    "splitPdf": [
+      "Tách PDF",
+      "Chia tài liệu thành các phạm vi trang hoặc các tệp riêng lẻ."
+    ],
+    "rotatePdf": [
+      "Xoay các trang PDF",
+      "Xoay các trang đã chọn và giữ nguyên chất lượng ban đầu của chúng."
+    ],
+    "deletePdf": [
+      "Xóa các trang PDF",
+      "Xóa các trang không mong muốn khỏi tài liệu PDF."
+    ],
+    "extractPdf": [
+      "Trích xuất trang PDF",
+      "Lưu các trang hoặc phạm vi đã chọn vào PDF mới."
+    ],
+    "reorderPdf": [
+      "Sắp xếp lại các trang PDF",
+      "Sắp xếp các trang PDF của bạn theo một trình tự mới."
+    ],
+    "annotatePdf": [
+      "Chú thích PDF",
+      "Đánh dấu, vẽ và thêm ghi chú trên các trang PDF."
+    ],
+    "fillPdf": [
+      "Điền PDF Biểu mẫu",
+      "Hoàn thành các trường tương tác hoặc thêm văn bản vào PDF."
+    ],
+    "signPdf": [
+      "Ký PDF",
+      "Thêm chữ ký điện tử được vẽ, nhập hoặc tải lên."
+    ],
+    "protectPdf": [
+      "Bảo vệ PDF",
+      "Mã hóa PDF của bạn bằng mật khẩu và quyền."
+    ],
+    "unlockPdf": [
+      "Mở khóa PDF",
+      "Xóa bảo vệ bằng mật khẩu chính xác."
+    ]
+  },
+  "footer": {
+    "description": "Các công cụ tài liệu riêng tư, đơn giản chạy trực tiếp trong trình duyệt của bạn.",
+    "tools": "Công cụ PDF",
+    "company": "Công ty",
+    "about": "Giới thiệu",
+    "privacy": "Chính sách bảo mật",
+    "terms": "Điều khoản sử dụng",
+    "copyright": "© {{year}} DocuFlow. Mọi quyền được bảo lưu."
+  },
+  "common": {
+    "home": "Trang chủ",
+    "openTool": "Công cụ mở",
+    "dropFiles": "Thả các tập tin của bạn vào đây",
+    "clickBrowse": "hoặc nhấp để duyệt",
+    "browseFiles": "Duyệt các tập tin",
+    "filesStayLocal": "Các tập tin của bạn vẫn ở trên thiết bị của bạn",
+    "dropPdf": "Thả PDF của bạn vào đây",
+    "dropAnotherPdf": "Thả một PDF khác vào đây",
+    "choosePdfDevice": "hoặc chọn một PDF từ thiết bị của bạn (tối đa 100 MB)",
+    "chooseFilesDevice": "hoặc chọn một tệp từ thiết bị của bạn",
+    "choosePdf": "Chọn tệp PDF",
+    "reset": "Đặt lại",
+    "resetAll": "Đặt lại tất cả",
+    "backHome": "Trở về trang chủ",
+    "download": "Tải xuống tệp",
+    "processing": "Đang xử lý...",
+    "loading": "Đang tải... Trang",
+    "page": "Trang {{number}}",
+    "pages": "{{count}} trang",
+    "originalSize": "Kích thước ban đầu",
+    "compressedSize": "Kích thước nén",
+    "color": "Màu sắc",
+    "textSize": "Kích thước văn bản",
+    "textColor": "Màu văn bản",
+    "selectAll": "Chọn tất cả",
+    "clearSelection": "Xóa lựa chọn",
+    "cancel": "Hủy",
+    "confirmDelete": "Xác nhận xóa",
+    "pageRangePlaceholder": "1-3, 5, 8-10",
+    "moveUp": "Di chuyển lên",
+    "moveDown": "Di chuyển xuống",
+    "pdfPreview": "Xem trước PDF",
+    "usLetter": "Letter",
+    "original": "Bản gốc",
+    "privateTitle": "Riêng tư theo thiết kế",
+    "privateDescription": "Quá trình xử lý diễn ra cục bộ trong trình duyệt của bạn. Không có tài liệu nào được tải lên.",
+    "removeFile": "Xóa {{filename}}",
+    "uploadRejected": "Một hoặc nhiều tệp bị từ chối. Mỗi tệp phải hợp lệ và dưới 100 MB.",
+    "homeBreadcrumb": "Trang chủ"
+  },
+  "toolShell": {
+    "breadcrumbHome": "Trang chủ"
+  },
+  "toolPages": {
+    "pdfToWord": [
+      "Trích xuất văn bản PDF thành tài liệu DOCX có thể chỉnh sửa.",
+      "Trích xuất văn bản",
+      "Quá trình chuyển đổi hoàn tất. PDF được quét có thể không chứa văn bản có thể trích xuất được.",
+      "Không thể chuyển đổi PDF này.",
+      "Đang chuyển đổi...",
+      "Chuyển đổi sang Word",
+      "Hạn chế đã biết:",
+      "OCR không được bao gồm. Bố cục, bảng, hình ảnh và phông chữ phức tạp có thể không được giữ nguyên chính xác."
+    ],
+    "jpgToPdf": [
+      "Kết hợp các hình ảnh JPG thành một PDF duy nhất theo thứ tự bạn chọn.",
+      "Hình ảnh {{number}}",
+      "Di chuyển lên",
+      "Di chuyển xuống",
+      "Xóa",
+      "Kích thước trang",
+      "Hướng",
+      "Hình ảnh phù hợp",
+      "Chân dung",
+      "Phong cảnh",
+      "Chứa",
+      "Bìa",
+      "Tòa nhà PDF",
+      "PDF của bạn đã sẵn sàng.",
+      "Không thể tạo PDF.",
+      "Đang tạo...",
+      "Chuyển đổi sang PDF",
+      "Đặt lại tất cả",
+      "Letter",
+      "Bản gốc"
+    ],
+    "compressPdf": [
+      "Giảm kích thước tệp bằng cách tối ưu hóa cục bộ trình duyệt.",
+      "Mức nén",
+      "Thấp",
+      "Dọn dẹp nhanh với thay đổi hình ảnh tối thiểu",
+      "Trung bình",
+      "Kích thước và chất lượng cân bằng",
+      "Cao",
+      "Kết quả nhỏ hơn, chất lượng hình ảnh thấp hơn",
+      "Đang nén PDF",
+      "Đang nén...",
+      "Nén PDF",
+      "Không thể nén PDF này.",
+      "Giảm bởi {{size}} ({{percent}}%). Quá trình nén",
+      "đã hoàn tất, nhưng kết quả là {{size}} lớn hơn bản gốc. Bản gốc có thể đã được tối ưu hóa."
+    ],
+    "mergePdf": [
+      "Kết hợp nhiều PDF trong khi vẫn giữ nguyên thứ tự trang trong mỗi tệp.",
+      "Hợp nhất PDF",
+      "Hợp nhất...",
+      "Hợp nhất PDFs",
+      "Đã hợp nhất thành công (các trang {{count}}).",
+      "Không thể hợp nhất các tệp PDF này.",
+      "Đặt lại",
+      "{{size}} · Trang {{count}}"
+    ],
+    "wordToPdf": [
+      "Chuyển đổi tài liệu DOCX thành PDF hoàn toàn trong trình duyệt của bạn.",
+      "Tài liệu đã được chọn và sẵn sàng để chuyển đổi cục bộ.",
+      "Bản xem trước tài liệu sẽ xuất hiện sau khi tải lên.",
+      "Tài liệu kết xuất",
+      "PDF đã được tạo. Một số định dạng DOCX không được hỗ trợ có thể khác nhau.",
+      "PDF của bạn đã sẵn sàng.",
+      "Không thể chuyển đổi tệp DOCX này.",
+      "Đang chuyển đổi...",
+      "Chuyển đổi sang PDF",
+      "Ghi chú định dạng:",
+      "Các đoạn văn, tiêu đề, bảng và hình ảnh được hỗ trợ khi Mammoth có thể diễn giải chúng. Bố cục nâng cao có thể khác nhau."
+    ],
+    "split": [
+      "Chia PDF thành các phạm vi trang, các nhóm bằng nhau hoặc các trang riêng lẻ."
+    ],
+    "rotate": [
+      "Xoay các trang đã chọn và lưu hướng mới vĩnh viễn."
+    ],
+    "delete": [
+      "Chọn và xóa các trang khỏi PDF của bạn trong khi vẫn giữ nguyên các trang còn lại."
+    ],
+    "extract": [
+      "Lưu các trang đã chọn hoặc phạm vi trang tùy chỉnh dưới dạng PDF mới."
+    ],
+    "reorder": [
+      "Sắp xếp các trang PDF của bạn theo một trình tự mới."
+    ],
+    "filePageCount": "{{size}} · Trang {{count}}",
+    "loadingPdfPages": "Đang tải các trang PDF",
+    "splitPdf": "Tách PDF",
+    "applyRotation": "Áp dụng xoay",
+    "exportPdf": "Xuất PDF",
+    "extractPages": "Trích xuất các trang",
+    "exportReorderedPdf": "Xuất theo thứ tự PDF",
+    "processing": "Đang xử lý...",
+    "reset": "Đặt lại",
+    "deleteKeepPage": "Chọn ít nhất một trang để giữ lại trước khi xuất.",
+    "markedForDeletion": "Sẽ bị xóa",
+    "pageRanges": "Phạm vi trang",
+    "everyPage": "Mỗi trang",
+    "equalGroups": "Nhóm trang bằng nhau",
+    "splitMethod": "Phương thức phân tách",
+    "rangeHelp": "Phạm vi (sử dụng dấu chấm phẩy hoặc dòng mới giữa các tài liệu)",
+    "pagesPerDocument": "Số trang trên mỗi tài liệu",
+    "preview": "Xem trước: (các) tài liệu {{count}}",
+    "part": "Phần {{number}}: {{pages}}",
+    "selectedPageCount": "{{count}} các trang đã chọn",
+    "selectedCountRemaining": "{{selected}} đã chọn · Các trang {{remaining}} còn lại",
+    "rotateLeft": "Xoay trái",
+    "rotateRight": "Xoay phải",
+    "clockwise": "{{degrees}}° theo chiều kim đồng hồ",
+    "deleteSelected": "Xóa",
+    "confirmDeleteMessage": "Xóa {{count}} trang đã chọn? Thao tác này không thể hoàn tác.",
+    "customPageRanges": "Phạm vi trang tùy chỉnh",
+    "extractSeparately": "Trích xuất riêng từng trang đã chọn",
+    "zipIndividual": "Tải xuống các PDF riêng lẻ cùng nhau dưới dạng tệp ZIP.",
+    "reorderHint": "Kéo và thả trang hoặc sử dụng mũi tên lên/xuống để đặt trình tự mới.",
+    "newSequence": "Trình tự mới:",
+    "dropPdfBrowse": "hoặc nhấp để duyệt",
+    "noPagesRemain": "Ít nhất một trang phải còn lại trong PDF đã xuất.",
+    "selectPagesToExtract": "Chọn trang hoặc nhập phạm vi trang để trích xuất.",
+    "readyZip": "Kho lưu trữ ZIP của bạn đã sẵn sàng để tải xuống.",
+    "readyPdf": "PDF của bạn đã sẵn sàng để tải xuống.",
+    "selectedOrientation": "Đã cập nhật hướng trang đã chọn. Xuất để áp dụng xoay vòng.",
+    "markedDeleted": "{{count}} (các) trang được đánh dấu để xóa. Xuất để lưu thay đổi.",
+    "waitForProcessing": "Đợi thao tác PDF hiện tại kết thúc trước khi chọn tệp khác.",
+    "fileTooLarge": "Tệp này lớn hơn giới hạn 100 MB.",
+    "invalidPdf": "Vui lòng chọn tệp PDF hợp lệ.",
+    "couldNotOpen": "Không thể mở PDF này.",
+    "enterRangeGroup": "Nhập ít nhất một phạm vi trang, ví dụ: 1-3; 4-6.",
+    "pagePreviewLabel": "PDF",
+    "confirmDeleteTitle": "Xác nhận xóa trang",
+    "rotationControls": "Điều khiển xoay",
+    "applyingRotations": "Áp dụng xoay",
+    "creatingFiles": "Đang tạo tệp PDF",
+    "documentsIncluded": "Bao gồm {{count}} tài liệu."
+  },
+  "translate": {
+    "title": "Dịch PDF",
+    "description": "Dịch văn bản có thể chọn trong PDF và tạo tài liệu dịch mới.",
+    "dropPdf": "Thả PDF vào đây",
+    "chooseDevice": "hoặc chọn một tệp từ thiết bị của bạn",
+    "choosePdf": "Chọn tệp PDF",
+    "infoTitle": "Dịch tài liệu của bạn",
+    "infoDescription": "Văn bản được trích xuất trong trình duyệt của bạn và gửi đến dịch vụ dịch thuật. PDF ban đầu của bạn không bao giờ được tải lên.",
+    "from": "Dịch từ",
+    "to": "Dịch sang",
+    "autoDetect": "Tự động phát hiện",
+    "swap": "Hoán đổi ngôn ngữ",
+    "chooseSourceToSwap": "Chọn một ngôn ngữ nguồn để hoán đổi",
+    "differentLanguages": "Chọn hai ngôn ngữ khác nhau để dịch PDF này.",
+    "checkExtract": "Đang kiểm tra PDF và trích xuất văn bản có thể chọn",
+    "translating": "Dịch văn bản đã trích xuất",
+    "creating": "Tạo bản dịch PDF",
+    "progress": "Tiến trình tổng thể",
+    "complete": "Bản dịch hoàn tất. Xem lại bản xem trước trước khi tải xuống.",
+    "detected": "Ngôn ngữ nguồn được phát hiện: {{language}}.",
+    "previewLabel": "Bản xem trước PDF đã dịch",
+    "previewHeading": "Bản xem trước tài liệu đã dịch",
+    "previewNote": "PDF được xây dựng lại từ văn bản đã dịch. Kích thước trang và thứ tự được giữ lại; định dạng phức tạp có thể khác nhau.",
+    "download": "Tải xuống Đã dịch PDF",
+    "another": "Dịch một PDF",
+    "limitationsTitle": "khác Trước khi bạn bắt đầu:",
+    "limitations": "Các trang được quét yêu cầu OCR, không được bao gồm. Các trang dựa trên văn bản được tạo lại bằng phông chữ trình duyệt hỗ trợ Unicode; Hình minh họa gốc và bố cục phức tạp không được giữ lại và không thể chọn văn bản dịch ở đầu ra.",
+    "scanOnly": "Không tìm thấy văn bản có thể lựa chọn. Đây có vẻ là PDF được quét; OCR không có sẵn trong công cụ này.",
+    "partialScan": "Một số trang không thể dịch được vì không tìm thấy văn bản có thể chọn (trang {{pages}}). Đây có thể là các trang được quét; OCR không có sẵn nên thay vào đó, văn bản giữ chỗ sẽ được đưa vào.",
+    "privacy": "PDF của bạn vẫn ở trong trình duyệt. Văn bản trích xuất được gửi đến Google Cloud Translation thông qua máy chủ dịch thuật của trang này.",
+    "processingError": "PDF không thể dịch được. Vui lòng thử một tập tin khác.",
+    "fileNotPdf": "Tệp đó không phải là PDF. Chọn tài liệu PDF để tiếp tục.",
+    "fileEmpty": "Tệp PDF này trống. Chọn một tài liệu khác.",
+    "fileTooLarge": "PDF này lớn hơn giới hạn tệp 100 MB.",
+    "badPdf": "PDF này không hợp lệ, bị hỏng hoặc không thể mở được.",
+    "passwordPdf": "PDF này được bảo vệ bằng mật khẩu. Mở khóa nó trước khi dịch.",
+    "serverOffline": "Không thể truy cập dịch vụ dịch thuật. Kiểm tra xem máy chủ dịch có đang chạy không.",
+    "providerError": "Dịch vụ dịch thuật không thể dịch tài liệu này.",
+    "incomplete": "Dịch vụ dịch thuật trả về kết quả không đầy đủ.",
+    "invalidResult": "Dịch vụ dịch trả về kết quả không hợp lệ.",
+    "mismatch": "Các trang dịch không khớp với nguồn PDF.",
+    "untranslatedPage": "Không thể trích xuất văn bản có thể chọn từ trang được quét này. OCR không có sẵn nên trang này không được dịch."
+  },
+  "advanced": {
+    "signatureMethod": "Phương pháp tạo chữ ký",
+    "draw": "Vẽ",
+    "type": "Loại",
+    "upload": "Tải lên",
+    "drawSignature": "Vẽ chữ ký",
+    "clearSignature": "Xóa chữ ký",
+    "typeSignature": "Nhập chữ ký của bạn",
+    "yourName": "Tên của bạn",
+    "signatureStyle": "Kiểu chữ ký",
+    "chooseSignatureImage": "Chọn một PNG hoặc Hình ảnh chữ ký JPEG (tối đa 10 MB)",
+    "signatureReady": "Chữ ký đã sẵn sàng — chọn “Đặt chữ ký” sau đó nhấp vào PDF.",
+    "selectOption": "Chọn một tùy chọn",
+    "unsupportedField": "{{name}} — không thể điền loại trường này trong trình duyệt.",
+    "hide": "Ẩn",
+    "show": "Hiển thị",
+    "backHome": "Trở về trang chủ",
+    "pdfSelected": "{{size}} · PDF đã chọn",
+    "annotationTools": "Công cụ chú thích",
+    "comment": "Bình luận",
+    "text": "Văn bản",
+    "writeNote": "Viết ghi chú",
+    "placeText": "Nhập văn bản để đặt trên trang",
+    "createSignature": "Tạo của bạn chữ ký điện tử",
+    "placeSignature": "Đặt chữ ký",
+    "moveResize": "Di chuyển/thay đổi kích thước",
+    "addSigningDate": "Thêm ngày ký bên cạnh chữ ký",
+    "signingDate": "Ngày ký",
+    "signatureDisclaimer": "Chữ ký điện tử được tạo ở đây không phải là chữ ký số dựa trên chứng chỉ hoặc được xác minh hợp pháp.",
+    "completeFields": "Hoàn thành các trường biểu mẫu",
+    "detectingFields": "Đang phát hiện các trường biểu mẫu…",
+    "noFields": "Không phát hiện thấy trường tương tác nào. Nhập văn bản bên dưới và nhấp vào trang để định vị nó.",
+    "textToAdd": "Văn bản để thêm vào trang",
+    "clickToPlace": "Nhập văn bản, sau đó nhấp vào trang PDF",
+    "annotatePreview": "Chú thích PDF",
+    "placeSignaturePreview": "của bạn Đặt chữ ký của bạn",
+    "pdfPreview": "PDF xem trước",
+    "active": "Đang hoạt động: {{tool}}",
+    "clickToPlaceText": "Nhấp vào trang để đặt văn bản",
+    "processedDocument": "Tài liệu đã xử lý",
+    "originalDocument": "Tài liệu gốc",
+    "openingPassword": "Đặt mật khẩu mở",
+    "passwordInstructions": "Sử dụng ít nhất 8 ký tự bao gồm chữ hoa và chữ thường và một số. Mật khẩu được xử lý cục bộ và không bao giờ được ghi lại.",
+    "password": "Mật khẩu",
+    "confirmPassword": "Xác nhận mật khẩu",
+    "passwordMismatch": "Mật khẩu không khớp.",
+    "passwordLength": "Ít nhất 8 ký tự",
+    "passwordUpper": "Chữ hoa",
+    "passwordLower": "Chữ thường",
+    "passwordNumber": "Một số",
+    "restrictPermissions": "Hạn chế quyền tài liệu",
+    "allowPrinting": "Cho phép in",
+    "allowCopying": "Cho phép sao chép văn bản và hình ảnh",
+    "allowEditing": "Cho phép chỉnh sửa",
+    "permissionDisclaimer": "Các hạn chế quyền được thực thi bởi Đầu đọc PDF tôn vinh tiêu chuẩn PDF; chúng không thay thế cho việc kiểm soát quyền truy cập vào tệp được chia sẻ.",
+    "existingPassword": "Nhập mật khẩu hiện có",
+    "authorizedUnlock": "Chỉ những tài liệu bạn được phép mở khóa mới có thể được xử lý. Công cụ này xác minh mật khẩu; nó không bỏ qua các mật khẩu không xác định.",
+    "pdfPassword": "Mật khẩu PDF",
+    "xfaNote": "Nếu PDF sử dụng các trường XFA không được hỗ trợ, trình duyệt này không thể điền chúng. Một số giao diện hiện trường có thể khác ở các trình xem PDF khác.",
+    "processingLocal": "Đang xử lý PDF cục bộ",
+    "resultPreview": "Xem trước tài liệu đã xử lý",
+    "processing": "Đang xử lý…",
+    "saveAnnotations": "Lưu chú thích",
+    "saveFilled": "Lưu đã điền PDF",
+    "saveSigned": "Lưu PDF đã ký",
+    "encrypt": "Mã hóa PDF",
+    "unlock": "Mở khóa PDF",
+    "protectComplete": "của bạn PDF đã được mã hóa. Giữ mật khẩu ở nơi an toàn; nó không thể được phục hồi từ tập tin này.",
+    "unlockComplete": "Mật khẩu PDF đã được xác minh và xóa.",
+    "signComplete": "Chữ ký điện tử của bạn đã được thêm. Đây không phải là chữ ký số dựa trên chứng chỉ.",
+    "fillComplete": "Các thay đổi trong biểu mẫu của bạn đã sẵn sàng để xem trước và tải xuống.",
+    "annotateComplete": "Chú thích của bạn đã sẵn sàng để xem trước và tải xuống.",
+    "couldNotProcess": "Không thể xử lý PDF này.",
+    "drawSignatureMethod": "Vẽ chữ ký",
+    "removeSignature": "Xóa chữ ký",
+    "signatureDrawHint": "Kéo trên trang để vẽ.",
+    "signatureSelectHint": "Chọn và kéo chữ ký để định vị lại nó.",
+    "signatureMarkHint": "Kéo qua vùng văn bản bạn muốn đánh dấu.",
+    "signaturePlaceHint": "Nhấp vào trang để đặt văn bản, nhận xét hoặc chữ ký của bạn.",
+    "enterCommentBeforePlacing": "Nhập nhận xét trước khi đặt nó.",
+    "enterTextBeforePlacing": "Nhập văn bản trước khi đặt nó.",
+    "createSignatureBeforePlacing": "Tạo hoặc tải lên chữ ký trước khi đặt nó.",
+    "rendering": "Đang hiển thị PDF…",
+    "loadingPreview": "Đang tải bản xem trước PDF…",
+    "undo": "Hoàn tác",
+    "redo": "Làm lại",
+    "previous": "Trước",
+    "next": "Tiếp theo",
+    "pageOf": "Trang {{page}} của {{total}}",
+    "signatureUploadError": "Chọn một Hình ảnh PNG hoặc JPEG nhỏ hơn 10 MB.",
+    "signatureReadError": "Không thể đọc được hình ảnh chữ ký.",
+    "formInspectError": "Không thể kiểm tra biểu mẫu PDF này.",
+    "formInspectXfaError": "Không thể kiểm tra biểu mẫu PDF này. XFA hoặc các trường biểu mẫu không được hỗ trợ có thể không chỉnh sửa được.",
+    "drawText": "Thêm văn bản",
+    "textOnPage": "Văn bản để thêm vào trang",
+    "passwordProtect": "Bảo vệ PDF",
+    "toolSignature": "Chữ ký",
+    "toolSelect": "Chọn",
+    "toolHighlight": "Đánh dấu",
+    "toolUnderline": "Gạch chân",
+    "toolStrikethrough": "Gạch ngang",
+    "toolTextBox": "Hộp văn bản",
+    "toolComment": "Bình luận",
+    "toolPencil": "Bút chì",
+    "toolRectangle": "Hình chữ nhật",
+    "toolCircle": "Vòng tròn",
+    "toolArrow": "Mũi tên",
+    "annotateDescription": "Đánh dấu các trang, thêm ghi chú và vẽ trực tiếp trên PDF ban đầu của bạn.",
+    "fillDescription": "Hoàn thành các trường PDF tương tác hoặc đặt văn bản trên biểu mẫu không tương tác.",
+    "signDescription": "Thêm chữ ký điện tử được vẽ, nhập hoặc tải lên PDF của bạn.",
+    "protectDescription": "Mã hóa PDF bằng mật khẩu mở và các hạn chế quyền tùy chọn.",
+    "unlockDescription": "Loại bỏ mật khẩu bảo vệ khi bạn biết mật khẩu của tài liệu."
+  },
+  "editor": {
+    "pageEditor": "Trình chỉnh sửa trang PDF",
+    "undo": "Hoàn tác",
+    "redo": "Làm lại",
+    "removeSignature": "Xóa chữ ký",
+    "selectHint": "Chọn và kéo chữ ký để định vị lại nó.",
+    "markHint": "Kéo qua vùng văn bản bạn muốn đánh dấu.",
+    "drawHint": "Kéo trên trang để vẽ.",
+    "placeHint": "Nhấp vào trang để đặt văn bản, nhận xét hoặc chữ ký của bạn.",
+    "rendering": "Đang hiển thị PDF…",
+    "loadingPreview": "Đang tải bản xem trước PDF…",
+    "previous": "Trước",
+    "page": "Trang {{page}} của {{total}}",
+    "next": "Tiếp theo"
+  },
+  "about": {
+    "title": "Giới thiệu về DocuFlow",
+    "description": "DocuFlow là một bộ công cụ năng suất PDF dựa trên trình duyệt tập trung. Nó được thiết kế để đơn giản hóa các tác vụ tài liệu hàng ngày trong khi vẫn giữ nội dung tài liệu trên thiết bị của người dùng.",
+    "local": "cục bộ theo mặc định",
+    "localDescription": "Chuyển đổi chạy trong bộ nhớ trình duyệt bằng cách sử dụng các thư viện JavaScript đã thiết lập.",
+    "noAccount": "Không có tài khoản",
+    "noAccountDescription": "Không có quy trình đăng ký hoặc tài khoản lưu trữ tài liệu cần thiết.",
+    "expandable": "Khả năng mở rộng",
+    "expandableDescription": "Mỗi công cụ được tách biệt phía sau một kiến trúc thành phần và dịch vụ có thể tái sử dụng."
+  },
+  "privacy": {
+    "title": "Chính sách bảo mật",
+    "description": "Hầu hết các công cụ DocuFlow đều xử lý tài liệu cục bộ trong trình duyệt của bạn. Dịch PDF trích xuất văn bản trong trình duyệt của bạn và gửi văn bản đó đến Google Cloud Translation thông qua máy chủ của trang web này để thực hiện bản dịch được yêu cầu. Bản thân PDF không được gửi đến nhà cung cấp dịch thuật.",
+    "storageTitle": "Lưu trữ tài liệu",
+    "storage": "Các tệp vẫn còn trong bộ nhớ trình duyệt khi một công cụ được mở. Chúng tôi không duy trì cơ sở dữ liệu tài liệu từ xa hoặc dịch vụ tải tài liệu lên. Để dịch, văn bản trích xuất sẽ được gửi đến Google Cloud Translation và được xử lý theo chính sách dữ liệu và điều khoản dịch vụ hiện hành của Google. Tải xuống",
+    "downloadsTitle": "Tệp tải xuống",
+    "downloads": "Các tệp được tạo dưới dạng dữ liệu cục bộ trong trình duyệt và có thể được tải trực tiếp xuống thiết bị của bạn.",
+    "thirdPartyTitle": "Dịch vụ của bên thứ ba",
+    "thirdParty": "Công cụ Translate PDF sử dụng Google Cloud Translation. Hiện không có dịch vụ OCR nào được sử dụng."
+  },
+  "errors": {
+    "processing": "Không thể hoàn thành thao tác. Vui lòng thử lại.",
+    "pleaseSelectPdf": "Vui lòng chọn tệp PDF.",
+    "pdfTooLarge": "PDF này lớn hơn giới hạn 100 MB.",
+    "choosePdf": "Vui lòng chọn tệp PDF.",
+    "passwordProtectedUnlock": "PDF này được bảo vệ bằng mật khẩu. Sử dụng Mở khóa PDF trước.",
+    "pdfInvalid": "PDF này không hợp lệ, bị hỏng hoặc không thể mở được.",
+    "formInspect": "Không thể kiểm tra biểu mẫu PDF này. XFA hoặc các trường biểu mẫu không được hỗ trợ có thể không chỉnh sửa được.",
+    "alreadyProtected": "PDF này đã được bảo vệ bằng mật khẩu. Mở khóa nó trước khi áp dụng mật khẩu mới.",
+    "pdfInvalidCorrupted": "PDF này không hợp lệ hoặc bị hỏng.",
+    "validPdf": "Tệp này không phải là PDF hợp lệ.",
+    "notPasswordProtected": "PDF này không được bảo vệ bằng mật khẩu.",
+    "unsupportedEncryptionUnlock": "PDF này sử dụng mã hóa không được hỗ trợ. Nó không thể được mở khóa trong trình duyệt này.",
+    "incorrectPassword": "Mật khẩu không đúng.",
+    "damagedEncryption": "PDF này sử dụng định dạng mã hóa không được hỗ trợ hoặc bị hỏng.",
+    "couldNotUnlock": "Mật khẩu không thể mở khóa PDF này.",
+    "noPdfPages": "PDF này không chứa bất kỳ trang nào.",
+    "preservePages": "Không thể bảo toàn tất cả các trang khi xóa mật khẩu PDF này.",
+    "previewRender": "Không thể hiển thị bản xem trước trang PDF.",
+    "unlockRetry": "PDF này được bảo vệ bằng mật khẩu. Vui lòng mở khóa và thử lại.",
+    "exportPage": "Chọn ít nhất một trang để xuất.",
+    "enterRanges": "Nhập một hoặc nhiều số trang hoặc phạm vi.",
+    "invalidRange": "{{range}} không phải là số trang hoặc phạm vi trang hợp lệ.",
+    "pageRangeBounds": "Phạm vi trang phải nằm trong khoảng từ 1 đến {{count}}.",
+    "enterRangeGroup": "Nhập ít nhất một phạm vi trang, chẳng hạn như 1-3; 4-6. Các trang",
+    "waitForOperation": "Đợi thao tác PDF hiện tại kết thúc trước khi chọn tệp khác.",
+    "atLeastOnePage": "Nhập kích thước nhóm trang tối thiểu là 1. Bản dịch",
+    "selectPagesExtract": "Chọn trang hoặc nhập phạm vi trang để trích xuất.",
+    "couldNotOpen": "Không thể mở PDF này.",
+    "exportRemaining": "Ít nhất một trang phải còn lại trong PDF đã xuất.",
+    "zipReady": "Kho lưu trữ ZIP của bạn đã sẵn sàng để tải xuống.",
+    "pdfReady": "PDF của bạn đã sẵn sàng để tải xuống.",
+    "translationNotConfigured": "chưa được định cấu hình. Quản trị viên trang web phải đặt GOOGLE_TRANSLATE_API_KEY trên máy chủ dịch thuật.",
+    "translationTooManyRequests": "Quá nhiều yêu cầu dịch thuật. Vui lòng đợi một phút và thử lại.",
+    "translationFailed": "Dịch vụ dịch thuật không thể dịch tài liệu này.",
+    "translationServerOffline": "Không thể truy cập dịch vụ dịch thuật. Kiểm tra xem máy chủ dịch có đang chạy không."
+  }
+}

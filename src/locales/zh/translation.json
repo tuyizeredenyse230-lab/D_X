@@ -1,0 +1,746 @@
+{
+    "nav":  {
+                "home":  "首页",
+                "allTools":  "所有 PDF 工具",
+                "pdfConverter":  "PDF 转换器",
+                "about":  "关于 DocuFlow",
+                "privacy":  "隐私政策",
+                "moreTools":  "更多 PDF 工具",
+                "searchTools":  "搜索PDF 工具",
+                "toggleMenu":  "切换菜单",
+                "annotate":  "注释 PDF",
+                "fillForm":  "填写 PDF 表单",
+                "sign":  "签名 PDF",
+                "protect":  "保护PDF",
+                "unlock":  "解锁 PDF",
+                "language":  "选择语言",
+                "primary":  "主导航",
+                "ai":  "人工智能",
+                "pdfSoftware":  "PDF软件",
+                "pdfOnlineTools":  "PDF在线工具",
+                "utilities":  "实用工具",
+                "resources":  "资源"
+            },
+    "megaMenu": {
+        "aiIntro": "帮助您处理PDF文档的智能工具。",
+        "softwareTitle": "软件",
+        "featuresTitle": "功能",
+        "categories": {
+            "convert": "转换 PDF",
+            "organize": "整理PDF",
+            "edit": "编辑PDF",
+            "compress": "压缩和优化",
+            "security": "PDF 安全性",
+            "forms": "PDF 表单",
+            "translate": "翻译 PDF"
+        },
+        "platforms": {
+            "windows": {
+                "title": "DocuFlow Windows 版",
+                "description": "适用于Windows的强大PDF工具，用于编辑、转换和管理文档。"
+            },
+            "macos": {
+                "title": "DocuFlow macOS 版",
+                "description": "适用于 Mac 用户的专业 PDF 工作流程。"
+            },
+            "ios": {
+                "title": "DocuFlow iOS 版",
+                "description": "在iPhone和iPad上管理和编辑PDF文档。"
+            },
+            "android": {
+                "title": "DocuFlow Android 版",
+                "description": "在Android上访问PDF编辑和转换工具。"
+            }
+        },
+        "ai": {
+            "chatPdf": {
+                "title": "与 PDF 聊天",
+                "description": "使用 AI 与 PDF 文档对话，提出问题并立即获得答案。"
+            },
+            "pdfEditor": {
+                "title": "AI PDF编辑器",
+                "description": "使用人工智能驱动的编辑工具编辑和改进 PDF 文档。"
+            },
+            "pdfCopilot": {
+                "title": "PDF 智能助手",
+                "description": "您与文档交互的智能PDF助手。"
+            },
+            "pdfSummarizer": {
+                "title": "AI PDF摘要器",
+                "description": "将长PDF文档总结为清晰简洁的信息。"
+            },
+            "pdfTranslator": {
+                "title": "AI PDF翻译器",
+                "description": "将PDF文档翻译成多种语言。"
+            }
+        },
+        "features": {
+            "editPdf": "编辑PDF",
+            "convertPdf": "转换 PDF",
+            "organizePdf": "整理PDF",
+            "ocrPdf": "PDF 文字识别（OCR）",
+            "readPdf": "阅读 PDF"
+        },
+        "online": {
+            "pdfToJpg": "PDF 转 JPG",
+            "pdfToExcel": "PDF 转 Excel",
+            "excelToPdf": "Excel 转 PDF",
+            "pdfToPowerpoint": "PDF 到 PowerPoint",
+            "powerpointToPdf": "PowerPoint 转 PDF",
+            "pdfToPng": "PDF 转 PNG",
+            "pngToPdf": "PNG 转 PDF",
+            "pdfToText": "PDF 转文本",
+            "textToPdf": "文本到PDF",
+            "pdfToHtml": "PDF 转 HTML",
+            "htmlToPdf": "HTML 转 PDF",
+            "organizePages": "整理 PDF 页面",
+            "addText": "将文本添加到 PDF",
+            "addImages": "将图像添加到 PDF",
+            "highlightPdf": "高亮 PDF",
+            "watermarkPdf": "添加水印",
+            "cropPdf": "裁剪 PDF",
+            "pageNumbers": "添加页码",
+            "drawPdf": "在PDF上绘图",
+            "repairPdf": "修复 PDF",
+            "flattenPdf": "拼合PDF",
+            "optimizePdf": "优化PDF",
+            "redactPdf": "隐藏 PDF 中的敏感信息",
+            "encryptPdf": "加密 PDF",
+            "removePdfPassword": "删除PDF密码",
+            "createForms": "创建 PDF 表单",
+            "editForms": "编辑 PDF 表单",
+            "signForms": "签署 PDF 表单",
+            "translateEnglish": "将 PDF 翻译为英语",
+            "translateFrench": "将 PDF 翻译为法语",
+            "translateKinyarwanda": "将 PDF 翻译为卢旺达语",
+            "translateSwahili": "将 PDF 翻译为斯瓦希里语"
+        },
+        "utilities": {
+            "comparePdf": {
+                "title": "比较PDF",
+                "description": "比较两个PDF文档并找出差异。"
+            },
+            "countPages": {
+                "title": "PDF 页数",
+                "description": "快速统计PDF文档中的页数。"
+            },
+            "extractImages": {
+                "title": "从 PDF 中提取图像",
+                "description": "从PDF文档中提取图片和图像。"
+            },
+            "extractText": {
+                "title": "从 PDF 中提取文本",
+                "description": "从PDF文件中提取可读文本。"
+            },
+            "metadata": {
+                "title": "PDF元数据查看器",
+                "description": "查看PDF文档属性和元数据。"
+            },
+            "pageNumbering": {
+                "title": "PDF 页码",
+                "description": "向PDF文档添加页码。"
+            },
+            "fileInfo": {
+                "title": "PDF文件信息",
+                "description": "查看PDF文件大小、页数和属性。"
+            },
+            "pdfToZip": {
+                "title": "PDF 至 ZIP",
+                "description": "将 PDF 相关文件打包到 ZIP 档案中。"
+            },
+            "zipToPdf": {
+                "title": "ZIP 到 PDF",
+                "description": "从 ZIP 档案中提取 PDF 文件。"
+            }
+        },
+        "resources": {
+            "about": {
+                "title": "关于DocuFlow",
+                "description": "了解 DocuFlow 和我们的使命。"
+            },
+            "howToUse": {
+                "title": "DocuFlow的使用方法",
+                "description": "逐步学习如何使用我们的PDF工具。"
+            },
+            "tutorials": {
+                "title": "PDF教程",
+                "description": "探索使用 PDF 的教程和指南。"
+            },
+            "help": {
+                "title": "帮助中心",
+                "description": "查找有关 DocuFlow. 的帮助和解答"
+            },
+            "faq": {
+                "title": "常见问题",
+                "description": "查找常见问题的答案。"
+            },
+            "contact": {
+                "title": "联系我们",
+                "description": "与 DocuFlow 团队联系。"
+            },
+            "privacy": {
+                "title": "隐私政策",
+                "description": "了解 DocuFlow 如何处理用户隐私。"
+            },
+            "terms": {
+                "title": "服务条款",
+                "description": "阅读使用 DocuFlow. 的条款和条件"
+            },
+            "blog": {
+                "title": "博客",
+                "description": "阅读新闻、更新和 PDF 生产力提示。"
+            }
+        },
+        "comingSoonLabel": "即将推出",
+        "comingSoonDescription": "我们将在准备好后更新此页面。",
+        "notFoundLabel": "页面未找到",
+        "notFoundTitle": "我们找不到此页面。",
+        "notFoundDescription": "页面可能已移动或地址可能不正确。"
+    },
+    "meta":  {
+                 "title":  "DocuFlow - PDF 工具",
+                 "description":  "使用 DocuFlow 转换、压缩、翻译和管理 PDF 文档。"
+             },
+    "home":  {
+                 "eyebrow":  "现代文档工作区",
+                 "titleStart":  "您需要的所有 PDF 工具",
+                 "titleEnd":  "尽在一处",
+                 "description":  "使用一组基于浏览器的集中工具快速转换、压缩、翻译和管理您的 PDF 文档。",
+                 "searchPlaceholder":  "搜索 PDF 工具...",
+                 "findTool":  "查找工具",
+                 "localPrivacy":  "大多数 ZXQTERM0006ZXQ 工具在您的设备上本地处理文件",
+                 "secure":  "安全",
+                 "fast":  "快速转换",
+                 "popular":  "热门工具",
+                 "toolSectionTitle":  "您所需的一切尽在其中",
+                 "toolSectionDescription":  "专为日常文档工作而构建的快速、简单的工具。",
+                 "whyChoose":  "为什么选择我们",
+                 "benefitsTitle":  "专为更简单的文档体验而打造",
+                 "howItWorks":  "工作原理",
+                 "stepsTitle":  "三个步骤。一个干净的结果。",
+                 "benefits":  {
+                                  "free":  [
+                                               "免费 PDF 工具",
+                                               "免费使用基本文档工具。"
+                                           ],
+                                  "account":  [
+                                                  "无需帐户",
+                                                  "无需注册即可立即开始工作。"
+                                              ],
+                                  "local":  [
+                                                "本地处理",
+                                                "您的文档保留在您的浏览器中。"
+                                            ],
+                                  "simple":  [
+                                                 "简单的界面",
+                                                 "清晰的控制和简单、集中的工作流程。"
+                                             ],
+                                  "fast":  [
+                                               "快速工作流程",
+                                               "在几秒钟内处理文件，无需服务器等待。"
+                                           ],
+                                  "private":  [
+                                                  "注重隐私",
+                                                  "大多数工具在本地运行；翻译将提取的文本发送给其提供者。"
+                                              ]
+                              },
+                 "steps":  [
+                               [
+                                   "选择您的文档",
+                                   "从您的设备上传 PDF、JPG 或 DOCX 文件。"
+                               ],
+                               [
+                                   "浏览器中的处理",
+                                   "选择设置并让本地工具完成工作。"
+                               ],
+                               [
+                                   "下载结果",
+                                   "将完成的文件直接保存到您的设备。"
+                               ]
+                           ]
+             },
+    "tools":  {
+                  "pdfToWord":  [
+                                    "PDF 到 Word",
+                                    "将 PDF 文本转换为可编辑的 Word 文档。"
+                                ],
+                  "translatePdf":  [
+                                       "翻译 PDF",
+                                       "将 PDF 文本翻译成另一种语言并下载新的 PDF。"
+                                   ],
+                  "jpgToPdf":  [
+                                   "JPG 至 PDF",
+                                   "将 JPG 图像转换为一个有组织的 PDF 文件。"
+                               ],
+                  "compressPdf":  [
+                                      "压缩 PDF",
+                                      "减小 PDF 大小，同时保留有用的质量。"
+                                  ],
+                  "mergePdf":  [
+                                   "合并 PDF",
+                                   "按您的首选顺序组合多个 PDF。"
+                               ],
+                  "wordToPdf":  [
+                                    "Word 到 PDF",
+                                    "从本地 DOCX 文档创建 PDF。"
+                                ],
+                  "splitPdf":  [
+                                   "拆分 PDF",
+                                   "将文档拆分为页面范围或单个文件。"
+                               ],
+                  "rotatePdf":  [
+                                    "旋转 PDF 页面",
+                                    "旋转所选页面并保持其原始质量。"
+                                ],
+                  "deletePdf":  [
+                                    "删除 PDF 页面",
+                                    "从 PDF 文档中删除不需要的页面。"
+                                ],
+                  "extractPdf":  [
+                                     "提取 PDF 页面",
+                                     "将选定的页面或范围保存到新的 PDF。"
+                                 ],
+                  "reorderPdf":  [
+                                     "重新排序 PDF 页面",
+                                     "按新顺序排列 PDF 页面。"
+                                 ],
+                  "annotatePdf":  [
+                                      "注释 PDF",
+                                      "在 PDF 页面上突出显示、绘制和添加注释。"
+                                  ],
+                  "fillPdf":  [
+                                  "填写 PDF 表单",
+                                  "完成交互字段或将文本添加到 PDF。"
+                              ],
+                  "signPdf":  [
+                                  "签名 PDF",
+                                  "添加绘制、键入或上传的电子签名。"
+                              ],
+                  "protectPdf":  [
+                                     "保护PDF",
+                                     "使用密码和权限加密您的 PDF。"
+                                 ],
+                  "unlockPdf":  [
+                                    "解锁 PDF",
+                                    "使用正确的密码解除保护。"
+                                ]
+              },
+    "footer":  {
+                   "description":  "直接在浏览器中运行的简单、私有文档工具。",
+                   "tools":  "PDF 工具",
+                   "company":  "公司",
+                   "about":  "关于",
+                   "privacy":  "隐私政策",
+                   "terms":  "使用条款",
+                   "copyright":  "© {{year}} DocuFlow。版权所有。"
+               },
+    "common":  {
+                   "home":  "首页",
+                   "openTool":  "打开工具",
+                   "dropFiles":  "将您的文件放在这里",
+                   "clickBrowse":  "或点击浏览",
+                   "browseFiles":  "浏览文件",
+                   "filesStayLocal":  "您的文件保留在您的设备上",
+                   "dropPdf":  "将您的 PDF 放在这里",
+                   "dropAnotherPdf":  "将另一个 PDF 拖放到此处",
+                   "choosePdfDevice":  "或从您的设备中选择一个 PDF（最多 100 MB）",
+                   "chooseFilesDevice":  "或从您的设备中选择一个文件",
+                   "choosePdf":  "选择 PDF 文件",
+                   "reset":  "重置",
+                   "resetAll":  "重置所有",
+                   "backHome":  "返回首页",
+                   "download":  "下载文件",
+                   "processing":  "处理中...",
+                   "loading":  "正在加载...",
+                   "page":  "页面 {{number}}",
+                   "pages":  "{{count}} 页",
+                   "originalSize":  "原始尺寸",
+                   "compressedSize":  "压缩尺寸",
+                   "color":  "颜色",
+                   "textSize":  "文字尺寸",
+                   "textColor":  "文字颜色",
+                   "selectAll":  "选择全部",
+                   "clearSelection":  "清除选择",
+                   "cancel":  "取消",
+                   "confirmDelete":  "确认删除",
+                   "pageRangePlaceholder":  "1-3, 5, 8-10",
+                   "moveUp":  "向上移动",
+                   "moveDown":  "下移",
+                   "pdfPreview":  "PDF 预览",
+                   "usLetter":  "Letter",
+                   "original":  "原始",
+                   "privateTitle":  "设计私有",
+                   "privateDescription":  "处理发生在您的浏览器本地。没有上传任何文档。",
+                   "removeFile":  "删除 {{filename}}",
+                   "uploadRejected":  "一个或多个文件被拒绝。每个文件必须有效且小于 100 MB。",
+                   "homeBreadcrumb":  "首页"
+               },
+    "toolShell":  {
+                      "breadcrumbHome":  "首页"
+                  },
+    "toolPages":  {
+                      "pdfToWord":  [
+                                        "将 PDF 文本提取到可编辑的 DOCX 文档中。",
+                                        "提取文本",
+                                        "转换完成。扫描的 PDF 可能不包含可提取的文本。",
+                                        "无法转换此 PDF。",
+                                        "转换...",
+                                        "转换为Word",
+                                        "已知限制：",
+                                        "不包括 OCR。复杂的布局、表格、图像和字体可能无法准确保留。"
+                                    ],
+                      "jpgToPdf":  [
+                                       "按照您选择的顺序将 JPG 图像合并为单个 PDF。",
+                                       "图片 {{number}}",
+                                       "向上移动",
+                                       "下移",
+                                       "消除",
+                                       "页面尺寸",
+                                       "方向",
+                                       "图像适合",
+                                       "肖像",
+                                       "风景",
+                                       "包含",
+                                       "封面",
+                                       "建筑 PDF",
+                                       "您的 PDF 已准备就绪。",
+                                       "无法创建 PDF。",
+                                       "正在创建...",
+                                       "转换为 PDF",
+                                       "重置所有",
+                                       "Letter",
+                                       "原始"
+                                   ],
+                      "compressPdf":  [
+                                          "通过浏览器本地优化减少文件大小。",
+                                          "压缩级别",
+                                          "低",
+                                          "快速清理，视觉变化最小",
+                                          "中",
+                                          "平衡的尺寸和质量",
+                                          "高",
+                                          "结果较小，图像质量较低",
+                                          "正在压缩 PDF",
+                                          "正在压缩...",
+                                          "压缩 PDF",
+                                          "无法压缩此 PDF。",
+                                          "减少了 {{size}} ({{percent}}%)。",
+                                          "压缩完成，但结果是{{size}} 比原来大。原来的可能已经被优化了。"
+                                      ],
+                      "mergePdf":  [
+                                       "组合多个 PDF，同时保留每个文件内的页面顺序。",
+                                       "正在合并 PDFs",
+                                       "正在合并...",
+                                       "合并 PDFs",
+                                       "已成功合并（{{count}} 页面）。",
+                                       "无法合并这些 PDF 文件。",
+                                       "重置",
+                                       "{{size}} · {{count}} 页面"
+                                   ],
+                      "wordToPdf":  [
+                                        "完全在浏览器中将 DOCX 文档转换为 PDF。",
+                                        "文档已选择并准备好进行本地转换。",
+                                        "上传后将出现文档预览。",
+                                        "已创建渲染文档",
+                                        "PDF。某些不受支持的 DOCX 格式可能有所不同。",
+                                        "您的 PDF 已准备就绪。",
+                                        "无法转换此 DOCX 文件。",
+                                        "转换...",
+                                        "转换为 PDF",
+                                        "格式说明：",
+                                        "支持段落、标题、表格和图像，其中 Mammoth 可以解释它们。高级布局可能有所不同。"
+                                    ],
+                      "split":  [
+                                    "将 PDF 拆分为页面范围、相等的组或单个页面。"
+                                ],
+                      "rotate":  [
+                                     "旋转选定的页面并永久保存新方向。"
+                                 ],
+                      "delete":  [
+                                     "从 PDF 选择并删除页面，同时保持其余部分完好无损。"
+                                 ],
+                      "extract":  [
+                                      "将选定的页面或自定义页面范围保存为新的 PDF。"
+                                  ],
+                      "reorder":  [
+                                      "按新顺序排列 PDF 页面。"
+                                  ],
+                      "filePageCount":  "{{size}} · {{count}} 页面",
+                      "loadingPdfPages":  "加载 PDF 页面",
+                      "splitPdf":  "拆分 PDF",
+                      "applyRotation":  "应用旋转",
+                      "exportPdf":  "导出 PDF",
+                      "extractPages":  "提取页面",
+                      "exportReorderedPdf":  "导出重新排序的 PDF",
+                      "processing":  "处理中...",
+                      "reset":  "重置",
+                      "deleteKeepPage":  "导出前至少选择要保留的一页。",
+                      "markedForDeletion":  "将被删除",
+                      "pageRanges":  "页面范围",
+                      "everyPage":  "每一页",
+                      "equalGroups":  "相等的页面组",
+                      "splitMethod":  "拆分方法",
+                      "rangeHelp":  "范围（在文档之间使用分号或换行符）",
+                      "pagesPerDocument":  "每个文档的页面",
+                      "preview":  "预览： {{count}} 文档",
+                      "part":  "部分 {{number}}：{{pages}}",
+                      "selectedPageCount":  "{{count}} 已选择页数",
+                      "selectedCountRemaining":  "{{selected}} 已选择 · 剩余 {{remaining}} 页数",
+                      "rotateLeft":  "向左旋转",
+                      "rotateRight":  "向右旋转",
+                      "clockwise":  "{{degrees}}° 顺时针",
+                      "deleteSelected":  "删除所选",
+                      "confirmDeleteMessage":  "删除 {{count}} 所选页面？此操作无法撤消。",
+                      "customPageRanges":  "自定义页面范围",
+                      "extractSeparately":  "单独提取每个选定页面",
+                      "zipIndividual":  "将各个 PDF 一起下载为 ZIP 文件。",
+                      "reorderHint":  "拖放页面，或使用向上/向下箭头设置新顺序。",
+                      "newSequence":  "新序列：",
+                      "dropPdfBrowse":  "或点击浏览",
+                      "noPagesRemain":  "导出的 PDF 中必须至少保留一页。",
+                      "selectPagesToExtract":  "选择页面或输入要提取的页面范围。",
+                      "readyZip":  "您的 ZIP 存档已准备好下载。",
+                      "readyPdf":  "您的 PDF 已准备好下载。",
+                      "selectedOrientation":  "已更新选定的页面方向。导出以应用旋转。",
+                      "markedDeleted":  "{{count}} 页面标记为删除。导出以保存更改。",
+                      "waitForProcessing":  "等待当前 PDF 操作完成，然后再选择另一个文件。",
+                      "fileTooLarge":  "此文件大于 100 MB 限制。",
+                      "invalidPdf":  "请选择有效的 PDF 文件。",
+                      "couldNotOpen":  "无法打开此 PDF。",
+                      "enterRangeGroup":  "输入至少一个页面范围，例如1-3； 4-6。",
+                      "pagePreviewLabel":  "PDF 页数",
+                      "confirmDeleteTitle":  "确认页面删除",
+                      "rotationControls":  "旋转控制",
+                      "applyingRotations":  "应用旋转",
+                      "creatingFiles":  "创建 PDF 文件",
+                      "documentsIncluded":  "已包含 {{count}} 个文档。"
+                  },
+    "translate":  {
+                      "title":  "翻译 PDF",
+                      "description":  "翻译 PDF 中的可选文本并创建新的翻译文档。",
+                      "dropPdf":  "在此处放置 PDF",
+                      "chooseDevice":  "或从您的设备中选择一个文件",
+                      "choosePdf":  "选择 PDF 文件",
+                      "infoTitle":  "翻译您的文档",
+                      "infoDescription":  "在您的浏览器中提取文本并将其发送到翻译服务。您的原始 PDF 从未上传。",
+                      "from":  "翻译自",
+                      "to":  "翻译为",
+                      "autoDetect":  "自动检测",
+                      "swap":  "交换语言",
+                      "chooseSourceToSwap":  "选择要交换的源语言",
+                      "differentLanguages":  "选择两种不同的语言来翻译此 PDF。",
+                      "checkExtract":  "检查 PDF 并提取可选文本",
+                      "translating":  "翻译提取的文本",
+                      "creating":  "创建翻译的 PDF",
+                      "progress":  "总体进度",
+                      "complete":  "翻译完成。下载前查看预览。",
+                      "detected":  "检测到的源语言：{{language}}。",
+                      "previewLabel":  "翻译后的 PDF 预览",
+                      "previewHeading":  "翻译后的文档预览",
+                      "previewNote":  "PDF 是根据翻译文本重建的。保留页面大小和顺序；复杂的格式可能会有所不同。",
+                      "download":  "下载已翻译的 PDF",
+                      "another":  "翻译另一个 PDF",
+                      "limitationsTitle":  "开始之前：",
+                      "limitations":  "扫描的页面需要 OCR，但不包括在内。使用支持 Unicode 的浏览器字体重新创建基于文本的页面；不保留原始插图和复杂布局，并且输出中的翻译文本不可选。",
+                      "scanOnly":  "未找到可选择的文本。这似乎是扫描的 PDF； OCR 在此工具中不可用。",
+                      "partialScan":  "某些页面无法翻译，因为找不到可选择的文本（页面 {{pages}}）。这些可能是扫描页； OCR 不可用，因此包含占位符文本。",
+                      "privacy":  "您的 PDF 保留在浏览器中。提取的文本通过本网站的翻译服务器发送到 Google Cloud Translation。",
+                      "processingError":  "无法翻译 PDF。请尝试另一个文件。",
+                      "fileNotPdf":  "该文件不是 PDF。选择 PDF 文档以继续。",
+                      "fileEmpty":  "此 PDF 文件为空。选择另一个文档。",
+                      "fileTooLarge":  "此 PDF 大于 100 MB 文件限制。",
+                      "badPdf":  "此 PDF 无效、已损坏或无法打开。",
+                      "passwordPdf":  "该 PDF 受密码保护。翻译前将其解锁。",
+                      "serverOffline":  "无法连接翻译服务。检查翻译服务器是否正在运行。",
+                      "providerError":  "翻译服务无法翻译此文档。",
+                      "incomplete":  "翻译服务返回不完整的结果。",
+                      "invalidResult":  "翻译服务返回无效结果。",
+                      "mismatch":  "翻译的页面与源 PDF 不匹配。",
+                      "untranslatedPage":  "无法从此扫描页面提取可选择的文本。 OCR 不可用，因此该页面未翻译。"
+                  },
+    "advanced":  {
+                     "signatureMethod":  "签名创建方法",
+                     "draw":  "抽签",
+                     "type":  "类型",
+                     "upload":  "上传",
+                     "drawSignature":  "抽签签名",
+                     "clearSignature":  "清除签名",
+                     "typeSignature":  "输入签名",
+                     "yourName":  "您的姓名",
+                     "signatureStyle":  "签名样式",
+                     "chooseSignatureImage":  "选择 PNG 或 JPEG 签名图像（最大 10 MB）",
+                     "signatureReady":  "签名准备就绪 — 选择“放置签名”，然后单击 PDF。",
+                     "selectOption":  "选择一个选项",
+                     "unsupportedField":  "{{name}} — 此字段类型无法在浏览器中填写。",
+                     "hide":  "隐藏",
+                     "show":  "显示",
+                     "backHome":  "返回首页",
+                     "pdfSelected":  "{{size}} · PDF 选定",
+                     "annotationTools":  "注释工具",
+                     "comment":  "注释",
+                     "text":  "文本",
+                     "writeNote":  "写入注释",
+                     "placeText":  "键入要放置在页面上的文本",
+                     "createSignature":  "创建您的电子签名",
+                     "placeSignature":  "放置签名",
+                     "moveResize":  "移动/调整大小",
+                     "addSigningDate":  "在签名旁边添加签名日期",
+                     "signingDate":  "签名日期",
+                     "signatureDisclaimer":  "此处创建的电子签名不是基于证书或经过合法验证的数字签名。",
+                     "completeFields":  "完整表单字段",
+                     "detectingFields":  "正在检测表单字段...",
+                     "noFields":  "未检测到交互字段。在下面输入文本并单击页面以定位它。",
+                     "textToAdd":  "要添加到页面的文本",
+                     "clickToPlace":  "键入文本，然后单击 PDF 页面",
+                     "annotatePreview":  "注释您的 PDF",
+                     "placeSignaturePreview":  "放置您的签名",
+                     "pdfPreview":  "PDF 预览",
+                     "active":  "活动：{{tool}}",
+                     "clickToPlaceText":  "单击页面放置文本",
+                     "processedDocument":  "已处理文档",
+                     "originalDocument":  "原始文档",
+                     "openingPassword":  "设置开启密码",
+                     "passwordInstructions":  "至少 8 个字符，包含大小写字母和数字。密码在本地处理并且从不记录。",
+                     "password":  "密码",
+                     "confirmPassword":  "确认密码",
+                     "passwordMismatch":  "密码不匹配。",
+                     "passwordLength":  "至少 8 个字符",
+                     "passwordUpper":  "大写字母",
+                     "passwordLower":  "小写字母",
+                     "passwordNumber":  "数字",
+                     "restrictPermissions":  "限制文档权限",
+                     "allowPrinting":  "允许打印",
+                     "allowCopying":  "允许复制文本和图像",
+                     "allowEditing":  "允许编辑",
+                     "permissionDisclaimer":  "权限限制由遵守 PDF 标准的 PDF 阅读器强制执行；它们不能替代控制对共享文件的访问。",
+                     "existingPassword":  "输入现有密码",
+                     "authorizedUnlock":  "仅可以处理您有权解锁的文档。该工具验证密码；它不会绕过未知密码。",
+                     "pdfPassword":  "PDF 密码",
+                     "xfaNote":  "如果 PDF 使用不受支持的 XFA 字段，则此浏览器无法填写它们。某些字段外观在其他 PDF 查看器中可能有所不同。",
+                     "processingLocal":  "本地处理 PDF",
+                     "resultPreview":  "处理后的文档预览",
+                     "processing":  "处理…",
+                     "saveAnnotations":  "保存注释",
+                     "saveFilled":  "保存填写的 PDF",
+                     "saveSigned":  "保存签名PDF",
+                     "encrypt":  "加密 PDF",
+                     "unlock":  "解锁 PDF",
+                     "protectComplete":  "您的 PDF 已加密。将密码保存在安全的地方；无法从此文件中恢复。",
+                     "unlockComplete":  "PDF 密码已验证并删除。",
+                     "signComplete":  "您的电子签名已添加。这不是基于证书的数字签名。",
+                     "fillComplete":  "您的表单更改已准备好预览和下载。",
+                     "annotateComplete":  "您的注释已准备好预览和下载。",
+                     "couldNotProcess":  "无法处理此 PDF。",
+                     "drawSignatureMethod":  "抽签签名",
+                     "removeSignature":  "删除签名",
+                     "signatureDrawHint":  "在页面上拖动进行绘制。",
+                     "signatureSelectHint":  "选择并拖动签名以重新定位它。",
+                     "signatureMarkHint":  "在要标记的文本区域上拖动。",
+                     "signaturePlaceHint":  "单击页面以放置您的文本、评论或签名。",
+                     "enterCommentBeforePlacing":  "发表评论前输入评论。",
+                     "enterTextBeforePlacing":  "放置前输入文本。",
+                     "createSignatureBeforePlacing":  "在放置签名之前创建或上传签名。",
+                     "rendering":  "渲染 PDF…",
+                     "loadingPreview":  "加载 PDF 预览…",
+                     "undo":  "撤消",
+                     "redo":  "重做",
+                     "previous":  "上一页",
+                     "next":  "下一页",
+                     "pageOf":  "{{total}} 的 {{page}} 页",
+                     "signatureUploadError":  "选择小于 10 MB 的 PNG 或 JPEG 图像。",
+                     "signatureReadError":  "无法读取签名图像。",
+                     "formInspectError":  "无法检查此 PDF 表单。",
+                     "formInspectXfaError":  "无法检查此 PDF 表单。 XFA 或不受支持的表单字段可能无法编辑。",
+                     "drawText":  "添加文字",
+                     "textOnPage":  "要添加到页面的文本",
+                     "passwordProtect":  "保护PDF",
+                     "toolSignature":  "签名",
+                     "toolSelect":  "选择",
+                     "toolHighlight":  "高亮显示",
+                     "toolUnderline":  "下划线",
+                     "toolStrikethrough":  "删除线",
+                     "toolTextBox":  "文本框",
+                     "toolComment":  "评论",
+                     "toolPencil":  "铅笔",
+                     "toolRectangle":  "长方形",
+                     "toolCircle":  "圆圈",
+                     "toolArrow":  "箭头",
+                     "annotateDescription":  "标记页面、添加注释并直接在原始 PDF 上绘图。",
+                     "fillDescription":  "完成交互式 PDF 字段或将文本放置在非交互式表单上。",
+                     "signDescription":  "将绘制、键入或上传的电子签名添加到您的 PDF。",
+                     "protectDescription":  "使用打开密码和可选的权限限制来加密 PDF。",
+                     "unlockDescription":  "当您知道文档的密码时，请删除密码保护。"
+                 },
+    "editor":  {
+                   "pageEditor":  "PDF 页面编辑器",
+                   "undo":  "撤消",
+                   "redo":  "重做",
+                   "removeSignature":  "删除签名",
+                   "selectHint":  "选择并拖动签名以重新定位它。",
+                   "markHint":  "在要标记的文本区域上拖动。",
+                   "drawHint":  "在页面上拖动进行绘制。",
+                   "placeHint":  "单击页面以放置您的文本、评论或签名。",
+                   "rendering":  "渲染 PDF…",
+                   "loadingPreview":  "加载 PDF 预览…",
+                   "previous":  "上一页",
+                   "page":  "{{total}} 的 {{page}} 页",
+                   "next":  "下一页"
+               },
+    "about":  {
+                  "title":  "关于 DocuFlow",
+                  "description":  "DocuFlow 是一套基于浏览器的 PDF 生产力工具。它旨在简化日常文档任务，同时将文档内容保留在用户设备上。",
+                  "local":  "默认情况下为本地",
+                  "localDescription":  "转换使用已建立的 JavaScript 库在浏览器内存中运行。",
+                  "noAccount":  "无账户",
+                  "noAccountDescription":  "无注册流程或所需文档存储账户。",
+                  "expandable":  "可扩展",
+                  "expandableDescription":  "每个工具都隔离在可重用组件和服务架构后面。"
+              },
+    "privacy":  {
+                    "title":  "隐私政策",
+                    "description":  "大多数 DocuFlow 工具在浏览器中本地处理文档。翻译 PDF 在浏览器中提取文本，并通过该站点的服务器将该文本发送到 Google Cloud Translation 以执行请求的翻译。 PDF 本身不会发送给翻译提供商。",
+                    "storageTitle":  "文档存储",
+                    "storage":  "当工具打开时，文件保留在浏览器内存中。我们不维护远程文档数据库或文档上传服务。为了进行翻译，提取的文本将发送至 Google Cloud Translation 并根据 Google 的适用服务条款和数据政策进行处理。",
+                    "downloadsTitle":  "下载",
+                    "downloads":  "生成的文件被创建为本地浏览器 blob，并且可以直接下载到您的设备。",
+                    "thirdPartyTitle":  "第三方服务",
+                    "thirdParty":  "翻译 PDF 工具使用 Google Cloud Translation。当前没有使用 OCR 服务。"
+                },
+    "errors":  {
+                   "processing":  "操作无法完成。请再试一次。",
+                   "pleaseSelectPdf":  "请选择 PDF 文件。",
+                   "pdfTooLarge":  "此 PDF 大于 100 MB 限制。",
+                   "choosePdf":  "请选择 PDF 文件。",
+                   "passwordProtectedUnlock":  "该 PDF 受密码保护。首先使用解锁 PDF。",
+                   "pdfInvalid":  "此 PDF 无效、已损坏或无法打开。",
+                   "formInspect":  "无法检查此 PDF 表单。 XFA 或不受支持的表单字段可能无法编辑。",
+                   "alreadyProtected":  "此 PDF 已受密码保护。在应用新密码之前将其解锁。",
+                   "pdfInvalidCorrupted":  "此 PDF 无效或已损坏。",
+                   "validPdf":  "该文件不是有效的 PDF。",
+                   "notPasswordProtected":  "该 PDF 不受密码保护。",
+                   "unsupportedEncryptionUnlock":  "此 PDF 使用不受支持的加密。无法在此浏览器中解锁。",
+                   "incorrectPassword":  "密码错误。",
+                   "damagedEncryption":  "此 PDF 使用不支持的加密格式或已损坏。",
+                   "couldNotUnlock":  "该密码无法解锁此 PDF。",
+                   "noPdfPages":  "此 PDF 不包含任何页面。",
+                   "preservePages":  "删除此 PDF 密码时无法保留所有页面。",
+                   "previewRender":  "无法呈现 PDF 页面预览。",
+                   "unlockRetry":  "该 PDF 受密码保护。请解锁并重试。",
+                   "exportPage":  "选择至少一页进行导出。",
+                   "enterRanges":  "输入一个或多个页码或范围。",
+                   "invalidRange":  "{{range}} 不是有效的页码或范围。",
+                   "pageRangeBounds":  "页范围必须介于 1 和 {{count}} 之间。",
+                   "enterRangeGroup":  "输入至少一页范围，如1-3； 4-6。",
+                   "waitForOperation":  "等待当前 PDF 操作完成，然后再选择另一个文件。",
+                   "atLeastOnePage":  "输入至少为 1 的页组大小。",
+                   "selectPagesExtract":  "选择页面或输入要提取的页面范围。",
+                   "couldNotOpen":  "无法打开此 PDF。",
+                   "exportRemaining":  "导出的 PDF 中必须至少保留一页。",
+                   "zipReady":  "您的 ZIP 存档已准备好下载。",
+                   "pdfReady":  "您的 PDF 已准备好下载。",
+                   "translationNotConfigured":  "未配置转换。站点管理员必须在翻译服务器上设置 GOOGLE_TRANSLATE_API_KEY。",
+                   "translationTooManyRequests":  "翻译请求过多。请稍等一下，然后重试。",
+                   "translationFailed":  "翻译服务无法翻译此文档。",
+                   "translationServerOffline":  "无法连接翻译服务。检查翻译服务器是否正在运行。"
+               }
+}

@@ -1,0 +1,746 @@
+{
+    "nav":  {
+                "home":  "Murugo",
+                "allTools":  "Ibikoresho byose bya PDF",
+                "pdfConverter":  "PDF Guhindura",
+                "about":  "Ibyerekeye DocuFlow",
+                "privacy":  "Politiki y'ibanga",
+                "moreTools":  "Ibikoresho byinshi bya PDF",
+                "searchTools":  "Shakisha ibikoresho bya PDF",
+                "toggleMenu":  "Hindura menu",
+                "annotate":  "Andika PDF",
+                "fillForm":  "Uzuza Ifishi ya PDF",
+                "sign":  "Shyira umukono PDF",
+                "protect":  "Kurinda PDF",
+                "unlock":  "Fungura PDF",
+                "language":  "Hitamo ururimi",
+                "primary":  "Ibikubiyemo by'ingenzi",
+                "ai":  "Ubwenge bukorano (AI)",
+                "pdfSoftware":  "Porogaramu za PDF",
+                "pdfOnlineTools":  "Ibikoresho bya PDF byo kuri interineti",
+                "utilities":  "Ibikoresho by'inyongera",
+                "resources":  "Amakuru n'ubufasha"
+            },
+    "megaMenu": {
+        "aiIntro": "Ibikoresho by'ubwenge bigufasha gukoresha inyandiko za PDF.",
+        "softwareTitle": "Porogaramu",
+        "featuresTitle": "Ibiranga",
+        "categories": {
+            "convert": "Hindura PDF",
+            "organize": "Tegura PDF",
+            "edit": "Kosora PDF",
+            "compress": "Gabanya ingano kandi unoze PDF",
+            "security": "Umutekano wa PDF",
+            "forms": "Amafishi ya PDF",
+            "translate": "Gusemura PDF"
+        },
+        "platforms": {
+            "windows": {
+                "title": "DocuFlow ya Windows",
+                "description": "Ibikoresho bya PDF bikomeye kuri Windows bigufasha guhindura no gucunga inyandiko."
+            },
+            "macos": {
+                "title": "DocuFlow ya macOS",
+                "description": "Uburyo bw'umwuga bwo gukoresha PDF ku bakoresha Mac."
+            },
+            "ios": {
+                "title": "DocuFlow ya iOS",
+                "description": "Cunga kandi uhindure inyandiko za PDF kuri iPhone na iPad."
+            },
+            "android": {
+                "title": "DocuFlow ya Android",
+                "description": "Koresha ibikoresho byo guhindura no gucunga PDF kuri Android."
+            }
+        },
+        "ai": {
+            "chatPdf": {
+                "title": "Ikiganiro kuri PDF",
+                "description": "Ganira n'inyandiko zawe za PDF ukoresheje AI. Baza ibibazo ubone ibisubizo ako kanya."
+            },
+            "pdfEditor": {
+                "title": "Igikoresho cyo gukosora PDF gikoresha AI",
+                "description": "Kosora kandi unoze inyandiko za PDF ukoresheje ibikoresho byo guhindura bishingiye kuri AI."
+            },
+            "pdfCopilot": {
+                "title": "Umufasha wa PDF",
+                "description": "Umufasha wawe w'ubwenge ugufasha gukorana n'inyandiko za PDF."
+            },
+            "pdfSummarizer": {
+                "title": "Incamake ya PDF ikorwa na AI",
+                "description": "Vana incamake y'inyandiko ndende za PDF mu buryo bwumvikana kandi bugufi."
+            },
+            "pdfTranslator": {
+                "title": "Umusemuzi wa PDF ukoresheje AI",
+                "description": "Hindura inyandiko za PDF mu ndimi zitandukanye."
+            }
+        },
+        "features": {
+            "editPdf": "Kosora PDF",
+            "convertPdf": "Hindura PDF",
+            "organizePdf": "Tegura PDF",
+            "ocrPdf": "Gusoma inyandiko muri PDF (OCR)",
+            "readPdf": "Soma PDF"
+        },
+        "online": {
+            "pdfToJpg": "Hindura PDF ibe JPG",
+            "pdfToExcel": "Hindura PDF ibe Excel",
+            "excelToPdf": "Hindura Excel ibe PDF",
+            "pdfToPowerpoint": "Hindura PDF ibe PowerPoint",
+            "powerpointToPdf": "Hindura PowerPoint ibe PDF",
+            "pdfToPng": "Hindura PDF ibe PNG",
+            "pngToPdf": "Hindura PNG ibe PDF",
+            "pdfToText": "Hindura PDF ibe inyandiko",
+            "textToPdf": "Hindura inyandiko ibe PDF",
+            "pdfToHtml": "Hindura PDF ibe HTML",
+            "htmlToPdf": "Hindura HTML ibe PDF",
+            "organizePages": "Tegura impapuro za PDF",
+            "addText": "Ongeraho inyandiko kuri PDF",
+            "addImages": "Ongeraho amashusho kuri PDF",
+            "highlightPdf": "Shyira ahagaragara ibice bya PDF",
+            "watermarkPdf": "Ongeraho ikimenyetso cy'amazi",
+            "cropPdf": "Guca impande za PDF",
+            "pageNumbers": "Ongeraho nimero ku mpapuro",
+            "drawPdf": "Shushanya kuri PDF",
+            "repairPdf": "Kosora PDF yangiritse",
+            "flattenPdf": "Huza ibice bigize PDF",
+            "optimizePdf": "Noza PDF",
+            "redactPdf": "Hisha amakuru muri PDF",
+            "encryptPdf": "Rinda PDF ukoresheje ijambo ry'ibanga",
+            "removePdfPassword": "Kuraho ijambo ry'ibanga rya PDF",
+            "createForms": "Kora amafishi ya PDF",
+            "editForms": "Hindura amafishi ya PDF",
+            "signForms": "Shyira umukono ku mafishi ya PDF",
+            "translateEnglish": "Gusemura PDF mu Cyongereza",
+            "translateFrench": "Gusemura PDF mu Gifaransa",
+            "translateKinyarwanda": "Gusemura PDF mu Kinyarwanda",
+            "translateSwahili": "Gusemura PDF mu Giswahili"
+        },
+        "utilities": {
+            "comparePdf": {
+                "title": "Gereranya PDF",
+                "description": "Gereranya inyandiko ebyiri za PDF umenye aho zitandukaniye."
+            },
+            "countPages": {
+                "title": "Bara impapuro za PDF",
+                "description": "Bara vuba impapuro ziri mu nyandiko ya PDF."
+            },
+            "extractImages": {
+                "title": "Kuramo amashusho muri PDF",
+                "description": "Kuramo amafoto n'andi mashusho mu nyandiko za PDF."
+            },
+            "extractText": {
+                "title": "Kuramo inyandiko muri PDF",
+                "description": "Kuramo inyandiko zisomeka muri dosiye za PDF."
+            },
+            "metadata": {
+                "title": "Reba amakuru ya PDF",
+                "description": "Reba imiterere n'amakuru arambuye by'inyandiko ya PDF."
+            },
+            "pageNumbering": {
+                "title": "Shyira nimero ku mpapuro za PDF",
+                "description": "Ongeraho nimero ku mpapuro z'inyandiko za PDF."
+            },
+            "fileInfo": {
+                "title": "Amakuru ya dosiye ya PDF",
+                "description": "Reba ingano ya dosiye ya PDF, umubare w'impapuro n'indi miterere yayo."
+            },
+            "pdfToZip": {
+                "title": "PDF muri ZIP",
+                "description": "Shyira hamwe dosiye zijyanye na PDF mu bubiko bwa ZIP."
+            },
+            "zipToPdf": {
+                "title": "ZIP muri PDF",
+                "description": "Kuramo dosiye za PDF mu bubiko bwa ZIP."
+            }
+        },
+        "resources": {
+            "about": {
+                "title": "Ibyerekeye DocuFlow",
+                "description": "Menya ibya DocuFlow n'intego zacu."
+            },
+            "howToUse": {
+                "title": "Uko wakoresha DocuFlow",
+                "description": "Menya uko wakoresha ibikoresho byacu bya PDF intambwe ku yindi."
+            },
+            "tutorials": {
+                "title": "Amasomo ya PDF",
+                "description": "Reba amasomo n'amabwiriza agufasha gukoresha PDF."
+            },
+            "help": {
+                "title": "Ubufasha",
+                "description": "Shaka ubufasha n'ibisubizo ku bibazo bya DocuFlow."
+            },
+            "faq": {
+                "title": "Ibibazo bikunze kubazwa",
+                "description": "Shaka ibisubizo ku bibazo bikunze kubazwa."
+            },
+            "contact": {
+                "title": "Twandikire",
+                "description": "Vugana n'itsinda rya DocuFlow."
+            },
+            "privacy": {
+                "title": "Politiki y'ibanga",
+                "description": "Menya uko DocuFlow irinda ibanga ry'abayikoresha."
+            },
+            "terms": {
+                "title": "Amategeko agenga serivisi",
+                "description": "Soma amategeko n'ibisabwa mu gukoresha DocuFlow."
+            },
+            "blog": {
+                "title": "Urubuga rwa Blog",
+                "description": "Soma amakuru mashya n'inama zagufasha gukoresha PDF neza."
+            }
+        },
+        "comingSoonLabel": "BIZABA BIBONEKA VUBA",
+        "comingSoonDescription": "Iki gikoresho kirateganywa ariko ntikiraboneka. Tuzavugurura iyi paji nikimara kwitegura.",
+        "notFoundLabel": "URUPAPURO NTIRWABONETSE",
+        "notFoundTitle": "Ntabwo twabonye uru rupapuro.",
+        "notFoundDescription": "Urupapuro rushobora kuba rwarimuwe cyangwa aderesi wayanditse si yo."
+    },
+    "home":  {
+                 "eyebrow":  "Umwanya wakazi",
+                 "titleStart":  "Ibikoresho byose bya PDF",
+                 "titleEnd":  "ahantu hamwe",
+                 "description":  "Hindura imiterere, gabanya ingano, semura kandi ucunge inyandiko za PDF vuba ukoresheje ibikoresho bikorera muri mushakisha.",
+                 "searchPlaceholder":  "Shakisha ibikoresho bya PDF ...",
+                 "findTool":  "Shakisha igikoresho",
+                 "localPrivacy":  "Ibikoresho byinshi bya PDF bitunganya dosiye mugikoresho cyawe",
+                 "secure":  "Umutekano",
+                 "fast":  "Guhindura vuba",
+                 "popular":  "IBIKORESHO BIKUNZWE",
+                 "toolSectionTitle":  "Ikintu cyose ukeneye, ahantu hamwe",
+                 "toolSectionDescription":  "Ibikoresho byihuse, byoroshye byubatswe kubikorwa bya buri munsi.",
+                 "whyChoose":  "KUKI DUHITAMO",
+                 "benefitsTitle":  "Yagenewe koroshya imikoreshereze y'inyandiko",
+                 "howItWorks":  "UKO BIKORA",
+                 "stepsTitle":  "Intambwe eshatu. Igisubizo kimwe gisukuye.",
+                 "benefits":  {
+                                  "free":  [
+                                               "Ibikoresho bya PDF kubuntu",
+                                               "Koresha ibikoresho byingenzi byinyandiko nta kiguzi."
+                                           ],
+                                  "account":  [
+                                                  "Nta konte isabwa",
+                                                  "Tangira gukora ako kanya utiyandikishije."
+                                              ],
+                                  "local":  [
+                                                "Gutunganya hafi",
+                                                "Inyandiko zawe ziguma muri mushakisha yawe."
+                                            ],
+                                  "simple":  [
+                                                 "Imigaragarire yoroshye",
+                                                 "Igenzura risobanutse kandi byoroshye, byibanze kumurimo."
+                                             ],
+                                  "fast":  [
+                                               "Byihuta byakazi",
+                                               "Gutunganya dosiye mumasegonda nta seriveri itegereje."
+                                           ],
+                                  "private":  [
+                                                  "Amabanga yibanze kuri",
+                                                  "Ibikoresho byinshi bikorera mukarere; ubusobanuro bwohereza inyandiko yakuwe kubitanga."
+                                              ]
+                              },
+                 "steps":  [
+                               [
+                                   "Hitamo inyandiko yawe",
+                                   "Kuramo PDF, JPG, cyangwa DOCX dosiye yawe."
+                               ],
+                               [
+                                   "Igikorwa muri mushakisha yawe",
+                                   "Hitamo igenamiterere hanyuma ureke ibikoresho byaho bikore akazi."
+                               ],
+                               [
+                                   "Kuramo ibisubizo byawe",
+                                   "Bika dosiye yarangije kubikoresho byawe."
+                               ]
+                           ]
+             },
+    "tools":  {
+                  "pdfToWord":  [
+                                    "PDF kuri Ijambo",
+                                    "Hindura inyandiko PDF mumyandiko ihindurwa."
+                                ],
+                  "translatePdf":  [
+                                       "Sobanura PDF",
+                                       "Sobanura inyandiko PDF mu rundi rurimi hanyuma ukuremo PDF."
+                                   ],
+                  "jpgToPdf":  [
+                                   "JPG kugeza PDF",
+                                   "Hindura amashusho ya JPG muri dosiye imwe ya PDF."
+                               ],
+                  "compressPdf":  [
+                                      "Gabanya ubunini bwa PDF",
+                                      "Kugabanya ingano ya PDF mugihe ubungabunga ubuziranenge bwingirakamaro."
+                                  ],
+                  "mergePdf":  [
+                                   "Guhuza PDF",
+                                   "Huza PDFs nyinshi muburyo ukunda."
+                               ],
+                  "wordToPdf":  [
+                                    "Ijambo kuri PDF",
+                                    "Kora PDF uhereye kuri DOCX yawe."
+                                ],
+                  "splitPdf":  [
+                                   "Gutandukanya PDF",
+                                   "Hindura inyandiko mubice byurupapuro cyangwa dosiye."
+                               ],
+                  "rotatePdf":  [
+                                    "Kuzenguruka PDF Urupapuro",
+                                    "Hindura impapuro zatoranijwe kandi ugumane ubwiza bwumwimerere."
+                                ],
+                  "deletePdf":  [
+                                    "Siba PDF Urupapuro",
+                                    "Kuraho impapuro udashaka mu nyandiko ya PDF."
+                                ],
+                  "extractPdf":  [
+                                     "Gukuramo PDF Urupapuro",
+                                     "Bika impapuro zatoranijwe cyangwa zingana kuri PDF."
+                                 ],
+                  "reorderPdf":  [
+                                     "Reorder PDF Urupapuro",
+                                     "Tegura impapuro zawe PDF muburyo bushya."
+                                 ],
+                  "annotatePdf":  [
+                                      "Andika PDF",
+                                      "Shyira ahagaragara, ushushanye, kandi wongere inyandiko hejuru ya PDF."
+                                  ],
+                  "fillPdf":  [
+                                  "Uzuza Ifishi ya PDF",
+                                  "Yuzuza imirima yuzuye cyangwa wongere inyandiko kuri PDF."
+                              ],
+                  "signPdf":  [
+                                  "Shyira umukono PDF",
+                                  "Ongeraho umukono ushushanyije, wanditse, cyangwa washyizweho umukono wa elegitoroniki."
+                              ],
+                  "protectPdf":  [
+                                     "Kurinda PDF",
+                                     "Shishoza PDF yawe ukoresheje ijambo ryibanga."
+                                 ],
+                  "unlockPdf":  [
+                                    "Fungura PDF",
+                                    "Kuraho uburinzi ukoresheje ijambo ryibanga ryukuri."
+                                ]
+              },
+    "footer":  {
+                   "description":  "Byoroshye, ibikoresho byigenga byigenga bikora neza muri mushakisha yawe.",
+                   "tools":  "PDF Ibikoresho",
+                   "company":  "Isosiyete",
+                   "about":  "Ibyerekeye",
+                   "privacy":  "Politiki Yibanga",
+                   "terms":  "Amabwiriza yo gukoresha",
+                   "copyright":  "© {{year}} DocuFlow. Uburenganzira bwose burabitswe."
+               },
+    "common":  {
+                   "home":  "Murugo",
+                   "openTool":  "Gufungura igikoresho",
+                   "dropFiles":  "Tera dosiye yawe hano",
+                   "clickBrowse":  "cyangwa ukande kugirango urebe",
+                   "browseFiles":  "Shakisha dosiye",
+                   "filesStayLocal":  "Idosiye yawe iguma kubikoresho byawe",
+                   "dropPdf":  "Tera PDF yawe hano",
+                   "dropAnotherPdf":  "Tera indi PDF hano",
+                   "choosePdfDevice":  "cyangwa hitamo PDF mubikoresho byawe (kugeza 100 MB)",
+                   "chooseFilesDevice":  "cyangwa hitamo dosiye mubikoresho byawe",
+                   "choosePdf":  "Hitamo dosiye ya PDF",
+                   "reset":  "Gusubiramo",
+                   "resetAll":  "Ongera usubize byose",
+                   "backHome":  "Subira Murugo",
+                   "download":  "Kuramo dosiye",
+                   "processing":  "Gutunganya ...",
+                   "loading":  "Kuremera ...",
+                   "page":  "Urupapuro {{number}}",
+                   "pages":  "Impapuro {{count}}",
+                   "originalSize":  "Ingano yumwimerere",
+                   "compressedSize":  "Ingano yagabanijwe",
+                   "color":  "Ibara",
+                   "textSize":  "Ingano yinyandiko",
+                   "textColor":  "Ibara ryanditse",
+                   "selectAll":  "Hitamo byose",
+                   "clearSelection":  "Guhitamo neza",
+                   "cancel":  "Kureka",
+                   "confirmDelete":  "Emeza gusiba",
+                   "pageRangePlaceholder":  "1-3, 5, 8-10",
+                   "privateTitle":  "Wenyine kubishushanyo mbonera",
+                   "privateDescription":  "Gutunganya bibaho mugace ka mushakisha yawe. Nta nyandiko yoherejwe.",
+                   "removeFile":  "Kuraho {{filename}}",
+                   "uploadRejected":  "Idosiye imwe cyangwa nyinshi zaranze. Buri dosiye igomba kuba ifite agaciro kandi munsi ya 100 MB.",
+                   "homeBreadcrumb":  "Murugo",
+                   "moveUp":  "Himura hejuru",
+                   "moveDown":  "Himura hasi",
+                   "pdfPreview":  "Igaragaza mbere ya PDF",
+                   "usLetter":  "Letter",
+                   "original":  "Umwimerere"
+               },
+    "toolShell":  {
+                      "breadcrumbHome":  "Murugo"
+                  },
+    "toolPages":  {
+                      "pdfToWord":  [
+                                        "Gukuramo inyandiko PDF mubisobanuro bya DOCX.",
+                                        "Gukuramo inyandiko",
+                                        "Guhindura byuzuye. Gusikana PDFs ntishobora kuba irimo inyandiko ikuramo.",
+                                        "Ntushobora guhindura iyi PDF.",
+                                        "Guhindura ...",
+                                        "Hindura Ijambo",
+                                        "Imipaka izwi:",
+                                        "OCR ntabwo irimo. Imiterere igoye, imbonerahamwe, amashusho, nimyandikire ntishobora kubikwa neza."
+                                    ],
+                      "jpgToPdf":  [
+                                       "Huza amashusho ya JPG mumashusho imwe ya PDF, muburyo wahisemo.",
+                                       "Ishusho {{number}}",
+                                       "Zamuka",
+                                       "Himura",
+                                       "Kuraho",
+                                       "Urupapuro rwa",
+                                       "Icyerekezo",
+                                       "Ishusho ikwiranye na",
+                                       "Igishushanyo",
+                                       "Igishushanyo mbonera",
+                                       "Irimo",
+                                       "Igipfukisho",
+                                       "Inyubako PDF",
+                                       "PDF yawe iriteguye.",
+                                       "Ntushobora gukora PDF.",
+                                       "Kurema ...",
+                                       "Hindura kuri PDF",
+                                       "Ongera usubize byose",
+                                       "Letter",
+                                       "Umwimerere"
+                                   ],
+                      "compressPdf":  [
+                                          "Kugabanya ingano ya dosiye hamwe na mushakisha-nziza.",
+                                          "Urwego rwo kwikuramo",
+                                          "Hasi",
+                                          "Isuku yihuse hamwe nimpinduka ntoya",
+                                          "Hagati",
+                                          "Ingano nubuziranenge",
+                                          "Hejuru",
+                                          "Igisubizo gito, ubuziranenge bwibishusho",
+                                          "Gukanda PDF",
+                                          "Kwikuramo ...",
+                                          "Gabanya ubunini bwa PDF",
+                                          "Ntibishobora guhagarika iyi PDF.",
+                                          "Yagabanijwe na {{size}} ({{percent}}%).",
+                                          "Compression yarangiye, ariko ibisubizo ni {{size}} nini kuruta umwimerere. Umwimerere urashobora kuba mwiza."
+                                      ],
+                      "mergePdf":  [
+                                       "Huza PDFs nyinshi mugihe uzigama gahunda ya page muri buri dosiye.",
+                                       "Guhuza PDFs",
+                                       "Guhuza ...",
+                                       "Guhuza PDFs",
+                                       "Byahujwe neza (page {{count}}).",
+                                       "Ntushobora guhuza dosiye PDF.",
+                                       "Gusubiramo",
+                                       "{{size}} · {{count}} page"
+                                   ],
+                      "wordToPdf":  [
+                                        "Hindura inyandiko DOCX muri PDF rwose muri mushakisha yawe.",
+                                        "Inyandiko yatoranijwe kandi yiteguye guhinduka.",
+                                        "Inyandiko ibanza izagaragara nyuma yo kohereza.",
+                                        "Gutanga inyandiko",
+                                        "PDF yaremye. Imiterere imwe ya DOCX idashyigikiwe irashobora gutandukana.",
+                                        "PDF yawe iriteguye.",
+                                        "Ntushobora guhindura iyi dosiye ya DOCX.",
+                                        "Guhindura ...",
+                                        "Hindura kuri PDF",
+                                        "Icyitonderwa:",
+                                        "Ibika, imitwe, imbonerahamwe, n\u0027amashusho birashyigikirwa aho Mammoth ishobora kubisobanura. Imiterere yambere irashobora gutandukana."
+                                    ],
+                      "split":  [
+                                    "Gabanya PDF mumurongo wurupapuro, amatsinda angana, cyangwa page imwe."
+                                ],
+                      "rotate":  [
+                                     "Kuzenguruka impapuro zatoranijwe hanyuma uzigame icyerekezo gishya burundu."
+                                 ],
+                      "delete":  [
+                                     "Hitamo kandi ukureho page muri PDF mugihe usigaye neza."
+                                 ],
+                      "extract":  [
+                                      "Bika impapuro zatoranijwe cyangwa urupapuro rwabigenewe ruri hagati ya PDF."
+                                  ],
+                      "reorder":  [
+                                      "Tegura impapuro zawe PDF muburyo bushya."
+                                  ],
+                      "filePageCount":  "{{size}} · {{count}} page",
+                      "loadingPdfPages":  "Gupakira PDF",
+                      "splitPdf":  "Gutandukanya PDF",
+                      "applyRotation":  "Koresha kuzunguruka",
+                      "exportPdf":  "Kohereza PDF",
+                      "extractPages":  "Kuramo impapuro",
+                      "exportReorderedPdf":  "Kwohereza ibicuruzwa hanze byongeye PDF",
+                      "processing":  "Gutunganya ...",
+                      "reset":  "Gusubiramo",
+                      "deleteKeepPage":  "Hitamo byibuze urupapuro rumwe kugirango ubike mbere yo kohereza hanze.",
+                      "markedForDeletion":  "Bizakurwaho",
+                      "pageRanges":  "Urupapuro",
+                      "everyPage":  "Urupapuro rwose",
+                      "equalGroups":  "Amatsinda angana",
+                      "splitMethod":  "Gutandukanya uburyo",
+                      "rangeHelp":  "Urwego (koresha semicolons cyangwa imirongo mishya hagati yinyandiko)",
+                      "pagesPerDocument":  "Urupapuro kuri buri nyandiko",
+                      "preview":  "Icyerekezo: {{count}} inyandiko (s)",
+                      "part":  "Igice {{number}}: {{pages}}",
+                      "selectedPageCount":  "Impapuro {{count}} zatoranijwe",
+                      "selectedCountRemaining":  "{{selected}} yatoranijwe · {{remaining}} impapuro zisigaye",
+                      "rotateLeft":  "Kuzenguruka ibumoso",
+                      "rotateRight":  "Kuzenguruka iburyo",
+                      "clockwise":  "{{degrees}} ° isaha yisaha",
+                      "deleteSelected":  "Gusiba byatoranijwe",
+                      "confirmDeleteMessage":  "Gusiba {{count}} urupapuro rwatoranijwe? Ibi ntibishobora gusubirwaho.",
+                      "customPageRanges":  "Urupapuro rwihariye ruri hagati ya",
+                      "extractSeparately":  "Kuramo buri rupapuro rwatoranijwe ukwe",
+                      "zipIndividual":  "Gukuramo PDFs hamwe na dosiye ya ZIP.",
+                      "reorderHint":  "Kurura no guta impapuro, cyangwa ukoreshe imyambi hejuru / hepfo kugirango ushireho urutonde rushya.",
+                      "newSequence":  "Urukurikirane rushya:",
+                      "dropPdfBrowse":  "cyangwa ukande kugirango urebe",
+                      "noPagesRemain":  "Nibura page imwe igomba kuguma muri PDF yoherejwe hanze.",
+                      "selectPagesToExtract":  "Hitamo impapuro cyangwa wandike urupapuro rwo gukuramo.",
+                      "readyZip":  "Ububiko bwa ZIP bwiteguye gukuramo.",
+                      "readyPdf":  "PDF yawe yiteguye gukuramo.",
+                      "selectedOrientation":  "Icyerekezo cyatoranijwe cyerekanwe. Kwohereza hanze kugirango ukoreshe kuzunguruka.",
+                      "markedDeleted":  "{{count}} page (s) yaranzwe no gusiba. Kohereza hanze kugirango ubike impinduka.",
+                      "waitForProcessing":  "Tegereza ibikorwa bya PDF birangiye mbere yo guhitamo indi dosiye.",
+                      "fileTooLarge":  "Iyi dosiye nini kurenza 100 MB.",
+                      "invalidPdf":  "Nyamuneka hitamo dosiye yemewe ya PDF.",
+                      "couldNotOpen":  "Ntushobora gufungura iyi PDF. Impapuro",
+                      "pagePreviewLabel":  "PDF",
+                      "confirmDeleteTitle":  "Emeza gusiba page",
+                      "enterRangeGroup":  "Injiza nibura urutonde rumwe rw\u0027amapaji, urugero: 1-3; 4-6.",
+                      "rotationControls":  "Igenzura ry\u0027izunguruka",
+                      "applyingRotations":  "Gushyira mu bikorwa ukuzenguruka",
+                      "creatingFiles":  "Gukora amadosiye ya PDF",
+                      "documentsIncluded":  "Inyandiko {{count}} zirimo."
+                  },
+    "translate":  {
+                      "title":  "Sobanura PDF",
+                      "description":  "Sobanura inyandiko yatoranijwe muri PDF hanyuma ukore inyandiko nshya yahinduwe.",
+                      "dropPdf":  "Tera PDF hano",
+                      "chooseDevice":  "cyangwa hitamo dosiye mubikoresho byawe",
+                      "choosePdf":  "Hitamo dosiye ya PDF",
+                      "infoTitle":  "Sobanura inyandiko yawe",
+                      "infoDescription":  "Inyandiko yakuwe muri mushakisha yawe hanyuma yoherezwa muri serivisi yubuhinduzi. Umwimerere wawe PDF ntushobora koherezwa.",
+                      "from":  "Guhindura Kuva",
+                      "to":  "Guhindura Kuri",
+                      "autoDetect":  "Kumenya byikora",
+                      "swap":  "Guhinduranya indimi",
+                      "chooseSourceToSwap":  "Hitamo ururimi rwinkomoko yo guhinduranya",
+                      "differentLanguages":  "Hitamo indimi ebyiri zitandukanye kugirango uhindure ZZQQTERM00.",
+                      "checkExtract":  "Kugenzura PDF no gukuramo inyandiko yatoranijwe",
+                      "translating":  "Guhindura inyandiko yakuweho",
+                      "creating":  "Gukora byahinduwe PDF",
+                      "progress":  "Iterambere ryuzuye",
+                      "complete":  ". Ongera usuzume mbere yo gukuramo.",
+                      "detected":  "Ururimi rwamenyekanye: {{language}}.",
+                      "previewLabel":  "Yahinduwe PDF ibanziriza",
+                      "previewHeading":  "Ibisobanuro byahinduwe mbere",
+                      "previewNote":  "PDF yongeye kubakwa bivuye mu nyandiko yahinduwe. Ingano y\u0027urupapuro na gahunda bigumaho; Imiterere igoye irashobora gutandukana.",
+                      "download":  "Gukuramo Byahinduwe PDF",
+                      "another":  "Sobanura indi PDF",
+                      "limitationsTitle":  "Mbere yuko utangira:",
+                      "limitations":  "Impapuro zabitswe zisaba OCR, zitarimo. Impapuro zishingiye ku nyandiko zakozwe hamwe na Unicode-ishobora gushakisha imyandikire; ibishushanyo byumwimerere nuburyo bugoye ntibigumaho, kandi inyandiko yahinduwe mubisohoka ntabwo ihitamo.",
+                      "scanOnly":  "Nta nyandiko yatoranijwe yabonetse. Ibi bigaragara ko ari scanne PDF; OCR ntabwo iboneka muriki gikoresho.",
+                      "partialScan":  "Impapuro zimwe ntizishobora guhindurwa kuko nta nyandiko yatoranijwe yabonetse (impapuro {{pages}}). Izi zishobora kuba impapuro zisikana; OCR ntabwo iraboneka, kubwibyo inyandiko yumwanya urimo aho.",
+                      "privacy":  "PDF yawe iguma muri mushakisha. Inyandiko yakuweho yoherejwe kuri Google Cloud Translation ibinyujije muri seriveri y\u0027ubuhinduzi y\u0027uru rubuga.",
+                      "processingError":  "PDF ntishobora guhindurwa. Nyamuneka gerageza indi dosiye.",
+                      "fileNotPdf":  "Iyo dosiye ntabwo ari PDF. Hitamo inyandiko ya PDF kugirango ukomeze.",
+                      "fileEmpty":  "Iyi dosiye ya PDF irimo ubusa. Hitamo indi nyandiko.",
+                      "fileTooLarge":  "Iyi PDF nini kuruta imipaka ya MB 100.",
+                      "badPdf":  "Iyi PDF ntabwo yemewe, yangiritse, cyangwa ntishobora gufungurwa.",
+                      "passwordPdf":  "Iyi PDF irinzwe ijambo ryibanga. Fungura mbere yo guhindura.",
+                      "serverOffline":  "Ntushobora kugera kuri serivisi yubuhinduzi. Reba neza ko seriveri yubusobanuro ikora.",
+                      "providerError":  "Serivise yubuhinduzi ntishobora guhindura iyi nyandiko.",
+                      "incomplete":  "Serivisi yubuhinduzi yagaruye ibisubizo bituzuye.",
+                      "invalidResult":  "Serivise yubuhinduzi yasubije ibisubizo bitemewe.",
+                      "mismatch":  "Impapuro zahinduwe ntizihuza isoko PDF.",
+                      "untranslatedPage":  "Nta nyandiko yatoranijwe ishobora gukurwa kururu rupapuro. OCR ntabwo iboneka, iyi page rero ntabwo yahinduwe."
+                  },
+    "advanced":  {
+                     "signatureMethod":  "Uburyo bwo gushiraho umukono",
+                     "draw":  "Shushanya",
+                     "type":  "Andika",
+                     "upload":  "Kuramo",
+                     "drawSignature":  "Shushanya umukono",
+                     "clearSignature":  "Sobanura umukono",
+                     "typeSignature":  "Andika umukono wawe",
+                     "yourName":  "Izina ryawe",
+                     "signatureStyle":  "Imiterere yumukono",
+                     "chooseSignatureImage":  "Hitamo ishusho ya PNG cyangwa JPEG (kugeza 10 MB)",
+                     "signatureReady":  "Umukono witeguye - hitamo \"Shyira umukono\" hanyuma ukande PDF.",
+                     "selectOption":  "Hitamo uburyo",
+                     "unsupportedField":  "{{name}} - ubu bwoko bwumurima ntibushobora kuzuzwa muri mushakisha.",
+                     "hide":  "Hisha",
+                     "show":  "Erekana",
+                     "backHome":  "Subira Murugo",
+                     "pdfSelected":  "{{size}} · PDF yatoranijwe",
+                     "annotationTools":  "Ibikoresho byo gutangaza",
+                     "comment":  "Igitekerezo",
+                     "text":  "Inyandiko",
+                     "writeNote":  "Andika inyandiko",
+                     "placeText":  "Andika inyandiko kugirango ushire kurupapuro",
+                     "createSignature":  "Kora umukono wawe wa elegitoronike",
+                     "placeSignature":  "Shyira umukono",
+                     "moveResize":  "Himura / guhindura",
+                     "addSigningDate":  "Ongeraho itariki yo gusinya kuruhande rwumukono",
+                     "signingDate":  "Itariki yo gusinya",
+                     "signatureDisclaimer":  "Imikono ya elegitoronike yakozwe hano ntabwo ari icyemezo gishingiye cyangwa cyemewe byemewe na sisitemu.",
+                     "completeFields":  "Imirima yuzuye",
+                     "detectingFields":  "Kumenya imirima form",
+                     "noFields":  "Nta mirima iganira yagaragaye. Andika inyandiko hepfo hanyuma ukande page kugirango uyishyire.",
+                     "textToAdd":  "Inyandiko yo kongeramo page",
+                     "clickToPlace":  "Andika inyandiko, hanyuma ukande page ya PDF",
+                     "annotatePreview":  "Andika PDF yawe",
+                     "placeSignaturePreview":  "Shira umukono wawe",
+                     "pdfPreview":  "PDF ibanziriza",
+                     "active":  "Igikorwa: {{tool}}",
+                     "clickToPlaceText":  "Kanda urupapuro kugirango ushire inyandiko",
+                     "processedDocument":  "Inyandiko yatunganijwe",
+                     "originalDocument":  "Inyandiko y\u0027umwimerere",
+                     "openingPassword":  "Shiraho ijambo ryibanga",
+                     "passwordInstructions":  "Koresha byibuze inyuguti 8 zifite inyuguti nkuru n’inyuguti nto na numero. Ijambobanga ritunganyirizwa mugace kandi ntirishobora kwinjizwa.",
+                     "password":  "Ijambobanga",
+                     "confirmPassword":  "Emeza ijambo ryibanga",
+                     "passwordMismatch":  "Ijambobanga ntirihuye.",
+                     "passwordLength":  "Nibura inyuguti 8",
+                     "passwordUpper":  "Inyuguti nkuru",
+                     "passwordLower":  "Inyuguti nto",
+                     "passwordNumber":  "Umubare",
+                     "restrictPermissions":  "Mugabanye uruhushya rwinyandiko",
+                     "allowPrinting":  "Emera gucapa",
+                     "allowCopying":  "Emera gukoporora inyandiko n\u0027amashusho",
+                     "allowEditing":  "Emera guhindura",
+                     "permissionDisclaimer":  "Inzitizi zuruhushya zubahirizwa nabasomyi ba PDF bubaha PDF; ntabwo basimbuye kugenzura kwinjira kuri dosiye isangiwe.",
+                     "existingPassword":  "Injira ijambo ryibanga",
+                     "authorizedUnlock":  "Gusa ibyangombwa wemerewe gufungura birashobora gutunganywa. Iki gikoresho kigenzura ijambo ryibanga; ntabwo irenga ijambo ryibanga ritazwi.",
+                     "pdfPassword":  "Ijambobanga rya PDF",
+                     "xfaNote":  "Niba PDF ikoresha imirima ya XFA idashyigikiwe, iyi mushakisha ntishobora kuzuza. Ibibanza bimwe bigaragara birashobora gutandukana mubandi bareba PDF.",
+                     "processingLocal":  "Gutunganya PDF mugace",
+                     "resultPreview":  "Inyandiko yatunganijwe mbere",
+                     "processing":  "Gutunganya…",
+                     "saveAnnotations":  "Bika ibisobanuro",
+                     "saveFilled":  "Bika PDF yuzuye",
+                     "saveSigned":  "Bika umukono PDF",
+                     "encrypt":  "Shishoza PDF",
+                     "unlock":  "Fungura PDF",
+                     "protectComplete":  "PDF yawe irabitswe. Bika ijambo ryibanga ahantu hizewe; ntishobora kugarurwa muriyi dosiye.",
+                     "unlockComplete":  "Ijambobanga rya PDF ryaragenzuwe kandi rivaho.",
+                     "signComplete":  "Umukono wawe wa elegitoronike wongeyeho. Ntabwo aricyemezo gishingiye kumukono wa digitale.",
+                     "fillComplete":  "Ifishi yawe ihinduka yiteguye kureba no gukuramo.",
+                     "annotateComplete":  "Amatangazo yawe yiteguye kureba no gukuramo.",
+                     "couldNotProcess":  "Ntushobora gutunganya iyi PDF.",
+                     "drawSignatureMethod":  "Shushanya umukono",
+                     "removeSignature":  "Kuraho umukono",
+                     "signatureDrawHint":  "Kurura kurupapuro gushushanya.",
+                     "signatureSelectHint":  "Hitamo kandi ukurure umukono kugirango uhindure.",
+                     "signatureMarkHint":  "Kurura ahanditse inyandiko ushaka gushiraho ikimenyetso.",
+                     "signaturePlaceHint":  "Kanda urupapuro kugirango ushire inyandiko yawe, igitekerezo, cyangwa umukono.",
+                     "rendering":  "Gutanga PDF…",
+                     "loadingPreview":  "Gupakira PDF ibanziriza…",
+                     "undo":  "Kuraho",
+                     "redo":  "Ongera",
+                     "previous":  "Mbere",
+                     "next":  "Ibikurikira",
+                     "pageOf":  "Urupapuro {{page}} ya {{total}}",
+                     "signatureUploadError":  "Hitamo ishusho ya PNG cyangwa JPEG ntoya ya MB 10.",
+                     "signatureReadError":  "Ntushobora gusoma ishusho yumukono.",
+                     "formInspectError":  "Ntushobora kugenzura iyi fomu ya PDF.",
+                     "formInspectXfaError":  "Ntushobora kugenzura iyi fomu ya PDF. XFA cyangwa imiterere yimiterere idashyigikiwe ntishobora guhindurwa.",
+                     "drawText":  "Ongeraho inyandiko",
+                     "textOnPage":  "Inyandiko yo kongeramo page",
+                     "passwordProtect":  "Kurinda PDF",
+                     "enterCommentBeforePlacing":  "Banza wandike igitekerezo mbere yo kugishyira.",
+                     "enterTextBeforePlacing":  "Banza wandike inyandiko mbere yo kuyishyira.",
+                     "createSignatureBeforePlacing":  "Banza ukore cyangwa wohereze umukono mbere yo kuwushyira.",
+                     "toolSignature":  "Umukono",
+                     "toolSelect":  "Hitamo",
+                     "toolHighlight":  "Shyira ahagaragara",
+                     "toolUnderline":  "Shyira umurongo munsi",
+                     "toolStrikethrough":  "Ca umurongo hagati",
+                     "toolTextBox":  "Agasanduku k\u0027inyandiko",
+                     "toolComment":  "Igitekerezo",
+                     "toolPencil":  "Ikaramu",
+                     "toolRectangle":  "Urukiramende",
+                     "toolCircle":  "Uruziga",
+                     "toolArrow":  "Umwambi",
+                     "annotateDescription":  "Shyira ibimenyetso ku mapaji, wongereho inyandiko, unashushanye hejuru ya PDF yawe y\u0027umwimerere.",
+                     "fillDescription":  "Uzuza imyanya ikorana ya PDF cyangwa ushyire inyandiko ku ifishi idakorana.",
+                     "signDescription":  "Ongeraho umukono wa elegitoroniki ushushanyije, wanditswe cyangwa woherejwe muri PDF yawe.",
+                     "protectDescription":  "Rinda PDF ukoresheje ijambo ry\u0027ibanga ryo kuyifungura, unashyireho imipaka y\u0027uburenganzira niba ubishaka.",
+                     "unlockDescription":  "Kuraho uburinzi bw\u0027ijambo ry\u0027ibanga niba uzi ijambo ry\u0027ibanga ry\u0027inyandiko."
+                 },
+    "editor":  {
+                   "pageEditor":  "PDF page page",
+                   "undo":  "Kuraho",
+                   "redo":  "Ongera",
+                   "removeSignature":  "Kuraho umukono",
+                   "selectHint":  "Hitamo kandi ukurure umukono kugirango uhindure.",
+                   "markHint":  "Kurura ahanditse inyandiko ushaka gushiraho ikimenyetso.",
+                   "drawHint":  "Kurura kurupapuro gushushanya.",
+                   "placeHint":  "Kanda urupapuro kugirango ushire inyandiko yawe, igitekerezo, cyangwa umukono.",
+                   "rendering":  "Gutanga PDF…",
+                   "loadingPreview":  "Gupakira PDF ibanziriza…",
+                   "previous":  "Mbere",
+                   "page":  "Urupapuro {{page}} ya {{total}}",
+                   "next":  "Ibikurikira"
+               },
+    "about":  {
+                  "title":  "Kubijyanye na DocuFlow",
+                  "description":  "DocuFlow nigice cyibanze cyibikoresho bishingiye kuri mushakisha PDF. Yashizweho kugirango imirimo ya buri munsi yoroshe mugihe ibitse inyandiko kubikoresho byumukoresha.",
+                  "local":  "Byibanze kubisanzwe",
+                  "localDescription":  "Ihinduka rikoreshwa mububiko bwa mushakisha ukoresheje amasomero yashizweho ya JavaScript.",
+                  "noAccount":  "Nta konte",
+                  "noAccountDescription":  "Nta byinjira-byinjira cyangwa konti yo kubika inyandiko isabwa.",
+                  "expandable":  "Yaguka",
+                  "expandableDescription":  "Buri gikoresho cyitaruye inyuma yikintu gishobora gukoreshwa hamwe nubwubatsi bwa serivisi."
+              },
+    "privacy":  {
+                    "title":  "Politiki Yibanga",
+                    "description":  "Ibikoresho byinshi DocuFlow itunganya inyandiko mugace ka mushakisha yawe. Sobanura PDF ikuramo inyandiko muri mushakisha yawe hanyuma wohereze iyo nyandiko kuri Google Cloud Translation ukoresheje seriveri yuru rubuga kugirango ukore ibisobanuro wasabwe. PDF ubwayo ntabwo yoherejwe kubatanga ibisobanuro.",
+                    "storageTitle":  "Kubika inyandiko",
+                    "storage":  "Idosiye iguma mububiko bwa mushakisha mugihe igikoresho gifunguye. Ntabwo dukomeza kubika inyandiko yububiko cyangwa serivisi yo kohereza inyandiko. Kubisobanuro, inyandiko yakuwe yoherejwe kuri Google Cloud Translation kandi ikemurwa na Google ikoreshwa na politiki yamakuru ya politiki.",
+                    "downloadsTitle":  "Gukuramo",
+                    "downloads":  "Amadosiye yakozwe yaremye nkibikoresho bya mushakisha byaho kandi birashobora gukururwa mubikoresho byawe.",
+                    "thirdPartyTitle":  "Serivisi zindi-",
+                    "thirdParty":  "Igikoresho cyo guhindura PDF igikoresho gikoresha Google Cloud Translation. Nta serivisi ya OCR ikoreshwa ubu."
+                },
+    "errors":  {
+                   "processing":  "Igikorwa ntigishobora kurangira. Nyamuneka gerageza.",
+                   "pleaseSelectPdf":  "Nyamuneka hitamo dosiye ya PDF.",
+                   "pdfTooLarge":  "Iyi PDF nini kuruta imipaka 100 MB.",
+                   "choosePdf":  "Nyamuneka hitamo dosiye ya PDF.",
+                   "passwordProtectedUnlock":  "Iyi PDF irinzwe ijambo ryibanga. Koresha Gufungura PDF mbere.",
+                   "pdfInvalid":  "Iyi PDF ntabwo yemewe, yangiritse, cyangwa ntishobora gufungurwa.",
+                   "formInspect":  "Ntushobora kugenzura iyi fomu ya PDF. XFA cyangwa imiterere yimiterere idashyigikiwe ntishobora guhindurwa.",
+                   "alreadyProtected":  "Iyi PDF isanzwe irinzwe ijambo ryibanga. Fungura mbere yo gukoresha ijambo ryibanga rishya.",
+                   "pdfInvalidCorrupted":  "Iyi PDF itemewe cyangwa yangiritse.",
+                   "validPdf":  "Iyi dosiye ntabwo ari PDF yemewe.",
+                   "notPasswordProtected":  "Iyi PDF ntabwo irinzwe ijambo ryibanga.",
+                   "unsupportedEncryptionUnlock":  "Iyi PDF ikoresha ibanga ridashyigikiwe. Ntishobora gufungurwa muriyi mushakisha.",
+                   "incorrectPassword":  "Ijambobanga ntabwo ariryo.",
+                   "damagedEncryption":  "Iyi PDF ikoresha imiterere ya encryption idashyigikiwe cyangwa yangiritse.",
+                   "couldNotUnlock":  "Ijambobanga ntirishobora gufungura iyi PDF.",
+                   "noPdfPages":  "Iyi PDF ntabwo irimo page.",
+                   "preservePages":  "Ntushobora kubika page zose mugihe ukuraho ijambo ryibanga rya PDF.",
+                   "previewRender":  "Ntushobora gutanga urupapuro rwa PDF.",
+                   "unlockRetry":  "Iyi PDF irinzwe ijambo ryibanga. Nyamuneka fungura hanyuma ugerageze.",
+                   "exportPage":  "Hitamo byibuze urupapuro rumwe rwohereza hanze.",
+                   "enterRanges":  "Injiza numero imwe cyangwa nyinshi zurupapuro cyangwa urutonde.",
+                   "invalidRange":  "{{range}} ntabwo numero yurupapuro rwemewe cyangwa urwego. Urupapuro rwa",
+                   "pageRangeBounds":  "rugomba kuba hagati ya 1 na {{count}}.",
+                   "enterRangeGroup":  "Injiza byibuze urupapuro rumwe, nka 1-3; 4-6.",
+                   "waitForOperation":  "Tegereza ibikorwa bya PDF birangiye mbere yo guhitamo indi dosiye.",
+                   "atLeastOnePage":  "Injira urupapuro-itsinda rinini byibuze 1.",
+                   "selectPagesExtract":  "Hitamo impapuro cyangwa wandike urupapuro rwo gukuramo.",
+                   "couldNotOpen":  "Ntushobora gufungura iyi PDF. Impapuro",
+                   "exportRemaining":  "Nibura page imwe igomba kuguma muri PDF yoherejwe hanze.",
+                   "zipReady":  "Ububiko bwa ZIP bwiteguye gukuramo.",
+                   "pdfReady":  "PDF yawe yiteguye gukuramo.",
+                   "translationNotConfigured":  "Ubuhinduzi ntabwo bwashyizweho. Umuyobozi wurubuga agomba gushyiraho GOOGLE_TRANSLATE_API_KEY kuri seriveri yubusobanuro.",
+                   "translationTooManyRequests":  "Ibyifuzo byinshi byo guhindura. Nyamuneka tegereza gato hanyuma ugerageze.",
+                   "translationFailed":  "Serivise yubuhinduzi ntishobora guhindura iyi nyandiko.",
+                   "translationServerOffline":  "Ntushobora kugera kuri serivisi yubuhinduzi. Reba neza ko seriveri yubusobanuro ikora."
+               },
+    "meta":  {
+                 "title":  "DocuFlow - Ibikoresho bya PDF",
+                 "description":  "Hindura, gabanya ubunini, uhindure ururimi kandi ucunge inyandiko za PDF ukoresheje DocuFlow."
+             }
+}
