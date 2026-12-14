@@ -7,7 +7,32 @@ pdfjsLib.GlobalWorkerOptions.workerSrc = pdfWorker
 const MAX_FILE_SIZE = 100 * 1024 * 1024
 const MAX_TRANSLATION_CHARS = 3500
 const TARGET_BATCH_SIZE = 5
-const RTL_LANGUAGES = new Set(['ar'])
+const RTL_LANGUAGES = new Set(['ar', 'he', 'fa', 'ur'])
+
+const FREE_TRANSLATION_APIS = [
+  {
+    name: 'MyMemory',
+    url: 'https://api.mymemory.translated.net/get',
+    transformParams: (text, source, target) => ({
+      q: text,
+      langpair: `${source || 'auto'}|${target}`,
+    }),
+    parseResponse: (data) => data.responseData?.translatedText || '',
+  },
+  {
+    name: 'LibreTranslate',
+    url: 'https://libretranslate.de/translate',
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    transformParams: (text, source, target) => ({
+      q: text,
+      source: source || 'auto',
+      target,
+      format: 'text',
+    }),
+    parseResponse: (data) => data.translatedText || '',
+  },
+]
 
 function extractPageLines(items) {
   const textItems = items
@@ -115,10 +140,28 @@ function makeChunks(pages) {
   return chunks
 }
 
-function decodeHtmlEntities(value) {
-  const decoder = document.createElement('textarea')
-  decoder.innerHTML = value
-  return decoder.value
+async function translateWithApi(api, texts, sourceLanguage, targetLanguage) {
+  const promises = texts.map(async (text) => {
+    const params = api.transformParams(text, sourceLanguage, targetLanguage)
+    const url = new URL(api.url)
+    if (api.method !== 'POST') {
+      Object.entries(params).forEach(([key, value]) => url.searchParams.append(key, value))
+    }
+
+    const options = {
+      method: api.method || 'GET',
+      headers: api.headers || {},
+    }
+    if (api.method === 'POST') {
+      options.body = JSON.stringify(params)
+    }
+
+    const response = await fetch(url.toString(), options)
+    const data = await response.json()
+    return api.parseResponse(data)
+  })
+
+  return Promise.all(promises)
 }
 
 export async function translatePdfPages(pages, sourceLanguage, targetLanguage, onProgress) {
@@ -132,31 +175,30 @@ export async function translatePdfPages(pages, sourceLanguage, targetLanguage, o
 
   for (let start = 0; start < chunks.length; start += TARGET_BATCH_SIZE) {
     const batch = chunks.slice(start, start + TARGET_BATCH_SIZE)
-    let response
-    try {
-      response = await fetch('/api/translate', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          texts: batch.map(({ text }) => text),
-          target: targetLanguage,
-          ...(detectedLanguage ? { source: detectedLanguage } : {}),
-        }),
-      })
-    } catch {
-      throw new Error('Could not reach the translation service. Check that the translation server is running.')
+    const texts = batch.map(({ text }) => text)
+
+    let translations = []
+    let lastError = null
+
+    for (const api of FREE_TRANSLATION_APIS) {
+      try {
+        translations = await translateWithApi(api, texts, detectedLanguage || 'auto', targetLanguage)
+        if (translations.every(t => t && t.trim())) {
+          break
+        }
+      } catch (error) {
+        lastError = error
+        continue
+      }
     }
 
-    const payload = await response.json().catch(() => ({}))
-    if (!response.ok) throw new Error(payload.error || 'The translation service could not translate this document.')
-    if (!Array.isArray(payload.translations) || payload.translations.length !== batch.length) {
-      throw new Error('The translation service returned an incomplete result.')
+    if (!translations.length || !translations.every(t => t && t.trim())) {
+      if (lastError) throw lastError
+      throw new Error('All translation services failed. Please try again later.')
     }
 
-    payload.translations.forEach((entry, index) => {
-      if (typeof entry.text !== 'string') throw new Error('The translation service returned an invalid result.')
-      if (!detectedLanguage && entry.detectedSourceLanguage) detectedLanguage = entry.detectedSourceLanguage
-      translatedPages[batch[index].pageIndex].push(decodeHtmlEntities(entry.text))
+    translations.forEach((translation, index) => {
+      translatedPages[batch[index].pageIndex].push(translation)
     })
     onProgress?.(20 + Math.round(((start + batch.length) / chunks.length) * 65))
   }

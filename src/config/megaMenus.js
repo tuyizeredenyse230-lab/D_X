@@ -2,7 +2,6 @@ import {
   Apple,
   Archive,
   BookOpen,
-  Bot,
   CircleHelp,
   ClipboardList,
   Combine,
@@ -28,7 +27,6 @@ import {
   ListOrdered,
   LockKeyholeOpen,
   Mail,
-  MessageSquareText,
   Minimize2,
   Monitor,
   Newspaper,
@@ -46,6 +44,10 @@ import {
   TextSearch,
   Type,
   Wrench,
+  Zap,
+  Globe,
+  Users,
+  Lock,
 } from 'lucide-react'
 
 const item = (id, titleKey, to, icon, color, descriptionKey, comingSoon = false) => ({
@@ -71,57 +73,10 @@ const onlineItem = (id, titleKey, to, icon = FileText, comingSoon = false) => it
 
 export const megaMenus = [
   {
-    id: 'ai',
-    titleKey: 'nav.ai',
+    id: 'tools',
+    titleKey: 'nav.allTools',
     layout: 'cards',
-    introKey: 'megaMenu.aiIntro',
-    sections: [{
-      items: [
-        item('chatPdf', 'megaMenu.ai.chatPdf.title', '/ai/chat-pdf', MessageSquareText, '#7c3aed', 'megaMenu.ai.chatPdf.description', true),
-        item('aiPdfEditor', 'megaMenu.ai.pdfEditor.title', '/ai/pdf-editor', FilePenLine, '#2563eb', 'megaMenu.ai.pdfEditor.description', true),
-        item('pdfCopilot', 'megaMenu.ai.pdfCopilot.title', '/ai/pdf-copilot', Bot, '#ef6c45', 'megaMenu.ai.pdfCopilot.description', true),
-        item('pdfSummarizer', 'megaMenu.ai.pdfSummarizer.title', '/ai/pdf-summarizer', FileText, '#16a34a', 'megaMenu.ai.pdfSummarizer.description', true),
-        item('pdfTranslator', 'megaMenu.ai.pdfTranslator.title', '/ai/pdf-translator', Languages, '#db2777', 'megaMenu.ai.pdfTranslator.description'),
-      ],
-    }],
-  },
-  {
-    id: 'software',
-    titleKey: 'nav.pdfSoftware',
-    layout: 'software',
-    sections: [
-      {
-        id: 'software',
-        titleKey: 'megaMenu.softwareTitle',
-        items: [
-          item('windows', 'megaMenu.platforms.windows.title', '/software/windows', Monitor, '#2563eb', 'megaMenu.platforms.windows.description', true),
-          item('macos', 'megaMenu.platforms.macos.title', '/software/macos', Apple, '#ef6c45', 'megaMenu.platforms.macos.description', true),
-          item('ios', 'megaMenu.platforms.ios.title', '/software/ios', Smartphone, '#dc2626', 'megaMenu.platforms.ios.description', true),
-          item('android', 'megaMenu.platforms.android.title', '/software/android', Smartphone, '#16a34a', 'megaMenu.platforms.android.description', true),
-        ],
-      },
-      {
-        id: 'features',
-        titleKey: 'megaMenu.featuresTitle',
-        items: [
-          existingTool('editPdf', 'megaMenu.features.editPdf', '/annotate-pdf', FilePenLine),
-          existingTool('convertPdf', 'megaMenu.features.convertPdf', '/pdf-to-word', FileDown),
-          existingTool('mergePdf', 'tools.mergePdf.0', '/merge-pdf', Combine),
-          existingTool('splitPdf', 'tools.splitPdf.0', '/split-pdf', Scissors),
-          existingTool('compressPdf', 'tools.compressPdf.0', '/compress-pdf', Minimize2),
-          existingTool('organizePdf', 'megaMenu.features.organizePdf', '/reorder-pdf-pages', GripVertical),
-          item('ocrPdf', 'megaMenu.features.ocrPdf', '/software/ocr-pdf', ScanText, '#2563eb', undefined, true),
-          existingTool('signPdf', 'tools.signPdf.0', '/sign-pdf', Signature),
-          existingTool('pdfForm', 'tools.fillPdf.0', '/fill-pdf-form', ClipboardList),
-          item('readPdf', 'megaMenu.features.readPdf', '/software/read-pdf', BookOpen, '#2563eb', undefined, true),
-        ],
-      },
-    ],
-  },
-  {
-    id: 'online',
-    titleKey: 'nav.pdfOnlineTools',
-    layout: 'online',
+    introKey: 'megaMenu.toolsIntro',
     sections: [
       {
         id: 'convert',
@@ -129,8 +84,8 @@ export const megaMenus = [
         items: [
           existingTool('pdfToWord', 'tools.pdfToWord.0', '/pdf-to-word', FileDown),
           existingTool('wordToPdf', 'tools.wordToPdf.0', '/word-to-pdf', FileInput),
-          onlineItem('pdfToJpg', 'megaMenu.online.pdfToJpg', '/online/pdf-to-jpg', FileImage, true),
           existingTool('jpgToPdf', 'tools.jpgToPdf.0', '/jpg-to-pdf', Image),
+          onlineItem('pdfToJpg', 'megaMenu.online.pdfToJpg', '/online/pdf-to-jpg', FileImage, true),
           onlineItem('pdfToExcel', 'megaMenu.online.pdfToExcel', '/online/pdf-to-excel', FileSpreadsheet, true),
           onlineItem('excelToPdf', 'megaMenu.online.excelToPdf', '/online/excel-to-pdf', TableProperties, true),
           onlineItem('pdfToPowerpoint', 'megaMenu.online.pdfToPowerpoint', '/online/pdf-to-powerpoint', Presentation, true),
@@ -217,27 +172,90 @@ export const megaMenus = [
     ],
   },
   {
-    id: 'utilities',
-    titleKey: 'nav.utilities',
+    id: 'compare',
+    titleKey: 'nav.compare',
     layout: 'cards',
+    introKey: 'megaMenu.compareIntro',
     sections: [{
       items: [
-        item('comparePdf', 'megaMenu.utilities.comparePdf.title', '/utilities/compare-pdf', GitCompare, '#7c3aed', 'megaMenu.utilities.comparePdf.description', true),
-        item('countPdfPages', 'megaMenu.utilities.countPages.title', '/utilities/count-pages', Hash, '#2563eb', 'megaMenu.utilities.countPages.description', true),
-        item('extractImages', 'megaMenu.utilities.extractImages.title', '/utilities/extract-images', Image, '#ef6c45', 'megaMenu.utilities.extractImages.description', true),
-        item('extractText', 'megaMenu.utilities.extractText.title', '/utilities/extract-text', TextSearch, '#16a34a', 'megaMenu.utilities.extractText.description', true),
-        item('metadata', 'megaMenu.utilities.metadata.title', '/utilities/metadata', ClipboardList, '#db2777', 'megaMenu.utilities.metadata.description', true),
-        item('pageNumbering', 'megaMenu.utilities.pageNumbering.title', '/utilities/page-numbering', ListOrdered, '#7c3aed', 'megaMenu.utilities.pageNumbering.description', true),
-        item('fileInfo', 'megaMenu.utilities.fileInfo.title', '/utilities/file-info', FileText, '#2563eb', 'megaMenu.utilities.fileInfo.description', true),
-        item('pdfToZip', 'megaMenu.utilities.pdfToZip.title', '/utilities/pdf-to-zip', FileArchive, '#ef6c45', 'megaMenu.utilities.pdfToZip.description', true),
-        item('zipToPdf', 'megaMenu.utilities.zipToPdf.title', '/utilities/zip-to-pdf', Archive, '#16a34a', 'megaMenu.utilities.zipToPdf.description', true),
+        item('comparePdfGear', 'megaMenu.compare.pdfGear', '/compare/pdf-kigali-vs-pdf-gear', GitCompare, '#7c3aed', 'megaMenu.compare.pdfGearDesc'),
+        item('compareSmallpdf', 'megaMenu.compare.smallpdf', '/compare/pdf-kigali-vs-smallpdf', GitCompare, '#ef6c45', 'megaMenu.compare.smallpdfDesc'),
+        item('compareILovePDF', 'megaMenu.compare.ilovepdf', '/compare/pdf-kigali-vs-ilovepdf', GitCompare, '#16a34a', 'megaMenu.compare.ilovepdfDesc'),
+        item('compareAdobe', 'megaMenu.compare.adobe', '/compare/pdf-kigali-vs-adobe-acrobat', GitCompare, '#db2777', 'megaMenu.compare.adobeDesc'),
+        item('comparePDF24', 'megaMenu.compare.pdf24', '/compare/pdf-kigali-vs-pdf24', GitCompare, '#2563eb', 'megaMenu.compare.pdf24Desc'),
       ],
     }],
+  },
+  {
+    id: 'use-cases',
+    titleKey: 'nav.useCases',
+    layout: 'cards',
+    introKey: 'megaMenu.useCasesIntro',
+    sections: [{
+      items: [
+        item('mergePdfs', 'megaMenu.useCases.mergePdfs', '/use-cases/merge-multiple-pdfs', Combine, '#2563eb', 'megaMenu.useCases.mergePdfsDesc'),
+        item('compressEmail', 'megaMenu.useCases.compressEmail', '/use-cases/compress-pdf-for-email', Minimize2, '#ef6c45', 'megaMenu.useCases.compressEmailDesc'),
+        item('convertWord', 'megaMenu.useCases.convertWord', '/use-cases/convert-pdf-to-word-for-editing', FileDown, '#16a34a', 'megaMenu.useCases.convertWordDesc'),
+        item('signDocs', 'megaMenu.useCases.signDocs', '/use-cases/sign-pdf-documents-online', Signature, '#7c3aed', 'megaMenu.useCases.signDocsDesc'),
+        item('translateDocs', 'megaMenu.useCases.translateDocs', '/use-cases/translate-pdf-documents', Languages, '#db2777', 'megaMenu.useCases.translateDocsDesc'),
+        item('protectPwd', 'megaMenu.useCases.protectPwd', '/use-cases/protect-pdf-with-password', LockKeyholeOpen, '#16a34a', 'megaMenu.useCases.protectPwdDesc'),
+        item('splitLarge', 'megaMenu.useCases.splitLarge', '/use-cases/split-large-pdf-files', Scissors, '#2563eb', 'megaMenu.useCases.splitLargeDesc'),
+        item('jpgToPdf', 'megaMenu.useCases.jpgToPdf', '/use-cases/convert-jpg-to-pdf', Image, '#ef6c45', 'megaMenu.useCases.jpgToPdfDesc'),
+      ],
+    }],
+  },
+  {
+    id: 'features',
+    titleKey: 'nav.features',
+    layout: 'cards',
+    introKey: 'megaMenu.featuresPageIntro',
+    sections: [{
+      items: [
+        item('batchProcessing', 'megaMenu.features.batchProcessing', '/features/batch-pdf-processing', Zap, '#7c3aed', 'megaMenu.features.batchProcessingDesc'),
+        item('offlineTools', 'megaMenu.features.offlineTools', '/features/offline-pdf-tools', Globe, '#ef6c45', 'megaMenu.features.offlineToolsDesc'),
+        item('privacyFirst', 'megaMenu.features.privacyFirst', '/features/privacy-first-pdf-processing', ShieldCheck, '#16a34a', 'megaMenu.features.privacyFirstDesc'),
+        item('noSignup', 'megaMenu.features.noSignup', '/features/no-signup-pdf-tools', Users, '#db2777', 'megaMenu.features.noSignupDesc'),
+      ],
+    }],
+  },
+  {
+    id: 'software',
+    titleKey: 'nav.pdfSoftware',
+    layout: 'software',
+    sections: [
+      {
+        id: 'software',
+        titleKey: 'megaMenu.softwareTitle',
+        items: [
+          item('windows', 'megaMenu.platforms.windows.title', '/software/windows', Monitor, '#2563eb', 'megaMenu.platforms.windows.description', true),
+          item('macos', 'megaMenu.platforms.macos.title', '/software/macos', Apple, '#ef6c45', 'megaMenu.platforms.macos.description', true),
+          item('ios', 'megaMenu.platforms.ios.title', '/software/ios', Smartphone, '#dc2626', 'megaMenu.platforms.ios.description', true),
+          item('android', 'megaMenu.platforms.android.title', '/software/android', Smartphone, '#16a34a', 'megaMenu.platforms.android.description', true),
+        ],
+      },
+      {
+        id: 'features',
+        titleKey: 'megaMenu.featuresTitle',
+        items: [
+          existingTool('editPdf', 'megaMenu.features.editPdf', '/annotate-pdf', FilePenLine),
+          existingTool('convertPdf', 'megaMenu.features.convertPdf', '/pdf-to-word', FileDown),
+          existingTool('mergePdf', 'tools.mergePdf.0', '/merge-pdf', Combine),
+          existingTool('splitPdf', 'tools.splitPdf.0', '/split-pdf', Scissors),
+          existingTool('compressPdf', 'tools.compressPdf.0', '/compress-pdf', Minimize2),
+          existingTool('organizePdf', 'megaMenu.features.organizePdf', '/reorder-pdf-pages', GripVertical),
+          item('ocrPdf', 'megaMenu.features.ocrPdf', '/software/ocr-pdf', ScanText, '#2563eb', undefined, true),
+          existingTool('signPdf', 'tools.signPdf.0', '/sign-pdf', Signature),
+          existingTool('pdfForm', 'tools.fillPdf.0', '/fill-pdf-form', ClipboardList),
+          item('readPdf', 'megaMenu.features.readPdf', '/software/read-pdf', BookOpen, '#2563eb', undefined, true),
+        ],
+      },
+    ],
   },
   {
     id: 'resources',
     titleKey: 'nav.resources',
     layout: 'cards',
+    introKey: 'megaMenu.resourcesIntro',
     sections: [{
       items: [
         item('about', 'megaMenu.resources.about.title', '/about', BookOpen, '#2563eb', 'megaMenu.resources.about.description'),

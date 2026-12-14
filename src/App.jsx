@@ -18,8 +18,12 @@ import ExtractPDFPages from './pages/ExtractPDFPages'
 import ReorderPDFPages from './pages/ReorderPDFPages'
 import TranslatePDF from './pages/TranslatePDF'
 import ComingSoon from './pages/ComingSoon'
+import ComparePage from './pages/ComparePage'
+import UseCasePage from './pages/UseCasePage'
+import FeaturePage from './pages/FeaturePage'
 
 const PdfToolPage = lazy(() => import('./pages/PdfToolPage'))
+const Terms = lazy(() => import('./pages/Terms'))
 
 export default function App() {
   const { t, i18n } = useTranslation()
@@ -35,7 +39,6 @@ export default function App() {
         <Route path="/" element={<Home />} />
         <Route path="/pdf-to-word" element={<PDFToWord />} />
         <Route path="/translate-pdf" element={<TranslatePDF />} />
-        <Route path="/ai/pdf-translator" element={<TranslatePDF />} />
         <Route path="/jpg-to-pdf" element={<JPGToPDF />} />
         <Route path="/compress-pdf" element={<CompressPDF />} />
         <Route path="/merge-pdf" element={<MergePDF />} />
@@ -52,6 +55,31 @@ export default function App() {
         <Route path="/unlock-pdf" element={<Suspense fallback={<main className="tool-page">{t('common.loading')}</main>}><PdfToolPage key="unlock" mode="unlock" /></Suspense>} />
         <Route path="/about" element={<About />} />
         <Route path="/privacy" element={<Privacy />} />
+        <Route path="/terms" element={<Terms />} />
+
+        {/* pSEO Comparison Pages */}
+        <Route path="/compare/pdf-kigali-vs-pdf-gear" element={<ComparePage competitorId="pdf-gear" />} />
+        <Route path="/compare/pdf-kigali-vs-smallpdf" element={<ComparePage competitorId="smallpdf" />} />
+        <Route path="/compare/pdf-kigali-vs-ilovepdf" element={<ComparePage competitorId="ilovepdf" />} />
+        <Route path="/compare/pdf-kigali-vs-adobe-acrobat" element={<ComparePage competitorId="adobe-acrobat" />} />
+        <Route path="/compare/pdf-kigali-vs-pdf24" element={<ComparePage competitorId="pdf24" />} />
+
+        {/* pSEO Use Case Pages */}
+        <Route path="/use-cases/merge-multiple-pdfs" element={<UseCasePage useCaseId="merge-multiple-pdfs" />} />
+        <Route path="/use-cases/compress-pdf-for-email" element={<UseCasePage useCaseId="compress-pdf-for-email" />} />
+        <Route path="/use-cases/convert-pdf-to-word-for-editing" element={<UseCasePage useCaseId="convert-pdf-to-word-for-editing" />} />
+        <Route path="/use-cases/sign-pdf-documents-online" element={<UseCasePage useCaseId="sign-pdf-documents-online" />} />
+        <Route path="/use-cases/translate-pdf-documents" element={<UseCasePage useCaseId="translate-pdf-documents" />} />
+        <Route path="/use-cases/protect-pdf-with-password" element={<UseCasePage useCaseId="protect-pdf-with-password" />} />
+        <Route path="/use-cases/split-large-pdf-files" element={<UseCasePage useCaseId="split-large-pdf-files" />} />
+        <Route path="/use-cases/convert-jpg-to-pdf" element={<UseCasePage useCaseId="convert-jpg-to-pdf" />} />
+
+        {/* pSEO Feature Pages */}
+        <Route path="/features/batch-pdf-processing" element={<FeaturePage featureId="batch-pdf-processing" />} />
+        <Route path="/features/offline-pdf-tools" element={<FeaturePage featureId="offline-pdf-tools" />} />
+        <Route path="/features/privacy-first-pdf-processing" element={<FeaturePage featureId="privacy-first-pdf-processing" />} />
+        <Route path="/features/no-signup-pdf-tools" element={<FeaturePage featureId="no-signup-pdf-tools" />} />
+
         <Route path="*" element={<ComingSoon />} />
       </Routes>
       <Footer />

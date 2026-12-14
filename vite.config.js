@@ -2,12 +2,19 @@ import react from '@vitejs/plugin-react'
 import { defineConfig } from 'vite'
 import tailwindcss from '@tailwindcss/vite'
 
-// https://vite.dev/config/
 export default defineConfig({
   plugins: [react(), tailwindcss()],
-  server: {
-    proxy: {
-      '/api': 'http://localhost:3001',
+  build: {
+    outDir: 'dist',
+    sourcemap: true,
+    rollupOptions: {
+      output: {
+        manualChunks: (id) => {
+          if (id.includes('pdf-lib')) return 'pdf-lib'
+          if (id.includes('pdfjs-dist')) return 'pdfjs'
+          if (id.includes('react') || id.includes('react-dom') || id.includes('react-router') || id.includes('i18next')) return 'vendor'
+        },
+      },
     },
   },
 })

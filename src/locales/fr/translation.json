@@ -15,11 +15,13 @@
                 "unlock":  "Déverrouiller PDF",
                 "language":  "Sélectionnez la langue",
                 "primary":  "Navigation principale",
-                "ai":  "IA",
                 "pdfSoftware":  "PDF",
                 "pdfOnlineTools":  "PDF Outils en ligne",
                 "utilities":  "Utilitaires",
-                "resources":  "Ressources"
+                "resources":  "Ressources",
+                "compare": "Comparer",
+                "useCases": "Cas d'Utilisation",
+                "features": "Fonctionnalités"
             },
     "megaMenu": {
         "aiIntro": "Outils intelligents pour vous aider à travailler avec des documents PDF.",

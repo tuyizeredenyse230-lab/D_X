@@ -15,14 +15,22 @@
     "unlock": "Unlock PDF",
     "language": "Select language",
     "primary": "Primary navigation",
-    "ai": "AI",
     "pdfSoftware": "PDF Software",
     "pdfOnlineTools": "PDF Online Tools",
     "utilities": "Utilities",
-    "resources": "Resources"
+    "resources": "Resources",
+    "compare": "Compare",
+    "useCases": "Use Cases",
+    "features": "Features"
   },
   "megaMenu": {
-    "aiIntro": "Intelligent tools to help you work with PDF documents.",
+    "convertIntro": "Convert PDF files to and from various formats including Word, JPG, Excel, PowerPoint, and more.",
+    "organizeIntro": "Organize your PDF pages - merge, split, rotate, delete, extract, and reorder pages.",
+    "editIntro": "Edit PDF content with annotations, text, highlights, watermarks, and drawing tools.",
+    "compressIntro": "Reduce PDF file size while maintaining quality with multiple compression levels.",
+    "securityIntro": "Secure your PDFs with passwords, encryption, digital signatures, and redaction.",
+    "formsIntro": "Fill, create, edit, and sign PDF forms directly in your browser.",
+    "translateIntro": "Translate PDF documents into multiple languages using browser-based translation.",
     "softwareTitle": "Software",
     "featuresTitle": "Features",
     "categories": {
@@ -36,42 +44,20 @@
     },
     "platforms": {
       "windows": {
-        "title": "DocuFlow for Windows",
+        "title": "PDF Kigali for Windows",
         "description": "Powerful PDF tools for Windows to edit, convert and manage documents."
       },
       "macos": {
-        "title": "DocuFlow for macOS",
+        "title": "PDF Kigali for macOS",
         "description": "Professional PDF workflows for Mac users."
       },
       "ios": {
-        "title": "DocuFlow for iOS",
+        "title": "PDF Kigali for iOS",
         "description": "Manage and edit PDF documents on iPhone and iPad."
       },
       "android": {
-        "title": "DocuFlow for Android",
+        "title": "PDF Kigali for Android",
         "description": "Access PDF editing and conversion tools on Android."
-      }
-    },
-    "ai": {
-      "chatPdf": {
-        "title": "Chat PDF",
-        "description": "Chat with your PDF documents using AI. Ask questions and get instant answers."
-      },
-      "pdfEditor": {
-        "title": "AI PDF Editor",
-        "description": "Edit and improve PDF documents using AI-powered editing tools."
-      },
-      "pdfCopilot": {
-        "title": "PDF Copilot",
-        "description": "Your intelligent PDF assistant for interacting with documents."
-      },
-      "pdfSummarizer": {
-        "title": "AI PDF Summarizer",
-        "description": "Summarize long PDF documents into clear and concise information."
-      },
-      "pdfTranslator": {
-        "title": "AI PDF Translator",
-        "description": "Translate PDF documents into multiple languages."
       }
     },
     "features": {
@@ -155,11 +141,11 @@
     },
     "resources": {
       "about": {
-        "title": "About DocuFlow",
-        "description": "Learn about DocuFlow and our mission."
+        "title": "About PDF Kigali",
+        "description": "Learn about PDF Kigali and our mission."
       },
       "howToUse": {
-        "title": "How to Use DocuFlow",
+        "title": "How to Use PDF Kigali",
         "description": "Learn how to use our PDF tools step by step."
       },
       "tutorials": {
@@ -168,7 +154,7 @@
       },
       "help": {
         "title": "Help Center",
-        "description": "Find assistance and answers about DocuFlow."
+        "description": "Find assistance and answers about PDF Kigali."
       },
       "faq": {
         "title": "Frequently Asked Questions",
@@ -176,15 +162,15 @@
       },
       "contact": {
         "title": "Contact Us",
-        "description": "Get in touch with the DocuFlow team."
+        "description": "Get in touch with the PDF Kigali team."
       },
       "privacy": {
         "title": "Privacy Policy",
-        "description": "Learn how DocuFlow handles user privacy."
+        "description": "Learn how PDF Kigali handles user privacy."
       },
       "terms": {
         "title": "Terms of Service",
-        "description": "Read the terms and conditions of using DocuFlow."
+        "description": "Read the terms and conditions of using PDF Kigali."
       },
       "blog": {
         "title": "Blog",
@@ -195,36 +181,80 @@
     "comingSoonDescription": "This tool is planned but is not available yet. We will update this page when it is ready.",
     "notFoundLabel": "PAGE NOT FOUND",
     "notFoundTitle": "We couldn't find this page.",
-    "notFoundDescription": "The page may have moved or the address may be incorrect."
+    "notFoundDescription": "The page may have moved or the address may be incorrect.",
+    "toolsIntro": "All PDF tools organized by category. Convert, organize, edit, compress, secure, and translate your documents.",
+    "compareIntro": "Compare PDF Kigali with other popular PDF tools. See why PDF Kigali is the best free alternative.",
+    "useCasesIntro": "Discover how PDF Kigali solves real-world document challenges. Step-by-step guides for common tasks.",
+    "featuresPageIntro": "Explore the unique features that make PDF Kigali the best choice for privacy-first PDF processing.",
+    "compare": {
+      "pdfGear": "PDF Kigali vs PDF Gear",
+      "pdfGearDesc": "Compare features, pricing, and privacy between PDF Kigali and PDF Gear.",
+      "smallpdf": "PDF Kigali vs Smallpdf",
+      "smallpdfDesc": "See why PDF Kigali beats Smallpdf on price, privacy, and no daily limits.",
+      "ilovepdf": "PDF Kigali vs iLovePDF",
+      "ilovepdfDesc": "Compare PDF Kigali with iLovePDF for free, unlimited PDF processing.",
+      "adobe": "PDF Kigali vs Adobe Acrobat",
+      "adobeDesc": "Free alternative to Adobe Acrobat Pro - compare features and pricing.",
+      "pdf24": "PDF Kigali vs PDF24 Tools",
+      "pdf24Desc": "Compare two free PDF tool suites - see which fits your workflow better."
+    },
+    "useCases": {
+      "mergePdfs": "Merge Multiple PDFs",
+      "mergePdfsDesc": "Combine invoices, reports, and scanned documents into one organized PDF.",
+      "compressEmail": "Compress PDF for Email",
+      "compressEmailDesc": "Reduce file size to meet attachment limits while keeping documents readable.",
+      "convertWord": "Convert PDF to Word",
+      "convertWordDesc": "Extract text and formatting for easy editing in Microsoft Word.",
+      "signDocs": "Sign PDF Documents",
+      "signDocsDesc": "Add legally binding e-signatures to contracts, forms, and agreements.",
+      "translateDocs": "Translate PDF Documents",
+      "translateDocsDesc": "Translate PDFs into 100+ languages while preserving page layout.",
+      "protectPwd": "Protect PDF with Password",
+      "protectPwdDesc": "Encrypt sensitive documents with AES-256 and permission controls.",
+      "splitLarge": "Split Large PDF Files",
+      "splitLargeDesc": "Divide big PDFs by page ranges, equal groups, or individual pages.",
+      "jpgToPdf": "Convert JPG to PDF",
+      "jpgToPdfDesc": "Turn photos, scans, and screenshots into professional PDF documents."
+    },
+    "features": {
+      "batchProcessing": "Batch PDF Processing",
+      "batchProcessingDesc": "Process multiple files at once with consistent settings - no queue waiting.",
+      "offlineTools": "Offline-Capable PDF Tools",
+      "offlineToolsDesc": "Works without internet after first load - ideal for secure environments.",
+      "privacyFirst": "Privacy-First Processing",
+      "privacyFirstDesc": "Your documents never leave your browser - zero server uploads for core tools.",
+      "noSignup": "No Sign-Up Required",
+      "noSignupDesc": "Instant access, no accounts, no tracking - just open and start working."
+    }
   },
   "meta": {
-    "title": "DocuFlow - PDF Tools",
-    "description": "Convert, compress, translate, and manage PDF documents with DocuFlow."
+    "title": "PDF Kigali - Free Online PDF Tools | Convert, Compress, Edit & Organize PDFs",
+    "description": "PDF Kigali offers free, browser-based PDF tools to convert, compress, merge, split, edit, sign, and translate PDFs. No installation required. Process files locally for privacy. Alternative to PDF Gear, SmallPDF, iLovePDF."
   },
   "home": {
-    "eyebrow": "Modern document workspace",
+    "eyebrow": "Free online PDF tools",
     "titleStart": "All Your PDF Tools in",
     "titleEnd": "One Place",
-    "description": "Convert, compress, translate, and manage your PDF documents quickly with a focused set of browser-based tools.",
+    "description": "Convert, compress, merge, split, edit, sign, and translate PDFs instantly in your browser. No signup, no installation, completely free. A PDF Gear alternative.",
     "searchPlaceholder": "Search PDF tools...",
     "findTool": "Find a tool",
-    "localPrivacy": "Most PDF tools process files locally on your device",
-    "secure": "Secure",
-    "fast": "Fast conversion",
+    "localPrivacy": "Your files stay on your device - processed locally in your browser",
+    "secure": "Secure & Private",
+    "fast": "Fast Processing",
     "popular": "POPULAR TOOLS",
     "toolSectionTitle": "Everything you need, in one place",
-    "toolSectionDescription": "Fast, simple tools built for everyday document work.",
-    "whyChoose": "WHY CHOOSE US",
+    "toolSectionDescription": "Fast, simple tools built for everyday document work. Like PDF Gear but free and online.",
+    "whyChoose": "WHY CHOOSE PDF KIGALI",
     "benefitsTitle": "Built for a simpler document experience",
     "howItWorks": "HOW IT WORKS",
     "stepsTitle": "Three steps. One clean result.",
     "benefits": {
-      "free": ["Free PDF tools", "Use essential document tools at no cost."],
+      "free": ["Free PDF tools", "Use essential document tools at no cost - forever free."],
       "account": ["No account required", "Start working immediately without signing up."],
-      "local": ["Local processing", "Your documents remain in your browser."],
+      "local": ["Local processing", "Your documents remain in your browser - privacy first."],
       "simple": ["Simple interface", "Clear controls and an easy, focused workflow."],
       "fast": ["Fast workflow", "Process files in seconds without server waits."],
-      "private": ["Privacy-focused", "Most tools run locally; translation sends extracted text to its provider."]
+      "private": ["Privacy-focused", "Most tools run locally; translation uses free APIs directly from browser."]
     },
     "steps": [
       ["Select your document", "Upload a PDF, JPG, or DOCX file from your device."],
@@ -251,13 +281,13 @@
     "unlockPdf": ["Unlock PDF", "Remove protection using the correct password."]
   },
   "footer": {
-    "description": "Simple, private document tools that run directly in your browser.",
+    "description": "Simple, private document tools that run directly in your browser. Free alternative to PDF Gear, SmallPDF, and iLovePDF.",
     "tools": "PDF Tools",
     "company": "Company",
     "about": "About",
     "privacy": "Privacy Policy",
     "terms": "Terms of Use",
-    "copyright": "© {{year}} DocuFlow. All rights reserved."
+    "copyright": "© {{year}} PDF Kigali. All rights reserved."
   },
   "common": {
     "home": "Home",
@@ -366,12 +396,12 @@
   },
   "translate": {
     "title": "Translate PDF",
-    "description": "Translate selectable text in a PDF and create a new translated document.",
+    "description": "Translate selectable text in a PDF and create a new translated document using free translation APIs.",
     "dropPdf": "Drop a PDF here",
     "chooseDevice": "or select a file from your device",
     "choosePdf": "Choose PDF File",
     "infoTitle": "Translate your document",
-    "infoDescription": "Text is extracted in your browser and sent to the translation service. Your original PDF is never uploaded.",
+    "infoDescription": "Text is extracted in your browser and translated using free APIs. Your original PDF is never uploaded.",
     "from": "Translate From",
     "to": "Translate To",
     "autoDetect": "Auto Detect",
@@ -393,14 +423,14 @@
     "limitations": "Scanned pages require OCR, which is not included. Text-based pages are recreated with Unicode-capable browser fonts; original illustrations and complex layout are not retained, and translated text in the output is not selectable.",
     "scanOnly": "No selectable text was found. This appears to be a scanned PDF; OCR is not available in this tool.",
     "partialScan": "Some pages could not be translated because no selectable text was found (pages {{pages}}). These are likely scanned pages; OCR is not available, so placeholder text is included instead.",
-    "privacy": "Your PDF stays in the browser. Extracted text is sent to Google Cloud Translation through this site's translation server.",
+    "privacy": "Your PDF stays in the browser. Extracted text is sent to free translation APIs directly from your browser.",
     "processingError": "The PDF could not be translated. Please try another file.",
     "fileNotPdf": "That file is not a PDF. Choose a PDF document to continue.",
     "fileEmpty": "This PDF file is empty. Choose another document.",
     "fileTooLarge": "This PDF is larger than the 100 MB file limit.",
     "badPdf": "This PDF is invalid, corrupted, or could not be opened.",
     "passwordPdf": "This PDF is password-protected. Unlock it before translating.",
-    "serverOffline": "Could not reach the translation service. Check that the translation server is running.",
+    "serverOffline": "Translation service unavailable. Please try again later.",
     "providerError": "The translation service could not translate this document.",
     "incomplete": "The translation service returned an incomplete result.",
     "invalidResult": "The translation service returned an invalid result.",
@@ -518,7 +548,7 @@
     "fillDescription": "Complete interactive PDF fields or place text on a non-interactive form.",
     "signDescription": "Add a drawn, typed, or uploaded electronic signature to your PDF.",
     "protectDescription": "Encrypt a PDF with an opening password and optional permission restrictions.",
-    "unlockDescription": "Remove password protection when you know the document’s password."
+    "unlockDescription": "Remove password protection when you know the document's password."
   },
   "editor": {
     "pageEditor": "PDF page editor",
@@ -536,8 +566,8 @@
     "next": "Next"
   },
   "about": {
-    "title": "About DocuFlow",
-    "description": "DocuFlow is a focused set of browser-based PDF productivity tools. It is designed to make everyday document tasks simple while keeping document content on the user's device.",
+    "title": "About PDF Kigali",
+    "description": "PDF Kigali is a focused set of browser-based PDF productivity tools. It is designed to make everyday document tasks simple while keeping document content on the user's device. A free alternative to PDF Gear, SmallPDF, and iLovePDF.",
     "local": "Local by default",
     "localDescription": "Conversions run in browser memory using established JavaScript libraries.",
     "noAccount": "No account",
@@ -547,13 +577,13 @@
   },
   "privacy": {
     "title": "Privacy Policy",
-    "description": "Most DocuFlow tools process documents locally in your browser. Translate PDF extracts text in your browser and sends that text to Google Cloud Translation through this site's server to perform the requested translation. The PDF itself is not sent to the translation provider.",
+    "description": "Most PDF Kigali tools process documents locally in your browser. Translate PDF extracts text in your browser and sends that text to free translation APIs directly from your browser. The PDF itself is never uploaded to our servers.",
     "storageTitle": "Document storage",
-    "storage": "Files remain in browser memory while a tool is open. We do not maintain a remote document database or document upload service. For translation, extracted text is sent to Google Cloud Translation and handled under Google's applicable service terms and data policies.",
+    "storage": "Files remain in browser memory while a tool is open. We do not maintain a remote document database or document upload service. For translation, extracted text is sent to free translation APIs and handled under their applicable service terms and data policies.",
     "downloadsTitle": "Downloads",
     "downloads": "Generated files are created as local browser blobs and can be downloaded directly to your device.",
     "thirdPartyTitle": "Third-party services",
-    "thirdParty": "The Translate PDF tool uses Google Cloud Translation. No OCR service is currently used."
+    "thirdParty": "The Translate PDF tool uses free translation APIs (MyMemory, LibreTranslate). No OCR service is currently used."
   },
   "errors": {
     "processing": "The operation could not be completed. Please try again.",
@@ -586,10 +616,6 @@
     "couldNotOpen": "Could not open this PDF.",
     "exportRemaining": "At least one page must remain in the exported PDF.",
     "zipReady": "Your ZIP archive is ready to download.",
-    "pdfReady": "Your PDF is ready to download.",
-    "translationNotConfigured": "Translation is not configured. The site administrator must set GOOGLE_TRANSLATE_API_KEY on the translation server.",
-    "translationTooManyRequests": "Too many translation requests. Please wait a minute and try again.",
-    "translationFailed": "The translation service could not translate this document.",
-    "translationServerOffline": "Could not reach the translation service. Check that the translation server is running."
+    "pdfReady": "Your PDF is ready to download."
   }
 }

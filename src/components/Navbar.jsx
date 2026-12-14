@@ -105,7 +105,7 @@ export default function Navbar() {
       <div className="nav-inner" ref={navRef}>
         <Link className="brand" to="/" onClick={closeMenus}>
           <span className="brand-mark"><FileText size={22} /></span>
-          <span>Docu<span>Flow</span></span>
+          <span>PDF <span>Kigali</span></span>
         </Link>
 
         <nav className={mobileOpen ? 'nav-links open' : 'nav-links'} id="primary-navigation" aria-label={t('nav.primary')}>
