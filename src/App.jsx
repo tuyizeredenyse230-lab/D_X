@@ -21,6 +21,9 @@ import ComingSoon from './pages/ComingSoon'
 import ComparePage from './pages/ComparePage'
 import UseCasePage from './pages/UseCasePage'
 import FeaturePage from './pages/FeaturePage'
+import LocalizedPage from './pages/LocalizedPage'
+import RootPage from './pages/RootPage'
+import TemplatesPage from './pages/TemplatesPage'
 
 const PdfToolPage = lazy(() => import('./pages/PdfToolPage'))
 const Terms = lazy(() => import('./pages/Terms'))
@@ -79,6 +82,11 @@ export default function App() {
         <Route path="/features/offline-pdf-tools" element={<FeaturePage featureId="offline-pdf-tools" />} />
         <Route path="/features/privacy-first-pdf-processing" element={<FeaturePage featureId="privacy-first-pdf-processing" />} />
         <Route path="/features/no-signup-pdf-tools" element={<FeaturePage featureId="no-signup-pdf-tools" />} />
+
+        {/* Programmatic SEO pages from Smallpdf URLs CSV */}
+        <Route path="/templates/*" element={<TemplatesPage />} />
+        <Route path="/:lang/:rest*" element={<LocalizedPage />} />
+        <Route path="/:tool" element={<RootPage />} />
 
         <Route path="*" element={<ComingSoon />} />
       </Routes>

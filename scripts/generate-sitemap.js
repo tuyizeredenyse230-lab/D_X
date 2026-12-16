@@ -5,7 +5,9 @@ const BASE_URL = 'https://pdfkigali.netlify.app'
 const OUTPUT_DIR = 'dist'
 const OUTPUT_FILE = 'sitemap.xml'
 
-const routes = [
+const PSEO_PATHS_PATH = path.join('src', 'data', 'pseoPaths.json')
+
+const staticRoutes = [
   { path: '', changefreq: 'weekly', priority: 1.0 },
   { path: '/about', changefreq: 'monthly', priority: 0.8 },
   { path: '/privacy', changefreq: 'yearly', priority: 0.5 },
@@ -73,11 +75,25 @@ const routes = [
   { path: '/features/no-signup-pdf-tools', changefreq: 'monthly', priority: 0.7 },
 ]
 
+let pseoRoutes = []
+try {
+  const pseoPaths = JSON.parse(fs.readFileSync(PSEO_PATHS_PATH, 'utf8'))
+  pseoRoutes = Object.values(pseoPaths).map(({ path: p, changefreq = 'monthly' }) => ({
+    path: p,
+    changefreq,
+    priority: 0.6,
+  }))
+} catch (err) {
+  console.warn('Could not read pseoPaths.json, skipping pSEO sitemap entries:', err.message)
+}
+
+const routes = [...staticRoutes, ...pseoRoutes]
+
 function generateSitemap() {
   const today = new Date().toISOString().split('T')[0]
 
-  const urlEntries = routes.map(({ path, changefreq, priority }) => `  <url>
-    <loc>${BASE_URL}${path}</loc>
+  const urlEntries = routes.map(({ path: p, changefreq, priority }) => `  <url>
+    <loc>${BASE_URL}${p}</loc>
     <lastmod>${today}</lastmod>
     <changefreq>${changefreq}</changefreq>
     <priority>${priority}</priority>
@@ -91,7 +107,7 @@ ${urlEntries}
 
   const outputPath = path.join(OUTPUT_DIR, OUTPUT_FILE)
   fs.writeFileSync(outputPath, sitemap)
-  console.log(`Sitemap generated at ${outputPath} with ${routes.length} URLs`)
+  console.log(`Sitemap generated at ${outputPath} with ${routes.length} URLs (${staticRoutes.length} static + ${pseoRoutes.length} pSEO)`)
 }
 
 generateSitemap()
