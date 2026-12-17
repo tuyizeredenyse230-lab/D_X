@@ -225,6 +225,62 @@
       "privacyFirstDesc": "Your documents never leave your browser - zero server uploads for core tools.",
       "noSignup": "No Sign-Up Required",
       "noSignupDesc": "Instant access, no accounts, no tracking - just open and start working."
+    },
+    "nav": {
+      "blog": "Blog",
+      "templates": "Templates"
+    },
+    "megaMenu": {
+      "blogIntro": "Explore the PDF Kigali blog for guides, tutorials, and PDF productivity tips.",
+      "blog": {
+        "howTo": "How-To Guides",
+        "howToDesc": "Step-by-step tutorials for PDF tasks",
+        "productUpdates": "Product Updates",
+        "productUpdatesDesc": "Latest news and features from PDF Kigali",
+        "compare": "Comparisons",
+        "compareDesc": "PDF Kigali vs other PDF tools",
+        "explainers": "Explainers",
+        "explainersDesc": "Learn about PDF formats and features",
+        "business": "Business Guides",
+        "businessDesc": "PDF solutions for business workflows",
+        "helpCenter": "Help Center",
+        "helpCenterDesc": "Troubleshooting and support articles"
+      },
+      "templatesIntro": "Browse free PDF templates for contracts, invoices, and business documents.",
+      "templates": {
+        "contracts": "Contracts & Agreements",
+        "contractsDesc": "Legal contracts, leases, and agreement templates",
+        "invoices": "Invoices",
+        "invoicesDesc": "Professional invoice and billing templates",
+        "business": "Business Templates",
+        "businessDesc": "Business letters, resumes, and professional documents"
+      },
+      "resources": {
+        "templates": {
+          "title": "Templates",
+          "description": "Free PDF templates for contracts, invoices, and business documents"
+        },
+        "download": {
+          "title": "Download",
+          "description": "Download PDF Kigali desktop apps for Windows and Mac"
+        },
+        "teams": {
+          "title": "Teams",
+          "description": "Collaborative PDF solutions for businesses and teams"
+        },
+        "pricing": {
+          "title": "Pricing",
+          "description": "Simple, transparent pricing for PDF Kigali"
+        },
+        "support": {
+          "title": "Support",
+          "description": "Get help with PDF Kigali tools and features"
+        },
+        "education": {
+          "title": "Education",
+          "description": "Free PDF tools for students, teachers, and academic institutions"
+        }
+      }
     }
   },
   "meta": {

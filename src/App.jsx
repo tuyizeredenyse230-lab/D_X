@@ -23,7 +23,17 @@ import UseCasePage from './pages/UseCasePage'
 import FeaturePage from './pages/FeaturePage'
 import LocalizedPage from './pages/LocalizedPage'
 import RootPage from './pages/RootPage'
-import TemplatesPage from './pages/TemplatesPage'
+import BlogListingPage from './pages/BlogListingPage'
+import BlogCategoryPage from './pages/BlogCategoryPage'
+import BlogPostPage from './pages/BlogPostPage'
+import TemplateListingPage from './pages/TemplateListingPage'
+import TemplateCategoryPage from './pages/TemplateCategoryPage'
+import FAQPage from './pages/FAQPage'
+import DownloadPage from './pages/DownloadPage'
+import TeamsPage from './pages/TeamsPage'
+import PricingPage from './pages/PricingPage'
+import SupportPage from './pages/SupportPage'
+import EducationPage from './pages/EducationPage'
 
 const PdfToolPage = lazy(() => import('./pages/PdfToolPage'))
 const Terms = lazy(() => import('./pages/Terms'))
@@ -84,9 +94,51 @@ export default function App() {
         <Route path="/features/no-signup-pdf-tools" element={<FeaturePage featureId="no-signup-pdf-tools" />} />
 
         {/* Programmatic SEO pages from Smallpdf URLs CSV */}
-        <Route path="/templates/*" element={<TemplatesPage />} />
+        {/* Blog routes */}
+        <Route path="/blog" element={<BlogListingPage />} />
+        <Route path="/blog/:category" element={<BlogCategoryPage />} />
+        <Route path="/blog/:category/:post" element={<BlogPostPage />} />
+        <Route path="/blog/:post" element={<BlogPostPage />} />
+
+        {/* Template routes */}
+        <Route path="/templates" element={<TemplateListingPage />} />
+        <Route path="/templates/:category" element={<TemplateCategoryPage />} />
+        <Route path="/templates/:category/:sub" element={<TemplateCategoryPage />} />
+        <Route path="/templates/:category/:sub/:item" element={<TemplateCategoryPage />} />
+
+        {/* Static pages */}
+        <Route path="/faq" element={<FAQPage />} />
+        <Route path="/download" element={<DownloadPage />} />
+        <Route path="/teams" element={<TeamsPage />} />
+        <Route path="/pricing" element={<PricingPage />} />
+        <Route path="/support" element={<SupportPage />} />
+        <Route path="/education" element={<EducationPage />} />
+
+        {/* Localized blog routes */}
+        <Route path="/:lang/blog" element={<BlogListingPage />} />
+        <Route path="/:lang/blog/:category" element={<BlogCategoryPage />} />
+        <Route path="/:lang/blog/:category/:post" element={<BlogPostPage />} />
+        <Route path="/:lang/blog/:post" element={<BlogPostPage />} />
+
+        {/* Localized template routes */}
+        <Route path="/:lang/templates" element={<TemplateListingPage />} />
+        <Route path="/:lang/templates/:category" element={<TemplateCategoryPage />} />
+        <Route path="/:lang/templates/:category/:sub" element={<TemplateCategoryPage />} />
+        <Route path="/:lang/templates/:category/:sub/:item" element={<TemplateCategoryPage />} />
+
+        {/* Localized static pages */}
+        <Route path="/:lang/faq" element={<FAQPage />} />
+        <Route path="/:lang/download" element={<DownloadPage />} />
+        <Route path="/:lang/teams" element={<TeamsPage />} />
+        <Route path="/:lang/pricing" element={<PricingPage />} />
+        <Route path="/:lang/support" element={<SupportPage />} />
+        <Route path="/:lang/education" element={<EducationPage />} />
+
+        {/* Catch-all dynamic routes */}
         <Route path="/:lang/:rest*" element={<LocalizedPage />} />
         <Route path="/:tool" element={<RootPage />} />
+
+        <Route path="*" element={<ComingSoon />} />
 
         <Route path="*" element={<ComingSoon />} />
       </Routes>
