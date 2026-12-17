@@ -21,7 +21,9 @@
     "resources": "Resources",
     "compare": "Compare",
     "useCases": "Use Cases",
-    "features": "Features"
+    "features": "Features",
+    "blog": "Blog",
+    "templates": "Templates"
   },
   "megaMenu": {
     "convertIntro": "Convert PDF files to and from various formats including Word, JPG, Excel, PowerPoint, and more.",
@@ -61,11 +63,14 @@
       }
     },
     "features": {
-      "editPdf": "Edit PDF",
-      "convertPdf": "Convert PDF",
-      "organizePdf": "Organize PDF",
-      "ocrPdf": "OCR PDF",
-      "readPdf": "Read PDF"
+      "batchProcessing": "Batch PDF Processing",
+      "batchProcessingDesc": "Process multiple files at once with consistent settings - no queue waiting.",
+      "offlineTools": "Offline-Capable PDF Tools",
+      "offlineToolsDesc": "Works without internet after first load - ideal for secure environments.",
+      "privacyFirst": "Privacy-First Processing",
+      "privacyFirstDesc": "Your documents never leave your browser - zero server uploads for core tools.",
+      "noSignup": "No Sign-Up Required",
+      "noSignupDesc": "Instant access, no accounts, no tracking - just open and start working."
     },
     "online": {
       "pdfToJpg": "PDF to JPG",
@@ -175,6 +180,30 @@
       "blog": {
         "title": "Blog",
         "description": "Read news, updates and PDF productivity tips."
+      },
+      "templates": {
+        "title": "Templates",
+        "description": "Free PDF templates for contracts, invoices, and business documents"
+      },
+      "download": {
+        "title": "Download",
+        "description": "Download PDF Kigali desktop apps for Windows and Mac"
+      },
+      "teams": {
+        "title": "Teams",
+        "description": "Collaborative PDF solutions for businesses and teams"
+      },
+      "pricing": {
+        "title": "Pricing",
+        "description": "Simple, transparent pricing for PDF Kigali"
+      },
+      "support": {
+        "title": "Support",
+        "description": "Get help with PDF Kigali tools and features"
+      },
+      "education": {
+        "title": "Education",
+        "description": "Free PDF tools for students, teachers, and academic institutions"
       }
     },
     "comingSoonLabel": "COMING SOON",
@@ -216,71 +245,29 @@
       "jpgToPdf": "Convert JPG to PDF",
       "jpgToPdfDesc": "Turn photos, scans, and screenshots into professional PDF documents."
     },
-    "features": {
-      "batchProcessing": "Batch PDF Processing",
-      "batchProcessingDesc": "Process multiple files at once with consistent settings - no queue waiting.",
-      "offlineTools": "Offline-Capable PDF Tools",
-      "offlineToolsDesc": "Works without internet after first load - ideal for secure environments.",
-      "privacyFirst": "Privacy-First Processing",
-      "privacyFirstDesc": "Your documents never leave your browser - zero server uploads for core tools.",
-      "noSignup": "No Sign-Up Required",
-      "noSignupDesc": "Instant access, no accounts, no tracking - just open and start working."
+    "blogIntro": "Explore the PDF Kigali blog for guides, tutorials, and PDF productivity tips.",
+    "blog": {
+      "howTo": "How-To Guides",
+      "howToDesc": "Step-by-step tutorials for PDF tasks",
+      "productUpdates": "Product Updates",
+      "productUpdatesDesc": "Latest news and features from PDF Kigali",
+      "compare": "Comparisons",
+      "compareDesc": "PDF Kigali vs other PDF tools",
+      "explainers": "Explainers",
+      "explainersDesc": "Learn about PDF formats and features",
+      "business": "Business Guides",
+      "businessDesc": "PDF solutions for business workflows",
+      "helpCenter": "Help Center",
+      "helpCenterDesc": "Troubleshooting and support articles"
     },
-    "nav": {
-      "blog": "Blog",
-      "templates": "Templates"
-    },
-    "megaMenu": {
-      "blogIntro": "Explore the PDF Kigali blog for guides, tutorials, and PDF productivity tips.",
-      "blog": {
-        "howTo": "How-To Guides",
-        "howToDesc": "Step-by-step tutorials for PDF tasks",
-        "productUpdates": "Product Updates",
-        "productUpdatesDesc": "Latest news and features from PDF Kigali",
-        "compare": "Comparisons",
-        "compareDesc": "PDF Kigali vs other PDF tools",
-        "explainers": "Explainers",
-        "explainersDesc": "Learn about PDF formats and features",
-        "business": "Business Guides",
-        "businessDesc": "PDF solutions for business workflows",
-        "helpCenter": "Help Center",
-        "helpCenterDesc": "Troubleshooting and support articles"
-      },
-      "templatesIntro": "Browse free PDF templates for contracts, invoices, and business documents.",
-      "templates": {
-        "contracts": "Contracts & Agreements",
-        "contractsDesc": "Legal contracts, leases, and agreement templates",
-        "invoices": "Invoices",
-        "invoicesDesc": "Professional invoice and billing templates",
-        "business": "Business Templates",
-        "businessDesc": "Business letters, resumes, and professional documents"
-      },
-      "resources": {
-        "templates": {
-          "title": "Templates",
-          "description": "Free PDF templates for contracts, invoices, and business documents"
-        },
-        "download": {
-          "title": "Download",
-          "description": "Download PDF Kigali desktop apps for Windows and Mac"
-        },
-        "teams": {
-          "title": "Teams",
-          "description": "Collaborative PDF solutions for businesses and teams"
-        },
-        "pricing": {
-          "title": "Pricing",
-          "description": "Simple, transparent pricing for PDF Kigali"
-        },
-        "support": {
-          "title": "Support",
-          "description": "Get help with PDF Kigali tools and features"
-        },
-        "education": {
-          "title": "Education",
-          "description": "Free PDF tools for students, teachers, and academic institutions"
-        }
-      }
+    "templatesIntro": "Browse free PDF templates for contracts, invoices, and business documents.",
+    "templates": {
+      "contracts": "Contracts & Agreements",
+      "contractsDesc": "Legal contracts, leases, and agreement templates",
+      "invoices": "Invoices",
+      "invoicesDesc": "Professional invoice and billing templates",
+      "business": "Business Templates",
+      "businessDesc": "Business letters, resumes, and professional documents"
     }
   },
   "meta": {
@@ -305,36 +292,111 @@
     "howItWorks": "HOW IT WORKS",
     "stepsTitle": "Three steps. One clean result.",
     "benefits": {
-      "free": ["Free PDF tools", "Use essential document tools at no cost - forever free."],
-      "account": ["No account required", "Start working immediately without signing up."],
-      "local": ["Local processing", "Your documents remain in your browser - privacy first."],
-      "simple": ["Simple interface", "Clear controls and an easy, focused workflow."],
-      "fast": ["Fast workflow", "Process files in seconds without server waits."],
-      "private": ["Privacy-focused", "Most tools run locally; translation uses free APIs directly from browser."]
+      "free": [
+        "Free PDF tools",
+        "Use essential document tools at no cost - forever free."
+      ],
+      "account": [
+        "No account required",
+        "Start working immediately without signing up."
+      ],
+      "local": [
+        "Local processing",
+        "Your documents remain in your browser - privacy first."
+      ],
+      "simple": [
+        "Simple interface",
+        "Clear controls and an easy, focused workflow."
+      ],
+      "fast": [
+        "Fast workflow",
+        "Process files in seconds without server waits."
+      ],
+      "private": [
+        "Privacy-focused",
+        "Most tools run locally; translation uses free APIs directly from browser."
+      ]
     },
     "steps": [
-      ["Select your document", "Upload a PDF, JPG, or DOCX file from your device."],
-      ["Process in your browser", "Choose settings and let local tools do the work."],
-      ["Download your result", "Save the finished file directly to your device."]
+      [
+        "Select your document",
+        "Upload a PDF, JPG, or DOCX file from your device."
+      ],
+      [
+        "Process in your browser",
+        "Choose settings and let local tools do the work."
+      ],
+      [
+        "Download your result",
+        "Save the finished file directly to your device."
+      ]
     ]
   },
   "tools": {
-    "pdfToWord": ["PDF to Word", "Convert PDF text into an editable Word document."],
-    "translatePdf": ["Translate PDF", "Translate PDF text into another language and download a new PDF."],
-    "jpgToPdf": ["JPG to PDF", "Turn JPG images into one organized PDF file."],
-    "compressPdf": ["Compress PDF", "Reduce PDF size while preserving useful quality."],
-    "mergePdf": ["Merge PDF", "Combine multiple PDFs in your preferred order."],
-    "wordToPdf": ["Word to PDF", "Create a PDF from your DOCX document locally."],
-    "splitPdf": ["Split PDF", "Split a document into page ranges or individual files."],
-    "rotatePdf": ["Rotate PDF Pages", "Rotate selected pages and keep their original quality."],
-    "deletePdf": ["Delete PDF Pages", "Remove unwanted pages from a PDF document."],
-    "extractPdf": ["Extract PDF Pages", "Save selected pages or ranges to a new PDF."],
-    "reorderPdf": ["Reorder PDF Pages", "Arrange your PDF pages in a new sequence."],
-    "annotatePdf": ["Annotate PDF", "Highlight, draw, and add notes over PDF pages."],
-    "fillPdf": ["Fill PDF Form", "Complete interactive fields or add text to a PDF."],
-    "signPdf": ["Sign PDF", "Add a drawn, typed, or uploaded electronic signature."],
-    "protectPdf": ["Protect PDF", "Encrypt your PDF with a password and permissions."],
-    "unlockPdf": ["Unlock PDF", "Remove protection using the correct password."]
+    "pdfToWord": [
+      "PDF to Word",
+      "Convert PDF text into an editable Word document."
+    ],
+    "translatePdf": [
+      "Translate PDF",
+      "Translate PDF text into another language and download a new PDF."
+    ],
+    "jpgToPdf": [
+      "JPG to PDF",
+      "Turn JPG images into one organized PDF file."
+    ],
+    "compressPdf": [
+      "Compress PDF",
+      "Reduce PDF size while preserving useful quality."
+    ],
+    "mergePdf": [
+      "Merge PDF",
+      "Combine multiple PDFs in your preferred order."
+    ],
+    "wordToPdf": [
+      "Word to PDF",
+      "Create a PDF from your DOCX document locally."
+    ],
+    "splitPdf": [
+      "Split PDF",
+      "Split a document into page ranges or individual files."
+    ],
+    "rotatePdf": [
+      "Rotate PDF Pages",
+      "Rotate selected pages and keep their original quality."
+    ],
+    "deletePdf": [
+      "Delete PDF Pages",
+      "Remove unwanted pages from a PDF document."
+    ],
+    "extractPdf": [
+      "Extract PDF Pages",
+      "Save selected pages or ranges to a new PDF."
+    ],
+    "reorderPdf": [
+      "Reorder PDF Pages",
+      "Arrange your PDF pages in a new sequence."
+    ],
+    "annotatePdf": [
+      "Annotate PDF",
+      "Highlight, draw, and add notes over PDF pages."
+    ],
+    "fillPdf": [
+      "Fill PDF Form",
+      "Complete interactive fields or add text to a PDF."
+    ],
+    "signPdf": [
+      "Sign PDF",
+      "Add a drawn, typed, or uploaded electronic signature."
+    ],
+    "protectPdf": [
+      "Protect PDF",
+      "Encrypt your PDF with a password and permissions."
+    ],
+    "unlockPdf": [
+      "Unlock PDF",
+      "Remove protection using the correct password."
+    ]
   },
   "footer": {
     "description": "Simple, private document tools that run directly in your browser. Free alternative to PDF Gear, SmallPDF, and iLovePDF.",
@@ -390,16 +452,92 @@
     "breadcrumbHome": "Home"
   },
   "toolPages": {
-    "pdfToWord": ["Extract PDF text into an editable DOCX document.", "Extracting text", "Conversion complete. Scanned PDFs may contain no extractable text.", "Could not convert this PDF.", "Converting...", "Convert to Word", "Known limitation:", "OCR is not included. Complex layouts, tables, images, and fonts may not be preserved exactly."],
-    "jpgToPdf": ["Combine JPG images into a single PDF, in the order you choose.", "Image {{number}}", "Move up", "Move down", "Remove", "Page size", "Orientation", "Image fit", "Portrait", "Landscape", "Contain", "Cover", "Building PDF", "Your PDF is ready.", "Could not create the PDF.", "Creating...", "Convert to PDF", "Reset all", "Letter", "Original"],
-    "compressPdf": ["Reduce file size with browser-local optimization.", "Compression level", "Low", "Fast cleanup with minimal visual change", "Medium", "Balanced size and quality", "High", "Smaller result, lower image quality", "Compressing PDF", "Compressing...", "Compress PDF", "Could not compress this PDF.", "Reduced by {{size}} ({{percent}}%).", "Compression completed, but the result is {{size}} larger than the original. The original may already be optimized."],
-    "mergePdf": ["Combine multiple PDFs while preserving page order within each file.", "Merging PDFs", "Merging...", "Merge PDFs", "Merged successfully ({{count}} pages).", "Could not merge these PDF files.", "Reset", "{{size}} · {{count}} pages"],
-    "wordToPdf": ["Convert DOCX documents into a PDF entirely in your browser.", "Document selected and ready for local conversion.", "A document preview will appear after upload.", "Rendering document", "PDF created. Some unsupported DOCX formatting may differ.", "Your PDF is ready.", "Could not convert this DOCX file.", "Converting...", "Convert to PDF", "Formatting note:", "Paragraphs, headings, tables, and images are supported where Mammoth can interpret them. Advanced layout may differ."],
-    "split": ["Split a PDF into page ranges, equal groups, or individual pages."],
-    "rotate": ["Rotate selected pages and save the new orientation permanently."],
-    "delete": ["Select and remove pages from your PDF while keeping the rest intact."],
-    "extract": ["Save selected pages or custom page ranges as a new PDF."],
-    "reorder": ["Arrange your PDF pages in a new sequence."],
+    "pdfToWord": [
+      "Extract PDF text into an editable DOCX document.",
+      "Extracting text",
+      "Conversion complete. Scanned PDFs may contain no extractable text.",
+      "Could not convert this PDF.",
+      "Converting...",
+      "Convert to Word",
+      "Known limitation:",
+      "OCR is not included. Complex layouts, tables, images, and fonts may not be preserved exactly."
+    ],
+    "jpgToPdf": [
+      "Combine JPG images into a single PDF, in the order you choose.",
+      "Image {{number}}",
+      "Move up",
+      "Move down",
+      "Remove",
+      "Page size",
+      "Orientation",
+      "Image fit",
+      "Portrait",
+      "Landscape",
+      "Contain",
+      "Cover",
+      "Building PDF",
+      "Your PDF is ready.",
+      "Could not create the PDF.",
+      "Creating...",
+      "Convert to PDF",
+      "Reset all",
+      "Letter",
+      "Original"
+    ],
+    "compressPdf": [
+      "Reduce file size with browser-local optimization.",
+      "Compression level",
+      "Low",
+      "Fast cleanup with minimal visual change",
+      "Medium",
+      "Balanced size and quality",
+      "High",
+      "Smaller result, lower image quality",
+      "Compressing PDF",
+      "Compressing...",
+      "Compress PDF",
+      "Could not compress this PDF.",
+      "Reduced by {{size}} ({{percent}}%).",
+      "Compression completed, but the result is {{size}} larger than the original. The original may already be optimized."
+    ],
+    "mergePdf": [
+      "Combine multiple PDFs while preserving page order within each file.",
+      "Merging PDFs",
+      "Merging...",
+      "Merge PDFs",
+      "Merged successfully ({{count}} pages).",
+      "Could not merge these PDF files.",
+      "Reset",
+      "{{size}} · {{count}} pages"
+    ],
+    "wordToPdf": [
+      "Convert DOCX documents into a PDF entirely in your browser.",
+      "Document selected and ready for local conversion.",
+      "A document preview will appear after upload.",
+      "Rendering document",
+      "PDF created. Some unsupported DOCX formatting may differ.",
+      "Your PDF is ready.",
+      "Could not convert this DOCX file.",
+      "Converting...",
+      "Convert to PDF",
+      "Formatting note:",
+      "Paragraphs, headings, tables, and images are supported where Mammoth can interpret them. Advanced layout may differ."
+    ],
+    "split": [
+      "Split a PDF into page ranges, equal groups, or individual pages."
+    ],
+    "rotate": [
+      "Rotate selected pages and save the new orientation permanently."
+    ],
+    "delete": [
+      "Select and remove pages from your PDF while keeping the rest intact."
+    ],
+    "extract": [
+      "Save selected pages or custom page ranges as a new PDF."
+    ],
+    "reorder": [
+      "Arrange your PDF pages in a new sequence."
+    ],
     "filePageCount": "{{size}} · {{count}} pages",
     "loadingPdfPages": "Loading PDF pages",
     "splitPdf": "Split PDF",
