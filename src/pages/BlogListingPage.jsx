@@ -11,7 +11,7 @@ const CATEGORY_INFO = {
   'product-updates': { title: 'Product Updates', description: 'Latest news and features from PDF Kigali', icon: Zap },
   'compare': { title: 'Comparisons', description: 'PDF Kigali vs other PDF tools', icon: Users },
   'explainers': { title: 'Explainers', description: 'Learn about PDF formats and features', icon: Clock },
-  'business-guides': { title: 'Business Guides', description: 'PDF solutions for business workflows', icon: Briefcase },
+  'business-guides': { title: 'Business Guides', description: 'PDF solutions for business workflows', icon: FileText },
   'templates': { title: 'Templates', description: 'Free document templates and guides', icon: FileText },
   'help-center': { title: 'Help Center', description: 'Troubleshooting and support articles', icon: Shield },
   'general': { title: 'General', description: 'General PDF topics and news', icon: Newspaper },
