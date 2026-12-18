@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Link } from 'react-router-dom'
-import { ArrowLeft, Check, Eraser, Eye, EyeOff, PenLine, Type, Upload } from 'lucide-react'
+import { ArrowLeft, Check, Eraser, Eye, EyeOff, PenLine, Type, Upload, Trash2, Save, Copy, Minus, Plus, Grid, Maximize, Minimize, Undo, Redo, Image, Palette, Move, RotateCcw, RotateCw, Layers, AlignCenter, AlignLeft, AlignRight, AlignHorizontalDistributeCenter, AlignVerticalDistributeCenter, ChevronDown, ChevronUp } from 'lucide-react'
 import FileUploader from '../components/FileUploader'
 import PDFPreview from '../components/PDFPreview'
 import PdfCanvasEditor from '../components/PdfCanvasEditor'
@@ -75,27 +75,48 @@ function isPdf(file) {
   return file.type === 'application/pdf' || file.name.toLowerCase().endsWith('.pdf')
 }
 
-function makeSignatureData(text, fontFamily) {
+function makeSignatureData(text, fontFamily, color = '#111827') {
   const canvas = window.document.createElement('canvas')
   canvas.width = 900
   canvas.height = 220
   const context = canvas.getContext('2d')
   context.clearRect(0, 0, canvas.width, canvas.height)
-  context.fillStyle = '#111827'
+  context.fillStyle = color
   context.font = `italic 100px "${fontFamily}"`
   context.textBaseline = 'middle'
   context.fillText(text, 18, 115)
   return canvas.toDataURL('image/png')
 }
 
-function SignatureCreator({ value, onChange }) {
+function makeInitialsData(text, fontFamily, color = '#111827') {
+  const canvas = window.document.createElement('canvas')
+  canvas.width = 300
+  canvas.height = 220
+  const context = canvas.getContext('2d')
+  context.clearRect(0, 0, canvas.width, canvas.height)
+  context.fillStyle = color
+  context.font = `bold 140px "${fontFamily}"`
+  context.textBaseline = 'middle'
+  context.fillText(text, 10, 125)
+  return canvas.toDataURL('image/png')
+}
+
+function SignatureCreator({ value, onChange, isInitials = false }) {
   const { t } = useTranslation()
   const canvasRef = useRef(null)
   const [method, setMethod] = useState('draw')
   const [typed, setTyped] = useState('')
   const [font, setFont] = useState('Segoe Script')
+  const [color, setColor] = useState('#111827')
+  const [strokeWidth, setStrokeWidth] = useState(5)
   const [uploadName, setUploadName] = useState('')
   const [uploadError, setUploadError] = useState('')
+  const [savedSignatures, setSavedSignatures] = useState(() => {
+    try {
+      const stored = localStorage.getItem('pdfkigali-saved-signatures')
+      return stored ? JSON.parse(stored) : []
+    } catch { return [] }
+  })
   const drawing = useRef(false)
   const hasStroke = useRef(false)
 
@@ -105,10 +126,12 @@ function SignatureCreator({ value, onChange }) {
       const context = canvas.getContext('2d')
       context.clearRect(0, 0, canvas.width, canvas.height)
     }
-    if (method === 'type' && typed.trim()) onChange(makeSignatureData(typed.trim(), font))
-    else if (method !== 'draw') onChange('')
+    if (method === 'type' && typed.trim()) {
+      if (isInitials) onChange(makeInitialsData(typed.trim().toUpperCase(), font, color))
+      else onChange(makeSignatureData(typed.trim(), font, color))
+    } else if (method !== 'draw') onChange('')
     else onChange('')
-  }, [font, method, onChange, typed])
+  }, [font, method, onChange, typed, color, isInitials])
 
   const pointFor = (event) => {
     const bounds = canvasRef.current.getBoundingClientRect()
@@ -130,8 +153,8 @@ function SignatureCreator({ value, onChange }) {
     hasStroke.current = true
     const point = pointFor(event)
     const context = canvasRef.current.getContext('2d')
-    context.strokeStyle = '#111827'
-    context.lineWidth = 5
+    context.strokeStyle = color
+    context.lineWidth = strokeWidth
     context.lineCap = 'round'
     context.lineJoin = 'round'
     context.lineTo(point.x, point.y)
@@ -168,53 +191,140 @@ function SignatureCreator({ value, onChange }) {
     }
     reader.readAsDataURL(file)
   }
+  const saveSignature = () => {
+    if (!value) return
+    const newSig = { data: value, type: method, font, color, strokeWidth, createdAt: Date.now() }
+    const updated = [...savedSignatures, newSig].slice(-10)
+    setSavedSignatures(updated)
+    localStorage.setItem('pdfkigali-saved-signatures', JSON.stringify(updated))
+  }
+  const loadSignature = (sig) => {
+    onChange(sig.data)
+    setMethod(sig.type)
+    if (sig.font) setFont(sig.font)
+    if (sig.color) setColor(sig.color)
+    if (sig.strokeWidth) setStrokeWidth(sig.strokeWidth)
+  }
+  const deleteSignature = (idx) => {
+    const updated = savedSignatures.filter((_, i) => i !== idx)
+    setSavedSignatures(updated)
+    localStorage.setItem('pdfkigali-saved-signatures', JSON.stringify(updated))
+  }
 
   return (
-    <div className="signature-creator">
-      <div className="signature-methods" role="group" aria-label={t('advanced.signatureMethod')}>
-        <button type="button" className={method === 'draw' ? 'active' : ''} onClick={() => setMethod('draw')}><PenLine size={16} /> {t('advanced.draw')}</button>
-        <button type="button" className={method === 'type' ? 'active' : ''} onClick={() => setMethod('type')}><Type size={16} /> {t('advanced.type')}</button>
-        <button type="button" className={method === 'upload' ? 'active' : ''} onClick={() => setMethod('upload')}><Upload size={16} /> {t('advanced.upload')}</button>
+    <div className='signature-creator'>
+      <div className='signature-methods' role='group' aria-label={t('advanced.signatureMethod')}>
+        <button type='button' className={method === 'draw' ? 'active' : ''} onClick={() => setMethod('draw')}>
+          <PenLine size={16} /> {t('advanced.draw')}
+        </button>
+        <button type='button' className={method === 'type' ? 'active' : ''} onClick={() => setMethod('type')}>
+          <Type size={16} /> {t('advanced.type')}
+        </button>
+        <button type='button' className={method === 'upload' ? 'active' : ''} onClick={() => setMethod('upload')}>
+          <Upload size={16} /> {t('advanced.upload')}
+        </button>
       </div>
+
       {method === 'draw' && (
         <div>
+          <div className='draw-toolbar'>
+            <label className='control-label inline'>
+              <Palette size={16} />
+              <input type='color' value={color} onChange={(e) => setColor(e.target.value)} />
+            </label>
+            <label className='control-label inline'>
+              <Minus size={14} />
+              <input type='range' min='1' max='20' value={strokeWidth} onChange={(e) => setStrokeWidth(Number(e.target.value))} />
+              <Plus size={14} />
+              <span>{strokeWidth}px</span>
+            </label>
+          </div>
           <canvas
             ref={canvasRef}
-            className="signature-pad"
-            width="900"
-            height="220"
+            className='signature-pad'
+            width='900'
+            height='220'
             aria-label={t('advanced.drawSignature')}
             onPointerDown={startDrawing}
             onPointerMove={draw}
             onPointerUp={finishDrawing}
             onPointerCancel={finishDrawing}
           />
-          <button type="button" className="text-button signature-clear" onClick={clearDrawing}><Eraser size={15} /> {t('advanced.clearSignature')}</button>
+          <div className='signature-actions-row'>
+            <button type='button' className='text-button signature-clear' onClick={clearDrawing}>
+              <Eraser size={15} /> {t('advanced.clearSignature')}
+            </button>
+            {value && (
+              <button type='button' className='secondary-button' onClick={saveSignature}>
+                <Save size={15} /> {t('advanced.saveSignature')}
+              </button>
+            )}
+          </div>
         </div>
       )}
+
       {method === 'type' && (
-        <div className="signature-type-controls">
-          <label className="control-label">{t('advanced.typeSignature')}<input value={typed} onChange={(event) => setTyped(event.target.value)} maxLength="70" placeholder={t('advanced.yourName')} /></label>
-          <label className="control-label">{t('advanced.signatureStyle')}<select value={font} onChange={(event) => setFont(event.target.value)}><option>Segoe Script</option><option>Brush Script MT</option><option>Georgia</option><option>Palatino Linotype</option></select></label>
-          {typed && <div className="typed-signature-preview" style={{ fontFamily: font }}>{typed}</div>}
+        <div className='signature-type-controls'>
+          <label className='control-label'>
+            {t('advanced.typeSignature')}
+            <input value={typed} onChange={(event) => setTyped(event.target.value)} maxLength={isInitials ? 3 : 70} placeholder={isInitials ? t('advanced.initialsPlaceholder') : t('advanced.yourName')} />
+          </label>
+          <label className='control-label'>
+            {t('advanced.signatureStyle')}
+            <select value={font} onChange={(event) => setFont(event.target.value)}>
+              <option>Segoe Script</option>
+              <option>Brush Script MT</option>
+              <option>Georgia</option>
+              <option>Palatino Linotype</option>
+              <option>Dancing Script</option>
+              <option>Great Vibes</option>
+              <option>Pacifico</option>
+              <option>Satisfy</option>
+              <option>Alex Brush</option>
+              <option>Allura</option>
+              <option>Amsterdam</option>
+              <option>Playfair Display</option>
+            </select>
+          </label>
+          <label className='control-label inline'>
+            <Palette size={16} />
+            <input type='color' value={color} onChange={(e) => setColor(e.target.value)} />
+          </label>
+          {typed && <div className='typed-signature-preview' style={{ fontFamily: font, color }}>{isInitials ? typed.toUpperCase() : typed}</div>}
         </div>
       )}
+
       {method === 'upload' && (
         <>
-          <label className="signature-upload">
+          <label className='signature-upload'>
             <Upload size={19} />
             <span>{uploadName || t('advanced.chooseSignatureImage')}</span>
-            <input type="file" accept="image/png,image/jpeg" onChange={(event) => readImage(event.target.files[0])} />
+            <input type='file' accept='image/png,image/jpeg' onChange={(event) => readImage(event.target.files[0])} />
           </label>
-          {uploadError && <div className="alert error">{uploadError}</div>}
+          {uploadError && <div className='alert error'>{uploadError}</div>}
         </>
       )}
-      {value && method !== 'type' && <div className="signature-ready"><Check size={15} /> {t('advanced.signatureReady')}</div>}
+
+      {savedSignatures.length > 0 && (
+        <div className='saved-signatures-section'>
+          <h4>{t('advanced.savedSignatures')}</h4>
+          <div className='saved-signatures-grid'>
+            {savedSignatures.map((sig, idx) => (
+              <div key={idx} className='saved-sig-item'>
+                <img src={sig.data} alt='Saved signature' className='saved-sig-img' onClick={() => loadSignature(sig)} />
+                <button type='button' className='delete-saved-sig' onClick={() => deleteSignature(idx)} aria-label={t('advanced.deleteSignature')}>
+                  <Trash2 size={14} />
+                </button>
+              </div>
+            ))}
+          </div>
+        </div>
+      )}
+
+      {value && method !== 'type' && <div className='signature-ready'><Check size={15} /> {t('advanced.signatureReady')}</div>}
     </div>
   )
-}
-
-function FormField({ field, value, onChange }) {
+}function FormField({ field, value, onChange }) {
   const { t } = useTranslation()
   const id = `form-${field.name}`
   if (field.type === 'PDFCheckBox') {
@@ -278,12 +388,16 @@ export default function PdfToolPage({ mode }) {
   const [color, setColor] = useState('#2563eb')
   const [fontSize, setFontSize] = useState(16)
   const [signature, setSignature] = useState('')
+  const [initials, setInitials] = useState('')
   const [signatureDateEnabled, setSignatureDateEnabled] = useState(false)
   const [signatureDate, setSignatureDate] = useState(() => {
     const now = new Date()
     now.setMinutes(now.getMinutes() - now.getTimezoneOffset())
     return now.toISOString().slice(0, 10)
   })
+  const [signatureDateFormat, setSignatureDateFormat] = useState('MM/DD/YYYY')
+  const [signatureColor, setSignatureColor] = useState('#111827')
+  const [signatureSize, setSignatureSize] = useState(100)
   const [fields, setFields] = useState([])
   const [values, setValues] = useState({})
   const [fieldLoading, setFieldLoading] = useState(false)
@@ -434,13 +548,43 @@ export default function PdfToolPage({ mode }) {
             {mode === 'sign' && (
               <>
                 <h3>{t('advanced.createSignature')}</h3>
-                <SignatureCreator value={signature} onChange={setSignature} />
+                <div className="signature-tabs">
+                  <button type="button" className={tool === 'signature' ? 'active' : ''} onClick={() => setTool('signature')}>
+                    <PenLine size={16} /> {t('advanced.signatureTab')}
+                  </button>
+                  <button type="button" className={tool === 'initials' ? 'active' : ''} onClick={() => setTool('initials')}>
+                    <Type size={16} /> {t('advanced.initialsTab')}
+                  </button>
+                </div>
+                {tool === 'signature' && (
+                  <SignatureCreator value={signature} onChange={setSignature} />
+                )}
+                {tool === 'initials' && (
+                  <SignatureCreator value={initials} onChange={setInitials} isInitials />
+                )}
                 <div className="signature-actions">
                   <button type="button" className={tool === 'signature' ? 'active' : ''} onClick={() => setTool('signature')}>{t('advanced.placeSignature')}</button>
+                  <button type="button" className={tool === 'initials' ? 'active' : ''} onClick={() => setTool('initials')}>{t('advanced.placeInitials')}</button>
                   <button type="button" className={tool === 'select' ? 'active' : ''} onClick={() => setTool('select')}>{t('advanced.moveResize')}</button>
                 </div>
                 <label className="pdf-form-checkbox"><input type="checkbox" checked={signatureDateEnabled} onChange={(event) => setSignatureDateEnabled(event.target.checked)} /><span>{t('advanced.addSigningDate')}</span></label>
-                {signatureDateEnabled && <label className="control-label">{t('advanced.signingDate')}<input type="date" value={signatureDate} onChange={(event) => setSignatureDate(event.target.value)} /></label>}
+                {signatureDateEnabled && (
+                  <>
+                    <label className="control-label">{t('advanced.signingDate')}<input type="date" value={signatureDate} onChange={(event) => setSignatureDate(event.target.value)} /></label>
+                    <label className="control-label">{t('advanced.dateFormat')}<select value={signatureDateFormat} onChange={(event) => setSignatureDateFormat(event.target.value)}><option value="MM/DD/YYYY">MM/DD/YYYY</option><option value="DD/MM/YYYY">DD/MM/YYYY</option><option value="YYYY-MM-DD">YYYY-MM-DD</option><option value="MMMM D, YYYY">Month D, YYYY</option></select></label>
+                  </>
+                )}
+                <label className="control-label inline">
+                  <Palette size={16} />
+                  <input type="color" value={signatureColor} onChange={(e) => setSignatureColor(e.target.value)} />
+                  <span>{t('advanced.signatureColor')}</span>
+                </label>
+                <label className="control-label inline">
+                  <Minus size={14} />
+                  <input type="range" min="50" max="200" value={signatureSize} onChange={(e) => setSignatureSize(Number(e.target.value))} />
+                  <Plus size={14} />
+                  <span>{t('advanced.signatureSize')}: {signatureSize}%</span>
+                </label>
                 <div className="limitation">{t('advanced.signatureDisclaimer')}</div>
               </>
             )}
